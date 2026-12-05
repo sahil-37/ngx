@@ -1,0 +1,9 @@
+# Benchmark configuration. Override on the command line, e.g.
+#   snakemake --profile workflow/profiles/local --config quick=true run_id=try2
+run_id: core
+quick: false            # true: 2 intra + 1 inter + 2 mixture + whole blood, 200 pseudo-bulks
+methods: [nnls, wnnls, trimmed_nnls, dssc3]
+max_samples: 300        # bulk samples evaluated per task
+datasets_dir: datasets           # the original DSSC .rds files
+rds_dir: data/processed/rds      # converted files (created by rule convert)
+runs_dir: runs

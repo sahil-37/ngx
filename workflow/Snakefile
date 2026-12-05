@@ -1,0 +1,84 @@
+# ngx bulk deconvolution benchmark, as a workflow.
+#
+#   snakemake --profile workflow/profiles/local                  # all 17 tasks, this machine
+#   snakemake --profile workflow/profiles/local --config quick=true
+#   snakemake --profile workflow/profiles/slurm                  # one Slurm job per task
+#
+# DAG:  convert (R, once) -> bench (one job per task, scatter) -> results (merge + SQLite)
+#       -> report (static HTML)
+
+from ngx.tasks import specs_by_slug
+
+configfile: "workflow/config.yaml"
+
+RUN = config["run_id"] + ("_quick" if config["quick"] else "")
+OUT = f"{config['runs_dir']}/{RUN}"
+TASKS = sorted(specs_by_slug(config["quick"]))
+METHODS = ",".join(config["methods"])
+
+
+wildcard_constraints:
+    slug="[A-Za-z0-9_]+",
+
+
+rule all:
+    input:
+        f"{OUT}/bulk.tsv",
+        f"{OUT}/results.sqlite",
+        f"{OUT}/report.html",
+
+
+rule convert:
+    """Export the DSSC .rds files to language-neutral CSC/TSV files (needs R + Matrix)."""
+    input:
+        ancient(config["datasets_dir"]),
+    output:
+        directory(config["rds_dir"]),
+    log:
+        "logs/convert_rds.log",
+    shell:
+        "Rscript scripts/convert_rds.R {input} {output} > {log} 2>&1"
+
+
+rule bench:
+    """Every configured method on one task."""
+    input:
+        ancient(config["rds_dir"]),
+    output:
+        f"{OUT}/tasks/{{slug}}.tsv",
+    log:
+        f"{OUT}/logs/{{slug}}.log",
+    params:
+        quick="--quick" if config["quick"] else "--no-quick",
+        max_samples=config["max_samples"],
+    threads: 2
+    resources:
+        mem_mb=16000,
+        runtime=60,
+    shell:
+        "OMP_NUM_THREADS={threads} OPENBLAS_NUM_THREADS={threads} "
+        "ngx bench bulk {params.quick} --task {wildcards.slug} --methods {METHODS} "
+        "--max-samples {params.max_samples} --out {output} > {log} 2>&1"
+
+
+rule results:
+    """Gather per-task tables into one TSV and a SQLite database."""
+    input:
+        expand(f"{OUT}/tasks/{{slug}}.tsv", slug=TASKS),
+    output:
+        merged=f"{OUT}/bulk.tsv",
+        db=f"{OUT}/results.sqlite",
+    params:
+        run_id=RUN,
+    shell:
+        "rm -f {output.db} && "
+        "ngx results load {input} --db {output.db} --run-id {params.run_id} --merged {output.merged}"
+
+
+rule report:
+    input:
+        rules.results.output.db,
+    output:
+        f"{OUT}/report.html",
+    shell:
+        "ngx results report {input} {output}"

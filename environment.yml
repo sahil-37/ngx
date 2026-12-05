@@ -1,0 +1,25 @@
+name: ngx
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - scanpy
+  - anndata
+  - statsmodels
+  - pyyaml
+  - typer
+  - fastapi
+  - uvicorn
+  - python-multipart
+  - httpx
+  - plotly
+  - pytest
+  - pip
+  - ruff
+  - pip:
+      - snakemake>=9

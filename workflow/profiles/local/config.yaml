@@ -1,0 +1,7 @@
+# Laptop / workstation: run jobs in parallel on this machine.
+cores: 4
+resources:
+  mem_mb: 32000          # total memory jobs may claim at once (each bench job asks 16 GB)
+printshellcmds: true
+rerun-incomplete: true
+keep-going: true

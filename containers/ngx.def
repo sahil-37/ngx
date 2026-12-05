@@ -1,0 +1,21 @@
+# Apptainer/Singularity image for HPC clusters without Docker.
+#
+#   apptainer build ngx.sif containers/ngx.def          # from a local Docker build:
+#   (or)  apptainer build ngx.sif docker-daemon://ngx:0.1
+#   apptainer exec --bind datasets,data,runs ngx.sif \
+#       bash -c 'cd /app && snakemake --profile workflow/profiles/slurm'
+Bootstrap: docker-daemon
+From: ngx:0.1
+
+%environment
+    export MAMBA_ROOT_PREFIX=/opt/conda
+    export PATH=/opt/conda/bin:$PATH
+    export NGX_DATA=/app/data/processed
+    export NGX_RUNS=/app/runs
+
+%runscript
+    cd /app && exec "$@"
+
+%labels
+    org.opencontainers.image.title ngx
+    org.opencontainers.image.description Bulk RNA deconvolution benchmark (Python + R)

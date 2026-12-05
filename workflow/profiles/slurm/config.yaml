@@ -1,0 +1,18 @@
+# Slurm cluster: one sbatch job per rule instance.
+# Needs: pip install snakemake-executor-plugin-slurm
+# Set your account/partition below (or with --default-resources on the command line).
+executor: slurm
+jobs: 50
+latency-wait: 60
+printshellcmds: true
+rerun-incomplete: true
+keep-going: true
+default-resources:
+  slurm_account: "your_account"
+  slurm_partition: "cpu_short"
+  mem_mb: 8000
+  runtime: 30
+set-resources:
+  convert:
+    mem_mb: 32000
+    runtime: 120

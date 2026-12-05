@@ -1,0 +1,26 @@
+# Data: large and/or redistributable only from the original sources (see README)
+datasets/
+datasets.zip
+data/
+*.pdf
+
+# Workflow outputs: keep only the published merged table and results page
+runs/*
+!runs/core/
+runs/core/*
+!runs/core/bulk.tsv
+!runs/core/report.html
+logs/
+.snakemake/
+
+# Python / tooling
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.sif
+.DS_Store
+
+# Front-end dependencies and build output
+node_modules/
+web/dist/
