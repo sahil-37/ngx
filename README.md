@@ -414,5 +414,14 @@ scripts/       convert_rds.R
 
 - Task construction and the methods are seeded. Rerunning a task gives bit-identical metrics;
   only wall-clock `seconds` changes.
+- **Checked across platforms (2026-12-10).** The Docker image rebuilt the whole `core` benchmark from
+  the original `.rds` files, with empty `data/` and `runs/` mounts, in 2.4 minutes (`--cores 2`, since
+  Docker's VM had 8 GB of memory). Against the published [runs/core/bulk.tsv](runs/core/bulk.tsv),
+  made on macOS:
+  - all 68 method × task rows were rebuilt;
+  - 20,026 of 20,740 metric values are bit-identical;
+  - the rest differ by at most 1.4 × 10⁻⁹, which is floating-point summation order (Linux OpenBLAS vs
+    macOS Accelerate);
+  - every ranking and table in this README is unchanged.
 - Built tasks are cached under `data/processed/cache/tasks/`, keyed by their parameters and
   `CACHE_VERSION`. Bump `CACHE_VERSION` in `src/ngx/tasks.py` when a loader or builder changes.
