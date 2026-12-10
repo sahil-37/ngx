@@ -28,7 +28,11 @@ export function Table({ rows, columns, caption, max = 200 }) {
     <div className="table-wrap">
       <table>
         {caption && <caption>{caption}</caption>}
-        <thead><tr>{cols.map((c) => <th key={c.key || c}>{c.label || c}</th>)}</tr></thead>
+        <thead><tr>{cols.map((c) => {
+          const k = c.key || c;
+          const isNum = rows.slice(0, max).every((r) => r[k] == null || typeof r[k] === "number");
+          return <th key={k} className={isNum ? "num" : ""}>{c.label || c}</th>;
+        })}</tr></thead>
         <tbody>
           {rows.slice(0, max).map((r, i) => (
             <tr key={i}>{cols.map((c) => {

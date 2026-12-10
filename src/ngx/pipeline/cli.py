@@ -125,5 +125,36 @@ def bench_challenges(only: str = typer.Option(None, help="e.g. c1,c3"), quick: b
     typer.echo(f"report: {d / 'report.md'}")
 
 
+
+@bench.command("applications")
+def bench_applications(only: str = typer.Option(None, help="comma-separated: immune_profile,"
+                                                           "high_res_panel,deconfounded_de,cohort_scaling")):
+    """Compute the application views into runs/applications/<name>.json."""
+    from ngx.applications import run_all
+    warnings.filterwarnings("ignore")
+    run_all(only.split(",") if only else None, log=typer.echo)
+
+
+@bench.command("dna")
+def bench_dna(only: str = typer.Option(None, help="comma-separated: pooled,cnv,mosaic"),
+              quick: bool = False):
+    """Phase 2 DNA benchmarks -> runs/dna/<name>.json, then print the headline tables."""
+    from ngx.dna.bench import run_all, summary_tables
+    warnings.filterwarnings("ignore")
+    d = run_all(only.split(",") if only else None, quick=quick, log=typer.echo)
+    for name, tab in summary_tables(d).items():
+        typer.echo(f"\n== {name}\n{tab.to_string()}")
+
+
+@bench.command("dna-real")
+def bench_dna_real(only: str = typer.Option(None, help="comma-separated: real_pooled,real_cnv,real_mosaic"),
+                   quick: bool = False):
+    """Validate the DNA modules on public data (GIAB, 1000 Genomes) -> runs/dna/real_*.json.
+    Downloads index files and read slices on first use (see README: Phase 2 on real data)."""
+    from ngx.dna.bench import REAL, run_all
+    warnings.filterwarnings("ignore")
+    run_all(only.split(",") if only else REAL, quick=quick, log=typer.echo)
+
+
 if __name__ == "__main__":
     app()

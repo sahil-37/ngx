@@ -77,6 +77,12 @@ def _run_job(job_id: str, kind: str, params: dict) -> None:
         elif kind == "challenges":
             from ngx.challenges.suite import run_suite
             run_suite(params.get("only"), quick=params.get("quick", True), out_root=out)
+        elif kind == "dna":
+            from ngx.dna.bench import run_all as run_dna
+            run_dna(params.get("only"), quick=params.get("quick", False))
+        elif kind == "applications":
+            from ngx.applications import run_all
+            run_all(params.get("only"))
         else:
             raise ValueError(kind)
         _set(job_id, status="done", finished=_now())
@@ -96,17 +102,17 @@ def _deconvolve_job(params: dict, out: Path) -> None:
         r = deconvolve(m, X, t.ref, markers=t.marker_genes(params.get("markers", "de")))
         Pt, Pe = t.evaluate_frame(r.P)
         rows.append({"method": m, **{k: v for k, v in evaluate_P(Pt, Pe).items() if "[" not in k}})
-        est[m] = Pe.round(5).to_dict()
+        est[m] = Pe.round(5).T.to_dict()   # {type: {sample: value}}
         r.P.to_csv(out / f"P_{m}.tsv", sep="\t")
     truth = t.evaluate_frame(t.P_true)[0]
     (out / "result.json").write_text(json.dumps(
-        {"task": t.name, "metrics": rows, "truth": truth.round(5).to_dict(), "estimates": est},
+        {"task": t.name, "metrics": rows, "truth": truth.round(5).T.to_dict(), "estimates": est},
         default=float))
 
 
 # --------------------------------------------------------------------------- endpoints
 class JobRequest(BaseModel):
-    kind: Literal["deconvolve", "challenges"]
+    kind: Literal["deconvolve", "challenges", "applications", "dna"]
     params: dict = Field(default_factory=dict,
                          examples=[{"task": "mixture_CellLines", "methods": ["nnls", "dssc3"]},
                                    {"only": ["c3"], "quick": True}])

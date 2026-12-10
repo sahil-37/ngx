@@ -43,7 +43,8 @@ export function baseLayout(extra = {}) {
     font: { family: 'system-ui, -apple-system, "Segoe UI", sans-serif', color: t.ink, size: 12 },
     margin: { l: 56, r: 16, t: 28, b: 48 },
     hoverlabel: { bgcolor: t.surface, bordercolor: t.axis, font: { color: t.ink } },
-    legend: { orientation: "h", y: -0.22, font: { color: t.ink2 } },
+    // legend above the plot: never collides with the x-axis title
+    legend: { orientation: "h", x: 0, xanchor: "left", y: 1.02, yanchor: "bottom", font: { color: t.ink2 } },
     bargap: 0.35, bargroupgap: 0.08,
     ...extra,
     xaxis: { ...axis, ...(extra.xaxis || {}) },

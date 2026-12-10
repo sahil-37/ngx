@@ -74,15 +74,19 @@ def mix(req: MixRequest):
                           for i, t in enumerate(TYPES)},
         "estimates": out,
         "reference_types": ref_types,
-        "explain": _explain(req),
+        "explain": _explain(req, out, P[:, 0]),
     }
 
 
-def _explain(req: MixRequest) -> str:
+def _explain(req: MixRequest, est: dict, truth) -> str:
     if req.missing_type:
-        return (f"The reference lacks '{req.missing_type}'. Closed methods (NNLS, DSSC3) must make "
-                "proportions sum to 1 over the remaining types, so the missing type's share is "
-                "pushed onto them; the open model reports it as 'other'.")
+        miss = float(truth[TYPES.index(req.missing_type)])
+        other = est["epic_open"].get("other", 0.0)
+        return (f"The reference lacks '{req.missing_type}' (truly {miss:.0%} of the mix). Closed methods "
+                "(NNLS, DSSC3) must make proportions sum to 1 over the remaining types, so its share is "
+                f"pushed onto them. The open model leaves {other:.0%} as 'other': usually only part of "
+                "the missing share, because genes the missing type shares with the others are explained "
+                "by those types instead.")
     if req.similarity > 0.5:
         return ("B cells now look almost like T cells. Their columns in the reference are "
                 "nearly collinear, so small noise moves mass between them (watch the two bars swap).")

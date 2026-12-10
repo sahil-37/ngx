@@ -101,13 +101,17 @@ def report(run_id: str | None = None):
 
 
 # --------------------------------------------------------------------------- interactive app
+from api import applications as _applications  # noqa: E402
 from api import challenges as _challenges  # noqa: E402
+from api import dna as _dna  # noqa: E402
 from api import jobs as _jobs  # noqa: E402
 from api import learn as _learn  # noqa: E402
 
 app.include_router(_learn.router)
 app.include_router(_challenges.router)
 app.include_router(_jobs.router)
+app.include_router(_applications.router)
+app.include_router(_dna.router)
 
 
 @app.on_event("startup")
@@ -175,7 +179,7 @@ async def deconvolve_upload(
             r = deconvolve(m, X, ref, markers=markers, scaling=scaling)
         except ValueError as e:
             raise HTTPException(422, f"{m}: {e}") from e
-        out[m] = {"P": r.P.round(5).to_dict(), "n_genes": r.info["prep"]["n_genes"]}
+        out[m] = {"P": r.P.round(5).T.to_dict(), "n_genes": r.info["prep"]["n_genes"]}
     return {"samples": list(X.columns), "types": list(C.columns), "results": out}
 
 
