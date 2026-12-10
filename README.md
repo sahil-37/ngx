@@ -1,5 +1,7 @@
 # ngx: a reproducible benchmark for bulk RNA-seq deconvolution
 
+[![ci](https://github.com/sahil-37/ngx/actions/workflows/ci.yml/badge.svg)](https://github.com/sahil-37/ngx/actions/workflows/ci.yml)
+
 Bulk RNA-seq measures a tissue as a whole, but the signal is a mixture of cell types. Deconvolution
 estimates each sample's cell-type proportions from a reference, here built from single-cell
 RNA-seq or purified samples. Getting the composition right matters downstream. In blood, a shift
