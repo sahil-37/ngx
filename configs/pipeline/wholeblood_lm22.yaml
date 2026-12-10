@@ -1,0 +1,6 @@
+# WholeBlood bulk vs the LM22 reference; estimates merged to the 5 flow-measured types.
+name: wholeblood_lm22
+input:
+  task: wholeblood_lm22
+markers: all
+methods: [nnls, nusvr, trimmed_nnls, epic_open]

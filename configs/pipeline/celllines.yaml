@@ -1,0 +1,13 @@
+# Benchmark task with known truth: the CellLines mixture (paper markers).
+name: celllines
+input:
+  task: mixture_CellLines
+markers: de
+scaling: common
+methods:
+  - nnls
+  - wnnls
+  - trimmed_nnls
+  - dssc3
+  - {method: dssc3, label: dssc3_lc10, params: {lc: 10, min_iter: 1000}}
+  - epic_open
