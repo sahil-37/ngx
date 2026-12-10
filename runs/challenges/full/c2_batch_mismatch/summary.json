@@ -1,0 +1,269 @@
+{
+  "id": "c2_batch_mismatch",
+  "title": "Batch effects & normalisation mismatch",
+  "question": "Do consistent scaling, similarity anchoring (Ss/Sg) and robust/weighted regression protect estimates from scale mismatches and batch-distorted genes?",
+  "baseline": "nnls_raw | nnls",
+  "primary": [
+    "P_pcc",
+    "P_rmse"
+  ],
+  "sanity": {
+    "ref_representation": {
+      "baseline_by_level": {
+        "column_cpm": 0.9573,
+        "double_norm": 0.6077,
+        "log": 0.6152,
+        "none": 0.957
+      }
+    },
+    "gene_batch_fraction": {
+      "baseline_by_level": {
+        "0.0": 0.957,
+        "0.05": 0.8571,
+        "0.1": 0.9546,
+        "0.2": 0.9454,
+        "0.4": 0.5868
+      },
+      "degrades": true
+    },
+    "natural_batch": {
+      "baseline_by_level": {
+        "inter:baron": 0.5944,
+        "inter:muraro": 0.8057,
+        "intra:segerstolpe": 0.957
+      },
+      "intra_minus_inter": 0.2569
+    }
+  },
+  "arms": [
+    {
+      "name": "nnls_raw",
+      "method": "nnls",
+      "role": "baseline",
+      "markers": "de",
+      "scaling": "none",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_noanchor",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "none",
+      "params": {
+        "l1": 0.0,
+        "l2": 0.0
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_anchor",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "none",
+      "params": {
+        "l1": 1.0,
+        "l2": 0.01
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nusvr",
+      "method": "nusvr",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "none",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "trimmed_nnls",
+      "method": "trimmed_nnls",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "none",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "wnnls",
+      "method": "wnnls",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "none",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nnls_common",
+      "method": "nnls",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "ols_raw",
+      "method": "ols",
+      "role": "reference",
+      "markers": "de",
+      "scaling": "none",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nnls",
+      "method": "nnls",
+      "role": "baseline",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "ref_representation \u0394s are vs nnls_raw (inputs as given); other stressors vs nnls on a common scale."
+  ],
+  "seconds": 3261.4274859428406,
+  "verdicts": [
+    {
+      "arm": "dssc3_anchor",
+      "metric": "P_pcc",
+      "mean_delta": 1.6617316763295783e-05,
+      "n_units": 36,
+      "helps": 13,
+      "hurts": 18,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_anchor",
+      "metric": "P_rmse",
+      "mean_delta": 0.005049540350987841,
+      "n_units": 36,
+      "helps": 11,
+      "hurts": 24,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc3_noanchor",
+      "metric": "P_pcc",
+      "mean_delta": -0.1980339157384209,
+      "n_units": 36,
+      "helps": 8,
+      "hurts": 27,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc3_noanchor",
+      "metric": "P_rmse",
+      "mean_delta": 0.05481857030914183,
+      "n_units": 36,
+      "helps": 11,
+      "hurts": 25,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_common",
+      "metric": "P_pcc",
+      "mean_delta": 0.08544705914894506,
+      "n_units": 12,
+      "helps": 5,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_common",
+      "metric": "P_rmse",
+      "mean_delta": -0.04506510488308646,
+      "n_units": 12,
+      "helps": 5,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr",
+      "metric": "P_pcc",
+      "mean_delta": 0.01619312155866059,
+      "n_units": 36,
+      "helps": 21,
+      "hurts": 8,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr",
+      "metric": "P_rmse",
+      "mean_delta": -0.020717231008987553,
+      "n_units": 36,
+      "helps": 23,
+      "hurts": 9,
+      "overall": "helps"
+    },
+    {
+      "arm": "ols_raw",
+      "metric": "P_pcc",
+      "mean_delta": -0.005826182116549852,
+      "n_units": 12,
+      "helps": 3,
+      "hurts": 3,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "ols_raw",
+      "metric": "P_rmse",
+      "mean_delta": -0.01322837826275,
+      "n_units": 12,
+      "helps": 9,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "trimmed_nnls",
+      "metric": "P_pcc",
+      "mean_delta": 0.10410604830365286,
+      "n_units": 36,
+      "helps": 32,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "trimmed_nnls",
+      "metric": "P_rmse",
+      "mean_delta": -0.04327722948781874,
+      "n_units": 36,
+      "helps": 33,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "wnnls",
+      "metric": "P_pcc",
+      "mean_delta": 0.0013986456460498811,
+      "n_units": 36,
+      "helps": 23,
+      "hurts": 7,
+      "overall": "helps"
+    },
+    {
+      "arm": "wnnls",
+      "metric": "P_rmse",
+      "mean_delta": -0.0084307444784876,
+      "n_units": 36,
+      "helps": 24,
+      "hurts": 6,
+      "overall": "helps"
+    }
+  ]
+}

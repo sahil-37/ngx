@@ -1,0 +1,613 @@
+dataset	stressor	level	seed	arm	metric	delta	lo	hi	higher_is_better	verdict
+pancreas	ref_representation	none	0	dssc3_noanchor	P_pcc	-0.009515748421279224	-0.011759949899619215	-0.007821124486899199	True	hurts
+pancreas	ref_representation	none	0	dssc3_noanchor	P_rmse	0.003220653163537042	0.0026652964985867666	0.0039207021758940344	False	hurts
+pancreas	ref_representation	none	0	dssc3_noanchor	P_pcc_sample	-0.013774978528451776	-0.016183630760917864	-0.011417957706429827	True	hurts
+pancreas	ref_representation	none	0	dssc3_anchor	P_pcc	-0.005962747811938729	-0.01098025875593156	-0.0016109512051605088	True	hurts
+pancreas	ref_representation	none	0	dssc3_anchor	P_rmse	0.019038819682293283	0.015979338999827574	0.022413929021678863	False	hurts
+pancreas	ref_representation	none	0	dssc3_anchor	P_pcc_sample	-0.0008789492975408431	-0.005796270019215841	0.004167002974734428	True	no clear effect
+pancreas	ref_representation	none	0	nusvr	P_pcc	0.004955850202265966	0.003565140912931422	0.0063673799142937105	True	helps
+pancreas	ref_representation	none	0	nusvr	P_rmse	-0.002737563178969185	-0.0033514780107972405	-0.0021497038091595746	False	helps
+pancreas	ref_representation	none	0	nusvr	P_pcc_sample	0.004641196153093219	0.003073226377399996	0.006452715883011725	True	helps
+pancreas	ref_representation	none	0	trimmed_nnls	P_pcc	0.02082238758789534	0.01788204517326765	0.023767618716137393	True	helps
+pancreas	ref_representation	none	0	trimmed_nnls	P_rmse	-0.00996852126504466	-0.01108552065336907	-0.008951888301744365	False	helps
+pancreas	ref_representation	none	0	trimmed_nnls	P_pcc_sample	0.026820692704550675	0.02296057446192925	0.031044539253925557	True	helps
+pancreas	ref_representation	none	0	wnnls	P_pcc	0.009968557491275898	0.007910262997622819	0.011888209386837087	True	helps
+pancreas	ref_representation	none	0	wnnls	P_rmse	-0.005012687643496806	-0.0057684384276331276	-0.00418651653681981	False	helps
+pancreas	ref_representation	none	0	wnnls	P_pcc_sample	0.010290788534201734	0.008006158431699639	0.012553094402930006	True	helps
+pancreas	ref_representation	none	0	nnls_common	P_pcc	-3.6084787380374905e-09	-4.236370973464965e-09	-3.1212422091364544e-09	True	hurts
+pancreas	ref_representation	none	0	nnls_common	P_rmse	1.5878406853242488e-09	1.4138060697860278e-09	1.7745705889124496e-09	False	hurts
+pancreas	ref_representation	none	0	nnls_common	P_pcc_sample	-4.708278766862861e-09	-5.468388011853342e-09	-4.082987073439349e-09	True	hurts
+pancreas	ref_representation	none	0	ols_raw	P_pcc	0.00010289053502321455	3.971222967436018e-06	0.00022926560550327874	True	helps
+pancreas	ref_representation	none	0	ols_raw	P_rmse	-8.384268201917788e-05	-0.00017142051714430368	-1.731592249596612e-05	False	helps
+pancreas	ref_representation	none	0	ols_raw	P_pcc_sample	-8.40096928833578e-06	-7.923777002265264e-05	7.87079112657434e-05	True	no clear effect
+pancreas	ref_representation	log	0	dssc3_noanchor	P_pcc	-0.05798727879756971	-0.09008915002479603	-0.025155709187776997	True	hurts
+pancreas	ref_representation	log	0	dssc3_noanchor	P_rmse	-0.03989129622425844	-0.049759863015554344	-0.03152659303635742	False	helps
+pancreas	ref_representation	log	0	dssc3_noanchor	P_pcc_sample	-0.08885308818834925	-0.12081423531310255	-0.05562623240354695	True	hurts
+pancreas	ref_representation	log	0	dssc3_anchor	P_pcc	0.10335579779832604	0.07607576661548113	0.13075104780892813	True	helps
+pancreas	ref_representation	log	0	dssc3_anchor	P_rmse	-0.07248713927705913	-0.08214397107571161	-0.06326546761718603	False	helps
+pancreas	ref_representation	log	0	dssc3_anchor	P_pcc_sample	0.0945451619213854	0.06490581662931964	0.12426159293318154	True	helps
+pancreas	ref_representation	log	0	nusvr	P_pcc	0.0408805807139917	0.006614110588383815	0.07900620459484517	True	helps
+pancreas	ref_representation	log	0	nusvr	P_rmse	-0.10738803706092728	-0.11764222060351487	-0.09906869987665755	False	helps
+pancreas	ref_representation	log	0	nusvr	P_pcc_sample	0.021879510015489267	-0.01298090025439563	0.05918109042964261	True	no clear effect
+pancreas	ref_representation	log	0	trimmed_nnls	P_pcc	0.22428276294405514	0.18751154369344816	0.25709990032021857	True	helps
+pancreas	ref_representation	log	0	trimmed_nnls	P_rmse	-0.14783047048467873	-0.1582020815878259	-0.13929591438555375	False	helps
+pancreas	ref_representation	log	0	trimmed_nnls	P_pcc_sample	0.2352771544648723	0.20264227319670738	0.2707746900131335	True	helps
+pancreas	ref_representation	log	0	wnnls	P_pcc	0.06703239662354299	0.04624479166232647	0.08927090646123786	True	helps
+pancreas	ref_representation	log	0	wnnls	P_rmse	-0.06897984624974593	-0.07551961728952937	-0.06251839759107371	False	helps
+pancreas	ref_representation	log	0	wnnls	P_pcc_sample	0.04727737388010156	0.02696787587641668	0.06763654947277231	True	helps
+pancreas	ref_representation	log	0	nnls_common	P_pcc	0.2576178846869931	0.22520718060420541	0.2922694331527312	True	helps
+pancreas	ref_representation	log	0	nnls_common	P_rmse	-0.15717752689318512	-0.16726486567100707	-0.14940253542123738	False	helps
+pancreas	ref_representation	log	0	nnls_common	P_pcc_sample	0.2609969484882898	0.22994852917081313	0.2943661445351214	True	helps
+pancreas	ref_representation	log	0	ols_raw	P_pcc	-0.005073545065204632	-0.014181835460390433	0.004691110572824262	True	no clear effect
+pancreas	ref_representation	log	0	ols_raw	P_rmse	-0.02288089405054075	-0.02697066233706254	-0.019232692245341323	False	helps
+pancreas	ref_representation	log	0	ols_raw	P_pcc_sample	-0.004269370710176856	-0.013770056917959309	0.004273342999311097	True	no clear effect
+pancreas	ref_representation	column_cpm	0	dssc3_noanchor	P_pcc	-0.003376619630901301	-0.004065621121996693	-0.002706506752713364	True	hurts
+pancreas	ref_representation	column_cpm	0	dssc3_noanchor	P_rmse	0.002565734481682881	0.0021089781224554196	0.0030233360957100195	False	hurts
+pancreas	ref_representation	column_cpm	0	dssc3_noanchor	P_pcc_sample	-0.004486607587808056	-0.005373873141238658	-0.003503972586457186	True	hurts
+pancreas	ref_representation	column_cpm	0	dssc3_anchor	P_pcc	-0.02119618140067292	-0.02574725929822603	-0.017161398076648668	True	hurts
+pancreas	ref_representation	column_cpm	0	dssc3_anchor	P_rmse	0.030197501881714914	0.026621481083388954	0.03389129409078159	False	hurts
+pancreas	ref_representation	column_cpm	0	dssc3_anchor	P_pcc_sample	-0.017084023821827055	-0.021459445615130284	-0.012399441538107927	True	hurts
+pancreas	ref_representation	column_cpm	0	nusvr	P_pcc	0.00319480092865998	0.0022931908173453946	0.00409197035243482	True	helps
+pancreas	ref_representation	column_cpm	0	nusvr	P_rmse	-0.003210492058640338	-0.00397107281153963	-0.0024715276276821643	False	helps
+pancreas	ref_representation	column_cpm	0	nusvr	P_pcc_sample	0.0033184763066660405	0.0021567968050857146	0.004523193751539702	True	helps
+pancreas	ref_representation	column_cpm	0	trimmed_nnls	P_pcc	0.00018230429224108669	-0.0008532428277938958	0.0012523896792932942	True	no clear effect
+pancreas	ref_representation	column_cpm	0	trimmed_nnls	P_rmse	-0.00024752785685328363	-0.001166695833532376	0.0005950339171221701	False	no clear effect
+pancreas	ref_representation	column_cpm	0	trimmed_nnls	P_pcc_sample	0.000580177850515784	-0.001306585742651728	0.002527992450789551	True	no clear effect
+pancreas	ref_representation	column_cpm	0	wnnls	P_pcc	0.00031052188503444267	-0.00030818346081096514	0.0009674687035140184	True	no clear effect
+pancreas	ref_representation	column_cpm	0	wnnls	P_rmse	-0.0004545148813473801	-0.001030692951885492	0.00010248397974723712	False	no clear effect
+pancreas	ref_representation	column_cpm	0	wnnls	P_pcc_sample	0.0004033762096842253	-0.0003937040525119617	0.0011923358454940655	True	no clear effect
+pancreas	ref_representation	column_cpm	0	nnls_common	P_pcc	-2.220446049250313e-16	-4.440892098500626e-16	5.551115123125783e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	0	nnls_common	P_rmse	3.469446951953614e-18	0.0	1.0408340855860843e-17	False	no clear effect
+pancreas	ref_representation	column_cpm	0	nnls_common	P_pcc_sample	0.0	-2.220446049250313e-16	1.1102230246251565e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	0	ols_raw	P_pcc	4.9234067211911814e-05	-1.3791686731404182e-05	0.0001299529422142481	True	no clear effect
+pancreas	ref_representation	column_cpm	0	ols_raw	P_rmse	-6.0925954836352214e-05	-0.00014643551076019877	1.3896209644564642e-06	False	no clear effect
+pancreas	ref_representation	column_cpm	0	ols_raw	P_pcc_sample	9.105479932824956e-06	-2.9077923280002026e-05	5.928940224093626e-05	True	no clear effect
+pancreas	ref_representation	double_norm	0	dssc3_noanchor	P_pcc	-0.03537680836952373	-0.06373097596097355	-0.005698050991493639	True	hurts
+pancreas	ref_representation	double_norm	0	dssc3_noanchor	P_rmse	-0.047803854168051385	-0.057161852642353725	-0.03954803321014844	False	helps
+pancreas	ref_representation	double_norm	0	dssc3_noanchor	P_pcc_sample	-0.054072440243140396	-0.08436851018801932	-0.02283476725424676	True	hurts
+pancreas	ref_representation	double_norm	0	dssc3_anchor	P_pcc	0.10122600028478301	0.07327754042077739	0.12741392131419935	True	helps
+pancreas	ref_representation	double_norm	0	dssc3_anchor	P_rmse	-0.06967949812392704	-0.07881844970156812	-0.06094898537881753	False	helps
+pancreas	ref_representation	double_norm	0	dssc3_anchor	P_pcc_sample	0.10286512979065832	0.07442909199496323	0.13073516390966677	True	helps
+pancreas	ref_representation	double_norm	0	nusvr	P_pcc	-0.037506038665345964	-0.08068192163517428	0.006464675920028754	True	no clear effect
+pancreas	ref_representation	double_norm	0	nusvr	P_rmse	-0.09176250769618052	-0.10036918805299541	-0.08254005183044949	False	helps
+pancreas	ref_representation	double_norm	0	nusvr	P_pcc_sample	-0.040717600256862774	-0.08291921232066078	3.0560681276853405e-05	True	no clear effect
+pancreas	ref_representation	double_norm	0	trimmed_nnls	P_pcc	0.19131757042571107	0.15492028619420498	0.226480158929854	True	helps
+pancreas	ref_representation	double_norm	0	trimmed_nnls	P_rmse	-0.13821179212211077	-0.14699062104660132	-0.13023934278070062	False	helps
+pancreas	ref_representation	double_norm	0	trimmed_nnls	P_pcc_sample	0.2024620196718574	0.16643269319577822	0.2385297835995908	True	helps
+pancreas	ref_representation	double_norm	0	wnnls	P_pcc	0.03476997520387304	0.01692768223773119	0.05389432579076616	True	helps
+pancreas	ref_representation	double_norm	0	wnnls	P_rmse	-0.051752564182088234	-0.05817855988623174	-0.046349895228391266	False	helps
+pancreas	ref_representation	double_norm	0	wnnls	P_pcc_sample	0.021398967831323223	0.0025867965184535936	0.04331980261681565	True	helps
+pancreas	ref_representation	double_norm	0	nnls_common	P_pcc	-1.1102230246251565e-16	-2.220446049250313e-16	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	double_norm	0	nnls_common	P_rmse	0.0	-5.551115123125783e-17	2.7755575615628914e-17	False	no clear effect
+pancreas	ref_representation	double_norm	0	nnls_common	P_pcc_sample	0.0	0.0	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	double_norm	0	ols_raw	P_pcc	0.0003443532856132192	-0.007590899214223351	0.00999959269893072	True	no clear effect
+pancreas	ref_representation	double_norm	0	ols_raw	P_rmse	-0.028276513563799843	-0.032213758375954804	-0.024966358511230753	False	helps
+pancreas	ref_representation	double_norm	0	ols_raw	P_pcc_sample	0.0029681459979845615	-0.005319999833944691	0.01141568394950665	True	no clear effect
+pancreas	ref_representation	none	1	dssc3_noanchor	P_pcc	0.0005065936911149427	0.0004025396275220694	0.0006317122673070631	True	helps
+pancreas	ref_representation	none	1	dssc3_noanchor	P_rmse	-0.00028483052891986604	-0.0003481284446455294	-0.00022926177846433246	False	helps
+pancreas	ref_representation	none	1	dssc3_noanchor	P_pcc_sample	0.000555172073178456	0.00042343894147817417	0.0007094061865367928	True	helps
+pancreas	ref_representation	none	1	dssc3_anchor	P_pcc	0.0025761601278692092	-0.001359168565333288	0.006423090628393602	True	no clear effect
+pancreas	ref_representation	none	1	dssc3_anchor	P_rmse	0.010579242885319466	0.00793251708915179	0.013483366643477972	False	hurts
+pancreas	ref_representation	none	1	dssc3_anchor	P_pcc_sample	0.0006917390442091609	-0.0031534141569087987	0.004589168990078312	True	no clear effect
+pancreas	ref_representation	none	1	nusvr	P_pcc	-0.0005691092265492914	-0.001452735126512661	0.00042440352585421386	True	no clear effect
+pancreas	ref_representation	none	1	nusvr	P_rmse	0.00034548338883268886	-0.0001873298743558023	0.0008092683460315112	False	no clear effect
+pancreas	ref_representation	none	1	nusvr	P_pcc_sample	-0.0004735686617211021	-0.0013849538224785269	0.0008053376321873487	True	no clear effect
+pancreas	ref_representation	none	1	trimmed_nnls	P_pcc	0.0027078645210621977	0.0013765936843215948	0.003943702524657246	True	helps
+pancreas	ref_representation	none	1	trimmed_nnls	P_rmse	-0.0018494753153875318	-0.0026524132522714756	-0.0011256454069635692	False	helps
+pancreas	ref_representation	none	1	trimmed_nnls	P_pcc_sample	0.002842374884915233	0.0011825691553383284	0.004763345439614525	True	helps
+pancreas	ref_representation	none	1	wnnls	P_pcc	0.0011524105413512897	0.0004497827540738353	0.0019554102730953977	True	helps
+pancreas	ref_representation	none	1	wnnls	P_rmse	-0.0005705554297387658	-0.0010236182632709417	-0.00017645493332651909	False	helps
+pancreas	ref_representation	none	1	wnnls	P_pcc_sample	0.0013090693245463303	0.0005242479419094587	0.0021811073850002685	True	helps
+pancreas	ref_representation	none	1	nnls_common	P_pcc	4.7775448042131075e-09	4.080591670119205e-09	5.4977236346731574e-09	True	helps
+pancreas	ref_representation	none	1	nnls_common	P_rmse	-2.6561468857710935e-09	-2.8895019540259304e-09	-2.3928218396279676e-09	False	helps
+pancreas	ref_representation	none	1	nnls_common	P_pcc_sample	5.2746227385824795e-09	4.407172113363167e-09	6.256889351075045e-09	True	helps
+pancreas	ref_representation	none	1	ols_raw	P_pcc	0.00018619939296393717	4.656685609928935e-05	0.0004169687558134794	True	helps
+pancreas	ref_representation	none	1	ols_raw	P_rmse	-9.977774016124014e-05	-0.00022099794316761263	-2.8162885242924485e-05	False	helps
+pancreas	ref_representation	none	1	ols_raw	P_pcc_sample	0.00021217852764898737	4.3318436311029496e-05	0.0004727642002512799	True	helps
+pancreas	ref_representation	log	1	dssc3_noanchor	P_pcc	0.050461713593357604	0.02767102100629627	0.0760054800639948	True	helps
+pancreas	ref_representation	log	1	dssc3_noanchor	P_rmse	-0.07527052900289335	-0.08224471906414824	-0.06849162027534744	False	helps
+pancreas	ref_representation	log	1	dssc3_noanchor	P_pcc_sample	0.03377260053055031	0.010707219978565273	0.0589579074595252	True	helps
+pancreas	ref_representation	log	1	dssc3_anchor	P_pcc	0.14516880960244483	0.12470056306905103	0.17165490072547673	True	helps
+pancreas	ref_representation	log	1	dssc3_anchor	P_rmse	-0.08335967466841027	-0.09244571095614904	-0.07660134682018449	False	helps
+pancreas	ref_representation	log	1	dssc3_anchor	P_pcc_sample	0.14130761187624175	0.11637050681299617	0.17009072913221115	True	helps
+pancreas	ref_representation	log	1	nusvr	P_pcc	-0.0019583952172982366	-0.044083767420850614	0.03963393539580176	True	no clear effect
+pancreas	ref_representation	log	1	nusvr	P_rmse	-0.09389123183164531	-0.10313005141408912	-0.08634720346209263	False	helps
+pancreas	ref_representation	log	1	nusvr	P_pcc_sample	-0.032726645303813195	-0.0715416225701969	0.0075030365867901445	True	no clear effect
+pancreas	ref_representation	log	1	trimmed_nnls	P_pcc	0.2475651379975855	0.20349166795660387	0.29591841617376013	True	helps
+pancreas	ref_representation	log	1	trimmed_nnls	P_rmse	-0.15056359102466554	-0.16070644720787622	-0.14152234327612576	False	helps
+pancreas	ref_representation	log	1	trimmed_nnls	P_pcc_sample	0.22567787207069367	0.1783245008149134	0.26858782113908086	True	helps
+pancreas	ref_representation	log	1	wnnls	P_pcc	-0.015427586359606948	-0.03644446878413014	0.006765138367493857	True	no clear effect
+pancreas	ref_representation	log	1	wnnls	P_rmse	-0.04657249377648193	-0.0534402400423453	-0.04005338008714928	False	helps
+pancreas	ref_representation	log	1	wnnls	P_pcc_sample	-0.04308252775996824	-0.06269951278025408	-0.02252827463641872	True	hurts
+pancreas	ref_representation	log	1	nnls_common	P_pcc	0.3197641106140646	0.27947952310976526	0.3640625639925585	True	helps
+pancreas	ref_representation	log	1	nnls_common	P_rmse	-0.17589350939151885	-0.18505457339532905	-0.16690747550556004	False	helps
+pancreas	ref_representation	log	1	nnls_common	P_pcc_sample	0.32159908438920104	0.28431380737059336	0.36089250286329344	True	helps
+pancreas	ref_representation	log	1	ols_raw	P_pcc	-0.007496367573271434	-0.01835967896135864	0.0044985703466461835	True	no clear effect
+pancreas	ref_representation	log	1	ols_raw	P_rmse	-0.029637672636710827	-0.03294753227669869	-0.02635783649654686	False	helps
+pancreas	ref_representation	log	1	ols_raw	P_pcc_sample	0.004857531210883614	-0.004386590119027411	0.013744023358217379	True	no clear effect
+pancreas	ref_representation	column_cpm	1	dssc3_noanchor	P_pcc	0.0001719099622563558	8.249100551638578e-05	0.0002684406360391911	True	helps
+pancreas	ref_representation	column_cpm	1	dssc3_noanchor	P_rmse	-8.370353551715587e-05	-0.00012230722651338286	-5.0056627723846064e-05	False	helps
+pancreas	ref_representation	column_cpm	1	dssc3_noanchor	P_pcc_sample	0.00018892013913163197	8.205976648413271e-05	0.00029970721728079234	True	helps
+pancreas	ref_representation	column_cpm	1	dssc3_anchor	P_pcc	0.008669558005063638	0.0036019118405389962	0.013198910545376374	True	helps
+pancreas	ref_representation	column_cpm	1	dssc3_anchor	P_rmse	0.0074542909791251236	0.005033663541873729	0.009817817541515686	False	hurts
+pancreas	ref_representation	column_cpm	1	dssc3_anchor	P_pcc_sample	0.0037883015060221625	-0.0008062618802647442	0.008535609630371546	True	no clear effect
+pancreas	ref_representation	column_cpm	1	nusvr	P_pcc	-0.0015919601628160418	-0.002695837622162525	-0.000440087288183741	True	hurts
+pancreas	ref_representation	column_cpm	1	nusvr	P_rmse	0.0007496819835832516	0.00021344182571266768	0.001233022747958647	False	hurts
+pancreas	ref_representation	column_cpm	1	nusvr	P_pcc_sample	-0.0012491368522070667	-0.002402881146798516	0.0002155592019887407	True	no clear effect
+pancreas	ref_representation	column_cpm	1	trimmed_nnls	P_pcc	-0.0015046222595566094	-0.003453834376991485	0.00018611782309099447	True	no clear effect
+pancreas	ref_representation	column_cpm	1	trimmed_nnls	P_rmse	0.00029004754618352363	-0.0004644837369680377	0.001133652619371219	False	no clear effect
+pancreas	ref_representation	column_cpm	1	trimmed_nnls	P_pcc_sample	-0.00284078453778569	-0.005406287109744365	-0.000678117535271601	True	hurts
+pancreas	ref_representation	column_cpm	1	wnnls	P_pcc	0.0005799715448285836	-0.0004912335765197645	0.0017917103387005695	True	no clear effect
+pancreas	ref_representation	column_cpm	1	wnnls	P_rmse	-0.00016991562861422976	-0.0006657174475926378	0.00032309883874818626	False	no clear effect
+pancreas	ref_representation	column_cpm	1	wnnls	P_pcc_sample	0.001457427370656128	0.0001451304213922755	0.0028324660278244147	True	helps
+pancreas	ref_representation	column_cpm	1	nnls_common	P_pcc	0.0	-5.551115123125783e-16	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	1	nnls_common	P_rmse	0.0	-1.3877787807814457e-17	1.3877787807814457e-17	False	no clear effect
+pancreas	ref_representation	column_cpm	1	nnls_common	P_pcc_sample	0.0	-2.220446049250313e-16	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	1	ols_raw	P_pcc	0.00020389454390579154	4.674732561187611e-05	0.00044454085924154884	True	helps
+pancreas	ref_representation	column_cpm	1	ols_raw	P_rmse	-8.79594122670524e-05	-0.00019877068768501903	-2.4558615114705256e-05	False	helps
+pancreas	ref_representation	column_cpm	1	ols_raw	P_pcc_sample	0.00024551969123010053	4.9352997324256245e-05	0.0005173692048533099	True	helps
+pancreas	ref_representation	double_norm	1	dssc3_noanchor	P_pcc	0.09385716284113454	0.06920257875762004	0.12053613841406027	True	helps
+pancreas	ref_representation	double_norm	1	dssc3_noanchor	P_rmse	-0.0874914849387935	-0.09451171142306172	-0.08098537258839986	False	helps
+pancreas	ref_representation	double_norm	1	dssc3_noanchor	P_pcc_sample	0.08580530635543737	0.05841556043916621	0.11426824797455272	True	helps
+pancreas	ref_representation	double_norm	1	dssc3_anchor	P_pcc	0.17307562275134725	0.14918181833658	0.20201106126743573	True	helps
+pancreas	ref_representation	double_norm	1	dssc3_anchor	P_rmse	-0.08861093887434501	-0.09739131694711776	-0.08206661639033626	False	helps
+pancreas	ref_representation	double_norm	1	dssc3_anchor	P_pcc_sample	0.1775160417467302	0.15029528501524997	0.2097148565759424	True	helps
+pancreas	ref_representation	double_norm	1	nusvr	P_pcc	0.011848184368300485	-0.0338960010631146	0.05672869943291771	True	no clear effect
+pancreas	ref_representation	double_norm	1	nusvr	P_rmse	-0.09792066394324983	-0.10664117297059583	-0.08798843890045727	False	helps
+pancreas	ref_representation	double_norm	1	nusvr	P_pcc_sample	-0.024676488466762958	-0.07108036706850877	0.014693127826671882	True	no clear effect
+pancreas	ref_representation	double_norm	1	trimmed_nnls	P_pcc	0.24844700602884462	0.20181814365578069	0.3016986694532641	True	helps
+pancreas	ref_representation	double_norm	1	trimmed_nnls	P_rmse	-0.15081989687621128	-0.1611106258852961	-0.1416562019930544	False	helps
+pancreas	ref_representation	double_norm	1	trimmed_nnls	P_pcc_sample	0.22738497158928683	0.17837768415315453	0.27240750472276104	True	helps
+pancreas	ref_representation	double_norm	1	wnnls	P_pcc	-0.041117930972078054	-0.06391479425974347	-0.018218355664482877	True	hurts
+pancreas	ref_representation	double_norm	1	wnnls	P_rmse	-0.03233967020436068	-0.039266951343329214	-0.02522560736402381	False	helps
+pancreas	ref_representation	double_norm	1	wnnls	P_pcc_sample	-0.0690942005924291	-0.08899188843046217	-0.04581117873498802	True	hurts
+pancreas	ref_representation	double_norm	1	nnls_common	P_pcc	0.0	-1.6930901125533631e-16	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	double_norm	1	nnls_common	P_rmse	0.0	-2.7755575615628914e-17	2.7755575615628914e-17	False	no clear effect
+pancreas	ref_representation	double_norm	1	nnls_common	P_pcc_sample	0.0	-1.1102230246251565e-16	1.1102230246251565e-16	True	no clear effect
+pancreas	ref_representation	double_norm	1	ols_raw	P_pcc	-0.0034277882085312905	-0.015792156885730883	0.00769604501437571	True	no clear effect
+pancreas	ref_representation	double_norm	1	ols_raw	P_rmse	-0.03414331776662766	-0.037821967304476664	-0.030857856237476954	False	helps
+pancreas	ref_representation	double_norm	1	ols_raw	P_pcc_sample	0.007619925987431664	-0.0009735679532820976	0.01702503159659871	True	no clear effect
+pancreas	ref_representation	none	2	dssc3_noanchor	P_pcc	-0.00034129138779015467	-0.0005079962014945649	-0.00018105311644395778	True	hurts
+pancreas	ref_representation	none	2	dssc3_noanchor	P_rmse	0.0001516865818988397	5.7786579803775255e-05	0.00025886153753743155	False	hurts
+pancreas	ref_representation	none	2	dssc3_noanchor	P_pcc_sample	-0.000407704659550423	-0.0007517302330295739	-0.00010797888057518531	True	hurts
+pancreas	ref_representation	none	2	dssc3_anchor	P_pcc	-0.0296339952016057	-0.03391581187467444	-0.026249429929959642	True	hurts
+pancreas	ref_representation	none	2	dssc3_anchor	P_rmse	0.02768888079843574	0.02456704161598809	0.03129436927955474	False	hurts
+pancreas	ref_representation	none	2	dssc3_anchor	P_pcc_sample	-0.02415000111345722	-0.028212459236797265	-0.02005620491813125	True	hurts
+pancreas	ref_representation	none	2	nusvr	P_pcc	0.001005944235397238	0.00022293798934868713	0.0016348124178358066	True	helps
+pancreas	ref_representation	none	2	nusvr	P_rmse	-0.0005372164559830847	-0.000935270253631872	-5.898582393263845e-05	False	helps
+pancreas	ref_representation	none	2	nusvr	P_pcc_sample	0.0009894394859225608	7.604949019068841e-06	0.0018645407672436515	True	helps
+pancreas	ref_representation	none	2	trimmed_nnls	P_pcc	0.002554422817005464	0.00138869459896096	0.003902151887135099	True	helps
+pancreas	ref_representation	none	2	trimmed_nnls	P_rmse	-0.0017821183238412273	-0.0025412010583296674	-0.00104414318700925	False	helps
+pancreas	ref_representation	none	2	trimmed_nnls	P_pcc_sample	0.004712419745516172	0.002993052898480972	0.0067337689293582685	True	helps
+pancreas	ref_representation	none	2	wnnls	P_pcc	0.003076536224805304	0.0023900069918194045	0.0037449664904466544	True	helps
+pancreas	ref_representation	none	2	wnnls	P_rmse	-0.0015954575899711082	-0.0019690422977664034	-0.0011990711111229315	False	helps
+pancreas	ref_representation	none	2	wnnls	P_pcc_sample	0.0021611303649232694	0.0015754675480171676	0.00286681044564242	True	helps
+pancreas	ref_representation	none	2	nnls_common	P_pcc	6.42498276803849e-10	4.429225597402109e-10	8.719872351958811e-10	True	helps
+pancreas	ref_representation	none	2	nnls_common	P_rmse	-3.5121549418759557e-10	-4.856448297327342e-10	-2.3350075276096226e-10	False	helps
+pancreas	ref_representation	none	2	nnls_common	P_pcc_sample	8.031926235219089e-10	4.867318909029805e-10	1.2043956526541769e-09	True	helps
+pancreas	ref_representation	none	2	ols_raw	P_pcc	-1.484362706194453e-06	-3.8232760841722115e-06	5.16366938058121e-07	True	no clear effect
+pancreas	ref_representation	none	2	ols_raw	P_rmse	2.420025736679654e-07	-1.0132197852452673e-06	1.5605401846618593e-06	False	no clear effect
+pancreas	ref_representation	none	2	ols_raw	P_pcc_sample	-1.7890778424289877e-06	-3.6164941588950896e-06	3.813446046996276e-08	True	no clear effect
+pancreas	ref_representation	log	2	dssc3_noanchor	P_pcc	0.05644004110870926	0.016312783714170505	0.09290872206965618	True	helps
+pancreas	ref_representation	log	2	dssc3_noanchor	P_rmse	-0.06670952704528021	-0.07606994622761161	-0.05650966018907449	False	helps
+pancreas	ref_representation	log	2	dssc3_noanchor	P_pcc_sample	0.03962161046053059	0.004168416135365797	0.07431947020126405	True	helps
+pancreas	ref_representation	log	2	dssc3_anchor	P_pcc	0.236627007631375	0.200235464848262	0.27168494220047545	True	helps
+pancreas	ref_representation	log	2	dssc3_anchor	P_rmse	-0.09958314110467692	-0.1093224383790732	-0.09084681661554485	False	helps
+pancreas	ref_representation	log	2	dssc3_anchor	P_pcc_sample	0.2219831404009731	0.1879717707068866	0.2565517478998056	True	helps
+pancreas	ref_representation	log	2	nusvr	P_pcc	0.12129117584713434	0.07982301488547379	0.1640060392089573	True	helps
+pancreas	ref_representation	log	2	nusvr	P_rmse	-0.1230298112539234	-0.1329032545300967	-0.11400238258722944	False	helps
+pancreas	ref_representation	log	2	nusvr	P_pcc_sample	0.09662309542123804	0.053470187639958734	0.1387291971726699	True	helps
+pancreas	ref_representation	log	2	trimmed_nnls	P_pcc	0.36613822529911677	0.31466201627357604	0.41622483049035774	True	helps
+pancreas	ref_representation	log	2	trimmed_nnls	P_rmse	-0.17675570065268054	-0.1863778077959376	-0.16719536198094456	False	helps
+pancreas	ref_representation	log	2	trimmed_nnls	P_pcc_sample	0.3691831176175838	0.3180313872587512	0.4116410969722544	True	helps
+pancreas	ref_representation	log	2	wnnls	P_pcc	0.04718605247661689	0.02232942020212548	0.07253396885986794	True	helps
+pancreas	ref_representation	log	2	wnnls	P_rmse	-0.06056595122974934	-0.06763640529003678	-0.05424827833035228	False	helps
+pancreas	ref_representation	log	2	wnnls	P_pcc_sample	0.01735289311971644	-0.005016444169621045	0.04089158017579665	True	no clear effect
+pancreas	ref_representation	log	2	nnls_common	P_pcc	0.4479827126747187	0.40191884475789197	0.4935541619578251	True	helps
+pancreas	ref_representation	log	2	nnls_common	P_rmse	-0.20771022089281183	-0.21626053745917256	-0.1984451232235491	False	helps
+pancreas	ref_representation	log	2	nnls_common	P_pcc_sample	0.4603220071774441	0.41865662597884096	0.49948547710204244	True	helps
+pancreas	ref_representation	log	2	ols_raw	P_pcc	-0.03033726530495129	-0.044534771909538216	-0.017820435729480427	True	hurts
+pancreas	ref_representation	log	2	ols_raw	P_rmse	-0.019908643767375472	-0.023527679654966032	-0.015704321565143283	False	helps
+pancreas	ref_representation	log	2	ols_raw	P_pcc_sample	-0.022264997532677966	-0.03497248270642783	-0.012521415802434157	True	hurts
+pancreas	ref_representation	column_cpm	2	dssc3_noanchor	P_pcc	0.00013401377847443996	-2.712548288138494e-05	0.0002902215346168996	True	no clear effect
+pancreas	ref_representation	column_cpm	2	dssc3_noanchor	P_rmse	-0.00012295046767085704	-0.00018922315721658039	-5.212281776924939e-05	False	helps
+pancreas	ref_representation	column_cpm	2	dssc3_noanchor	P_pcc_sample	0.00031306606235959045	2.934186924793414e-05	0.000579636736744829	True	helps
+pancreas	ref_representation	column_cpm	2	dssc3_anchor	P_pcc	-0.018055979348766682	-0.02234584797919892	-0.014485193179271404	True	hurts
+pancreas	ref_representation	column_cpm	2	dssc3_anchor	P_rmse	0.01984355832862547	0.017062818450086375	0.02333987820827242	False	hurts
+pancreas	ref_representation	column_cpm	2	dssc3_anchor	P_pcc_sample	-0.015556471807764205	-0.019202592808780804	-0.012008887938233643	True	hurts
+pancreas	ref_representation	column_cpm	2	nusvr	P_pcc	-0.001804184005247289	-0.0030428789140326067	-0.0009068303939542094	True	hurts
+pancreas	ref_representation	column_cpm	2	nusvr	P_rmse	0.0009178864087348096	0.0005105399943668619	0.001457238600871457	False	hurts
+pancreas	ref_representation	column_cpm	2	nusvr	P_pcc_sample	-0.0022154393164578456	-0.0036238090519638668	-0.0011527732852120362	True	hurts
+pancreas	ref_representation	column_cpm	2	trimmed_nnls	P_pcc	0.004111421185123532	0.0025381358121175867	0.005827835843669726	True	helps
+pancreas	ref_representation	column_cpm	2	trimmed_nnls	P_rmse	-0.0021475301412491044	-0.0028726799575637184	-0.0015006111621999512	False	helps
+pancreas	ref_representation	column_cpm	2	trimmed_nnls	P_pcc_sample	0.006040657650638659	0.0035826279551011584	0.009004462557825423	True	helps
+pancreas	ref_representation	column_cpm	2	wnnls	P_pcc	0.0038223597569961854	0.0025609063161234095	0.005085218632392719	True	helps
+pancreas	ref_representation	column_cpm	2	wnnls	P_rmse	-0.0013164396776562531	-0.0018177644493555867	-0.0008080961001905778	False	helps
+pancreas	ref_representation	column_cpm	2	wnnls	P_pcc_sample	0.002595128172013683	0.0015125554991321343	0.0037634446781413667	True	helps
+pancreas	ref_representation	column_cpm	2	nnls_common	P_pcc	2.220446049250313e-16	-3.3306690738754696e-16	4.440892098500626e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	2	nnls_common	P_rmse	0.0	-1.3877787807814457e-17	6.938893903907228e-18	False	no clear effect
+pancreas	ref_representation	column_cpm	2	nnls_common	P_pcc_sample	0.0	-2.220446049250313e-16	2.220446049250313e-16	True	no clear effect
+pancreas	ref_representation	column_cpm	2	ols_raw	P_pcc	-3.4378428074299805e-06	-7.365760247049491e-06	-5.288529496827454e-07	True	hurts
+pancreas	ref_representation	column_cpm	2	ols_raw	P_rmse	6.335642859997548e-07	-6.878896865410156e-07	2.1743132297774573e-06	False	no clear effect
+pancreas	ref_representation	column_cpm	2	ols_raw	P_pcc_sample	-3.3531719191293163e-06	-5.9544722881943455e-06	-8.751437328868853e-07	True	hurts
+pancreas	ref_representation	double_norm	2	dssc3_noanchor	P_pcc	0.08776704406607605	0.04591808836305524	0.1284999391647486	True	helps
+pancreas	ref_representation	double_norm	2	dssc3_noanchor	P_rmse	-0.07613913141743939	-0.0852946013707591	-0.0664434304048561	False	helps
+pancreas	ref_representation	double_norm	2	dssc3_noanchor	P_pcc_sample	0.07518406300868108	0.03848409082816244	0.11472634246460925	True	helps
+pancreas	ref_representation	double_norm	2	dssc3_anchor	P_pcc	0.25558578621342976	0.21644663739994902	0.29336673241427985	True	helps
+pancreas	ref_representation	double_norm	2	dssc3_anchor	P_rmse	-0.10228519941411135	-0.11202646477417309	-0.09319659865105556	False	helps
+pancreas	ref_representation	double_norm	2	dssc3_anchor	P_pcc_sample	0.24661369426175228	0.2111342494372044	0.284324144553285	True	helps
+pancreas	ref_representation	double_norm	2	nusvr	P_pcc	0.08384275927089602	0.04533973898047647	0.12877917099516922	True	helps
+pancreas	ref_representation	double_norm	2	nusvr	P_rmse	-0.11716945257389089	-0.12604607909141938	-0.10818411850495002	False	helps
+pancreas	ref_representation	double_norm	2	nusvr	P_pcc_sample	0.07545331429534086	0.0315890846915282	0.11839962776009555	True	helps
+pancreas	ref_representation	double_norm	2	trimmed_nnls	P_pcc	0.3401019578349943	0.2887091922745547	0.38957981774635514	True	helps
+pancreas	ref_representation	double_norm	2	trimmed_nnls	P_rmse	-0.16931207212706556	-0.17878294336060052	-0.16051746668056818	False	helps
+pancreas	ref_representation	double_norm	2	trimmed_nnls	P_pcc_sample	0.3397922307457608	0.2852095136333809	0.3839707438320893	True	helps
+pancreas	ref_representation	double_norm	2	wnnls	P_pcc	0.03048053176261989	0.006932019017746277	0.05681301194039488	True	helps
+pancreas	ref_representation	double_norm	2	wnnls	P_rmse	-0.0460334273209618	-0.052422616228172667	-0.03983537585711421	False	helps
+pancreas	ref_representation	double_norm	2	wnnls	P_pcc_sample	0.0032044836308974256	-0.019373722320408925	0.026292596203720268	True	no clear effect
+pancreas	ref_representation	double_norm	2	nnls_common	P_pcc	0.0	-2.220446049250313e-16	1.1102230246251565e-16	True	no clear effect
+pancreas	ref_representation	double_norm	2	nnls_common	P_rmse	0.0	-2.7755575615628914e-17	4.232725281383346e-17	False	no clear effect
+pancreas	ref_representation	double_norm	2	nnls_common	P_pcc_sample	-1.1102230246251565e-16	-1.1102230246251565e-16	1.1102230246251565e-16	True	no clear effect
+pancreas	ref_representation	double_norm	2	ols_raw	P_pcc	-0.024460868865844032	-0.03846890154160867	-0.012827458834115376	True	hurts
+pancreas	ref_representation	double_norm	2	ols_raw	P_rmse	-0.023561867145521276	-0.027102940049797977	-0.01965804813746378	False	helps
+pancreas	ref_representation	double_norm	2	ols_raw	P_pcc_sample	-0.015141347028069074	-0.02702426768166466	-0.0049761429348530286	True	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_noanchor	P_pcc	-0.009422751962749332	-0.011638145729621305	-0.007744304195926611	True	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_noanchor	P_rmse	0.003188799049323024	0.0026396973726810487	0.003881752978228508	False	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_noanchor	P_pcc_sample	-0.013639634800889588	-0.016015153404463363	-0.011311349870658845	True	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_anchor	P_pcc	-0.006227926189829147	-0.011297412209711494	-0.0016918670187735826	True	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_anchor	P_rmse	0.019304934708265914	0.016233316362356677	0.02281685158245602	False	hurts
+pancreas	gene_batch_fraction	0.0	0	dssc3_anchor	P_pcc_sample	-0.0005400635950822963	-0.005352040821319573	0.00452695981591524	True	no clear effect
+pancreas	gene_batch_fraction	0.0	0	nusvr	P_pcc	0.004939498276399279	0.0036217092377086894	0.00640981277963123	True	helps
+pancreas	gene_batch_fraction	0.0	0	nusvr	P_rmse	-0.0027282797607290354	-0.003350262692016976	-0.0021418110084505124	False	helps
+pancreas	gene_batch_fraction	0.0	0	nusvr	P_pcc_sample	0.004604445406423019	0.003025748671456588	0.006388991730506366	True	helps
+pancreas	gene_batch_fraction	0.0	0	trimmed_nnls	P_pcc	0.020822389890662873	0.017882047109721976	0.023767621622747006	True	helps
+pancreas	gene_batch_fraction	0.0	0	trimmed_nnls	P_rmse	-0.0099685221716979	-0.011085521671920161	-0.008951889093323038	False	helps
+pancreas	gene_batch_fraction	0.0	0	trimmed_nnls	P_pcc_sample	0.026820695068189626	0.022960576578280954	0.03104454173158736	True	helps
+pancreas	gene_batch_fraction	0.0	0	wnnls	P_pcc	0.009968558182717802	0.007910263525707579	0.011888210190493478	True	helps
+pancreas	gene_batch_fraction	0.0	0	wnnls	P_rmse	-0.005012687865553367	-0.005768438668634275	-0.004186516708569188	False	helps
+pancreas	gene_batch_fraction	0.0	0	wnnls	P_pcc_sample	0.010290789186362503	0.00800615894012117	0.012553095079680809	True	helps
+pancreas	gene_batch_fraction	0.05	0	dssc3_noanchor	P_pcc	-0.4501860351770405	-0.4930873525285675	-0.4118126352483479	True	hurts
+pancreas	gene_batch_fraction	0.05	0	dssc3_noanchor	P_rmse	0.1295671850520892	0.12293246895455198	0.1377114823379718	False	hurts
+pancreas	gene_batch_fraction	0.05	0	dssc3_noanchor	P_pcc_sample	-0.38789604543083167	-0.43196120240089597	-0.34764747023915066	True	hurts
+pancreas	gene_batch_fraction	0.05	0	dssc3_anchor	P_pcc	0.015004305161382514	0.008515601304858057	0.02222532969575136	True	helps
+pancreas	gene_batch_fraction	0.05	0	dssc3_anchor	P_rmse	0.014116853480271585	0.01111583286542437	0.017605951383711748	False	hurts
+pancreas	gene_batch_fraction	0.05	0	dssc3_anchor	P_pcc_sample	0.027037090943204944	0.02034286590958677	0.03469076086387499	True	helps
+pancreas	gene_batch_fraction	0.05	0	nusvr	P_pcc	-0.021215374977774037	-0.026499384439155345	-0.01652806823468723	True	hurts
+pancreas	gene_batch_fraction	0.05	0	nusvr	P_rmse	0.006377755523099868	0.005196314071402899	0.0075436049920234146	False	hurts
+pancreas	gene_batch_fraction	0.05	0	nusvr	P_pcc_sample	-0.020646711412602325	-0.02574673998994456	-0.015806432458396722	True	hurts
+pancreas	gene_batch_fraction	0.05	0	trimmed_nnls	P_pcc	0.12489424170322316	0.10612574953270602	0.14670625812368843	True	helps
+pancreas	gene_batch_fraction	0.05	0	trimmed_nnls	P_rmse	-0.04316614856967667	-0.047791509501350596	-0.03908183267158738	False	helps
+pancreas	gene_batch_fraction	0.05	0	trimmed_nnls	P_pcc_sample	0.1518871511440849	0.13198007020622005	0.1770894262826678	True	helps
+pancreas	gene_batch_fraction	0.05	0	wnnls	P_pcc	0.021860545038892898	0.009331106028008606	0.0353018177031913	True	helps
+pancreas	gene_batch_fraction	0.05	0	wnnls	P_rmse	-0.003249632754010051	-0.00659358652570496	4.6773406257458556e-05	False	no clear effect
+pancreas	gene_batch_fraction	0.05	0	wnnls	P_pcc_sample	0.03264242329452427	0.02203704462775017	0.04428476637072733	True	helps
+pancreas	gene_batch_fraction	0.1	0	dssc3_noanchor	P_pcc	-0.8694577562829753	-0.9222758924030803	-0.8171037661769636	True	hurts
+pancreas	gene_batch_fraction	0.1	0	dssc3_noanchor	P_rmse	0.3101848487709849	0.3005747179526273	0.32019955021190605	False	hurts
+pancreas	gene_batch_fraction	0.1	0	dssc3_noanchor	P_pcc_sample	-0.8444076790599988	-0.894757735325782	-0.7947747271700975	True	hurts
+pancreas	gene_batch_fraction	0.1	0	dssc3_anchor	P_pcc	-0.2654840600871119	-0.3051222002538021	-0.2239140401480981	True	hurts
+pancreas	gene_batch_fraction	0.1	0	dssc3_anchor	P_rmse	0.08888339632610624	0.08060968289594309	0.09745374338028118	False	hurts
+pancreas	gene_batch_fraction	0.1	0	dssc3_anchor	P_pcc_sample	-0.2918580022840176	-0.33286049623371494	-0.25132855646105373	True	hurts
+pancreas	gene_batch_fraction	0.1	0	nusvr	P_pcc	-0.011841344743868554	-0.015573986773149922	-0.00799874656009755	True	hurts
+pancreas	gene_batch_fraction	0.1	0	nusvr	P_rmse	0.004726285910103371	0.0031801969692869165	0.006022022278299612	False	hurts
+pancreas	gene_batch_fraction	0.1	0	nusvr	P_pcc_sample	-0.01870598013936553	-0.02414257560875736	-0.013297905900335133	True	hurts
+pancreas	gene_batch_fraction	0.1	0	trimmed_nnls	P_pcc	0.020311626072315514	0.017422140761664023	0.02342737701321774	True	helps
+pancreas	gene_batch_fraction	0.1	0	trimmed_nnls	P_rmse	-0.011428852795772548	-0.012822853950898203	-0.010183141370897288	False	helps
+pancreas	gene_batch_fraction	0.1	0	trimmed_nnls	P_pcc_sample	0.026344469874440946	0.02212423152210661	0.03171748198096523	True	helps
+pancreas	gene_batch_fraction	0.1	0	wnnls	P_pcc	-0.014878609038884827	-0.02199245139202254	-0.009372835307703206	True	hurts
+pancreas	gene_batch_fraction	0.1	0	wnnls	P_rmse	0.00839064404190036	0.005449542664071637	0.011862891459259641	False	hurts
+pancreas	gene_batch_fraction	0.1	0	wnnls	P_pcc_sample	-0.013352368608515741	-0.020997645966713486	-0.006646892503791172	True	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_noanchor	P_pcc	-0.5850875024605093	-0.6258634780147992	-0.5440049931914182	True	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_noanchor	P_rmse	0.17830400632235016	0.1736438183954799	0.182875173959237	False	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_noanchor	P_pcc_sample	-0.6092871986953406	-0.6482425752168806	-0.5734971016674185	True	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_anchor	P_pcc	-0.1255747765612114	-0.13823668873971565	-0.11157711534891585	True	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_anchor	P_rmse	0.06540593923542161	0.058764344151131666	0.07279606538091773	False	hurts
+pancreas	gene_batch_fraction	0.2	0	dssc3_anchor	P_pcc_sample	-0.121217081516237	-0.1368404166702309	-0.1090720742248019	True	hurts
+pancreas	gene_batch_fraction	0.2	0	nusvr	P_pcc	0.02247334502741083	0.018130085030681777	0.027919371931113934	True	helps
+pancreas	gene_batch_fraction	0.2	0	nusvr	P_rmse	-0.008377617919336292	-0.010102651172084974	-0.006864300614406436	False	helps
+pancreas	gene_batch_fraction	0.2	0	nusvr	P_pcc_sample	0.03189358243775986	0.02590692952888352	0.03815489908848131	True	helps
+pancreas	gene_batch_fraction	0.2	0	trimmed_nnls	P_pcc	0.034751083948254324	0.030219106557827204	0.03968851407301292	True	helps
+pancreas	gene_batch_fraction	0.2	0	trimmed_nnls	P_rmse	-0.014090045751243827	-0.015372892850101278	-0.012833097808047065	False	helps
+pancreas	gene_batch_fraction	0.2	0	trimmed_nnls	P_pcc_sample	0.04677957471866989	0.04017141072931317	0.053568177081811656	True	helps
+pancreas	gene_batch_fraction	0.2	0	wnnls	P_pcc	-0.0026713459998356504	-0.00916403770652974	0.004535549083651659	True	no clear effect
+pancreas	gene_batch_fraction	0.2	0	wnnls	P_rmse	0.00320264956728554	-0.0005596251095780185	0.006883660931869488	False	no clear effect
+pancreas	gene_batch_fraction	0.2	0	wnnls	P_pcc_sample	0.015601106100614603	0.010520448345220684	0.020527974615891564	True	helps
+pancreas	gene_batch_fraction	0.4	0	dssc3_noanchor	P_pcc	-0.7647272193840181	-0.8197941689888966	-0.7151824364382059	True	hurts
+pancreas	gene_batch_fraction	0.4	0	dssc3_noanchor	P_rmse	0.2747607862384654	0.26756595145763246	0.2830132211531775	False	hurts
+pancreas	gene_batch_fraction	0.4	0	dssc3_noanchor	P_pcc_sample	-0.7334186500948117	-0.7868453419206028	-0.6850515769838009	True	hurts
+pancreas	gene_batch_fraction	0.4	0	dssc3_anchor	P_pcc	-0.2884265208279113	-0.3238134553922542	-0.2564389230389892	True	hurts
+pancreas	gene_batch_fraction	0.4	0	dssc3_anchor	P_rmse	0.08876892425050655	0.08186553845969889	0.09536515786485145	False	hurts
+pancreas	gene_batch_fraction	0.4	0	dssc3_anchor	P_pcc_sample	-0.26108142729167316	-0.29810637028763703	-0.2291346377608955	True	hurts
+pancreas	gene_batch_fraction	0.4	0	nusvr	P_pcc	0.027002431256850312	0.022439090573892866	0.03171657814946197	True	helps
+pancreas	gene_batch_fraction	0.4	0	nusvr	P_rmse	-0.004723933600757124	-0.006267957657730635	-0.0031573463195480518	False	helps
+pancreas	gene_batch_fraction	0.4	0	nusvr	P_pcc_sample	0.02757630725216409	0.021655445421529314	0.03378296287156087	True	helps
+pancreas	gene_batch_fraction	0.4	0	trimmed_nnls	P_pcc	0.09432358932648244	0.0804771586676814	0.11233312496464885	True	helps
+pancreas	gene_batch_fraction	0.4	0	trimmed_nnls	P_rmse	-0.029382418799321464	-0.03257947649826194	-0.026068505115385474	False	helps
+pancreas	gene_batch_fraction	0.4	0	trimmed_nnls	P_pcc_sample	0.10540956769803977	0.09131212477630345	0.12239796138500537	True	helps
+pancreas	gene_batch_fraction	0.4	0	wnnls	P_pcc	0.07166108455031972	0.053139093059580686	0.09087027985955728	True	helps
+pancreas	gene_batch_fraction	0.4	0	wnnls	P_rmse	-0.012325897134525268	-0.017855200804521368	-0.006385011516672797	False	helps
+pancreas	gene_batch_fraction	0.4	0	wnnls	P_pcc_sample	0.09427427163673241	0.07361358967071843	0.11550240936989307	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_noanchor	P_pcc	-0.009422751962749332	-0.011638145729621305	-0.007744304195926611	True	hurts
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_noanchor	P_rmse	0.003188799049323024	0.0026396973726810487	0.003881752978228508	False	hurts
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_noanchor	P_pcc_sample	-0.013639634800889588	-0.016015153404463363	-0.011311349870658845	True	hurts
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_anchor	P_pcc	-0.006227926189829147	-0.011297412209711494	-0.0016918670187735826	True	hurts
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_anchor	P_rmse	0.019304934708265914	0.016233316362356677	0.02281685158245602	False	hurts
+pancreas	natural_batch	intra:segerstolpe	0	dssc3_anchor	P_pcc_sample	-0.0005400635950822963	-0.005352040821319573	0.00452695981591524	True	no clear effect
+pancreas	natural_batch	intra:segerstolpe	0	nusvr	P_pcc	0.004939498276399279	0.0036217092377086894	0.00640981277963123	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	nusvr	P_rmse	-0.0027282797607290354	-0.003350262692016976	-0.0021418110084505124	False	helps
+pancreas	natural_batch	intra:segerstolpe	0	nusvr	P_pcc_sample	0.004604445406423019	0.003025748671456588	0.006388991730506366	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	trimmed_nnls	P_pcc	0.020822389890662873	0.017882047109721976	0.023767621622747006	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	trimmed_nnls	P_rmse	-0.0099685221716979	-0.011085521671920161	-0.008951889093323038	False	helps
+pancreas	natural_batch	intra:segerstolpe	0	trimmed_nnls	P_pcc_sample	0.026820695068189626	0.022960576578280954	0.03104454173158736	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	wnnls	P_pcc	0.009968558182717802	0.007910263525707579	0.011888210190493478	True	helps
+pancreas	natural_batch	intra:segerstolpe	0	wnnls	P_rmse	-0.005012687865553367	-0.005768438668634275	-0.004186516708569188	False	helps
+pancreas	natural_batch	intra:segerstolpe	0	wnnls	P_pcc_sample	0.010290789186362503	0.00800615894012117	0.012553095079680809	True	helps
+pancreas	natural_batch	inter:baron	0	dssc3_noanchor	P_pcc	-0.42008776098996814	-0.4641365758101201	-0.3807994641496889	True	hurts
+pancreas	natural_batch	inter:baron	0	dssc3_noanchor	P_rmse	0.12149672807147655	0.11649272503845966	0.12752385862396867	False	hurts
+pancreas	natural_batch	inter:baron	0	dssc3_noanchor	P_pcc_sample	-0.3888081811970331	-0.42762461081352793	-0.3532588589775059	True	hurts
+pancreas	natural_batch	inter:baron	0	dssc3_anchor	P_pcc	0.13813771970907207	0.09491707635073306	0.17868681431841368	True	helps
+pancreas	natural_batch	inter:baron	0	dssc3_anchor	P_rmse	-0.024714425466253506	-0.03370235346879765	-0.015137292900827493	False	helps
+pancreas	natural_batch	inter:baron	0	dssc3_anchor	P_pcc_sample	0.1378186110184645	0.09525489323087774	0.17591345753428977	True	helps
+pancreas	natural_batch	inter:baron	0	nusvr	P_pcc	0.0994980707958425	0.07802628662182945	0.11846903977095682	True	helps
+pancreas	natural_batch	inter:baron	0	nusvr	P_rmse	-0.022473773148690007	-0.02644347986900717	-0.017791742306695613	False	helps
+pancreas	natural_batch	inter:baron	0	nusvr	P_pcc_sample	0.07483171667739752	0.0550146802085916	0.09513496434037522	True	helps
+pancreas	natural_batch	inter:baron	0	trimmed_nnls	P_pcc	0.14749586414608318	0.12026282947254763	0.17718510152362935	True	helps
+pancreas	natural_batch	inter:baron	0	trimmed_nnls	P_rmse	-0.025615750099664436	-0.03127961473417537	-0.020122962377268835	False	helps
+pancreas	natural_batch	inter:baron	0	trimmed_nnls	P_pcc_sample	0.14905420080604392	0.12434903338403586	0.17605861682510782	True	helps
+pancreas	natural_batch	inter:baron	0	wnnls	P_pcc	0.009062841215223605	-0.0028453669885165037	0.021982821148230303	True	no clear effect
+pancreas	natural_batch	inter:baron	0	wnnls	P_rmse	-0.002156541980444626	-0.005542434506901858	0.0013162974228625955	False	no clear effect
+pancreas	natural_batch	inter:baron	0	wnnls	P_pcc_sample	-0.014549445958573992	-0.025490658849989373	-0.0036808313420791166	True	hurts
+pancreas	natural_batch	inter:muraro	0	dssc3_noanchor	P_pcc	-0.12484003053779558	-0.14091724370490388	-0.10943299480257285	True	hurts
+pancreas	natural_batch	inter:muraro	0	dssc3_noanchor	P_rmse	0.02768530534238925	0.023631703527174072	0.03239782719366255	False	hurts
+pancreas	natural_batch	inter:muraro	0	dssc3_noanchor	P_pcc_sample	-0.13800346780891937	-0.1568300244909619	-0.11648838330040891	True	hurts
+pancreas	natural_batch	inter:muraro	0	dssc3_anchor	P_pcc	0.01797546722306831	0.004679431205699955	0.032132947975676354	True	helps
+pancreas	natural_batch	inter:muraro	0	dssc3_anchor	P_rmse	-0.010054116996022877	-0.014804193699773207	-0.005010229744632254	False	helps
+pancreas	natural_batch	inter:muraro	0	dssc3_anchor	P_pcc_sample	0.020191759981674107	0.006814961465483898	0.0371910552077246	True	helps
+pancreas	natural_batch	inter:muraro	0	nusvr	P_pcc	-0.17278883237908071	-0.1978115349552728	-0.14944762592942312	True	hurts
+pancreas	natural_batch	inter:muraro	0	nusvr	P_rmse	0.03726264152529679	0.03142873527202698	0.04346577577671774	False	hurts
+pancreas	natural_batch	inter:muraro	0	nusvr	P_pcc_sample	-0.19752731969763537	-0.2274288891149912	-0.16974438781153206	True	hurts
+pancreas	natural_batch	inter:muraro	0	trimmed_nnls	P_pcc	0.09149474172088545	0.06909251490223796	0.11274720428086951	True	helps
+pancreas	natural_batch	inter:muraro	0	trimmed_nnls	P_rmse	-0.03656975927890299	-0.04210267928397468	-0.03054419247623573	False	helps
+pancreas	natural_batch	inter:muraro	0	trimmed_nnls	P_pcc_sample	0.10017896847507402	0.07601291608395895	0.12104310807040637	True	helps
+pancreas	natural_batch	inter:muraro	0	wnnls	P_pcc	-0.06864358110624935	-0.09532689692891629	-0.04415375973516685	True	hurts
+pancreas	natural_batch	inter:muraro	0	wnnls	P_rmse	0.002773597617366813	-0.004494747557841769	0.010602398053187271	False	no clear effect
+pancreas	natural_batch	inter:muraro	0	wnnls	P_pcc_sample	-0.07818583244279831	-0.10512307811689896	-0.04927562430399508	True	hurts
+pancreas	gene_batch_fraction	0.0	1	dssc3_noanchor	P_pcc	0.0005409620356064959	0.00043804059708360543	0.0006634377813847981	True	helps
+pancreas	gene_batch_fraction	0.0	1	dssc3_noanchor	P_rmse	-0.0003051456707969108	-0.0003666060136799286	-0.0002522085381617273	False	helps
+pancreas	gene_batch_fraction	0.0	1	dssc3_noanchor	P_pcc_sample	0.0005933882960099668	0.0004621677560351811	0.0007527198290047915	True	helps
+pancreas	gene_batch_fraction	0.0	1	dssc3_anchor	P_pcc	0.00323932132160909	-0.0006299471722721216	0.007216025928566513	True	no clear effect
+pancreas	gene_batch_fraction	0.0	1	dssc3_anchor	P_rmse	0.010489742028969837	0.007677725000672232	0.013426699964768583	False	hurts
+pancreas	gene_batch_fraction	0.0	1	dssc3_anchor	P_pcc_sample	0.001808557619635609	-0.0016470750759393278	0.005636742043152842	True	no clear effect
+pancreas	gene_batch_fraction	0.0	1	nusvr	P_pcc	-0.0006002142845966674	-0.0014755690843602427	0.00036465767244628475	True	no clear effect
+pancreas	gene_batch_fraction	0.0	1	nusvr	P_rmse	0.0003651600929262741	-0.00016143383304573696	0.0008257936617484813	False	no clear effect
+pancreas	gene_batch_fraction	0.0	1	nusvr	P_pcc_sample	-0.00048217124578897597	-0.0013739896546684587	0.0007981918867000222	True	no clear effect
+pancreas	gene_batch_fraction	0.0	1	trimmed_nnls	P_pcc	0.0027078608268870097	0.0013765904306694027	0.003943699184150775	True	helps
+pancreas	gene_batch_fraction	0.0	1	trimmed_nnls	P_rmse	-0.0018494732372141068	-0.0026524110928055652	-0.0011256430631550712	False	helps
+pancreas	gene_batch_fraction	0.0	1	trimmed_nnls	P_pcc_sample	0.0028423710081529885	0.0011825653090917433	0.004763341513335636	True	helps
+pancreas	gene_batch_fraction	0.0	1	wnnls	P_pcc	0.0011524086630390062	0.0004497809411982384	0.0019554082612673576	True	helps
+pancreas	gene_batch_fraction	0.0	1	wnnls	P_rmse	-0.0005705543880233852	-0.0010236172075854563	-0.0001764538730602613	False	helps
+pancreas	gene_batch_fraction	0.0	1	wnnls	P_pcc_sample	0.0013090679169014408	0.0005242464044658557	0.0021811060652301806	True	helps
+pancreas	gene_batch_fraction	0.05	1	dssc3_noanchor	P_pcc	-0.019005717911372177	-0.021314989841872224	-0.017220555928952976	True	hurts
+pancreas	gene_batch_fraction	0.05	1	dssc3_noanchor	P_rmse	0.005791022616421657	0.00536401180240169	0.0062046967409619515	False	hurts
+pancreas	gene_batch_fraction	0.05	1	dssc3_noanchor	P_pcc_sample	-0.02162905252637748	-0.02442862767844898	-0.019072141481306187	True	hurts
+pancreas	gene_batch_fraction	0.05	1	dssc3_anchor	P_pcc	-0.009127546665606334	-0.016598385378430173	-0.000949592373377356	True	hurts
+pancreas	gene_batch_fraction	0.05	1	dssc3_anchor	P_rmse	0.021542719515476372	0.01728014615413965	0.025956613684443398	False	hurts
+pancreas	gene_batch_fraction	0.05	1	dssc3_anchor	P_pcc_sample	0.01856835230086562	0.010970405580984829	0.027086136337548382	True	helps
+pancreas	gene_batch_fraction	0.05	1	nusvr	P_pcc	0.04497161370014369	0.03644964667469652	0.05363016915028268	True	helps
+pancreas	gene_batch_fraction	0.05	1	nusvr	P_rmse	-0.017435160286714428	-0.020275561836603864	-0.014565619528790721	False	helps
+pancreas	gene_batch_fraction	0.05	1	nusvr	P_pcc_sample	0.052581884399382384	0.04225485449268731	0.06299755022429257	True	helps
+pancreas	gene_batch_fraction	0.05	1	trimmed_nnls	P_pcc	0.0862597115929048	0.07576804351569243	0.0991339495373152	True	helps
+pancreas	gene_batch_fraction	0.05	1	trimmed_nnls	P_rmse	-0.0362906436670075	-0.039128934414589735	-0.0334436062713957	False	helps
+pancreas	gene_batch_fraction	0.05	1	trimmed_nnls	P_pcc_sample	0.10936289862297777	0.09567366527620227	0.1257895983978106	True	helps
+pancreas	gene_batch_fraction	0.05	1	wnnls	P_pcc	0.0192824438754855	0.015052827504245006	0.023680222867246987	True	helps
+pancreas	gene_batch_fraction	0.05	1	wnnls	P_rmse	-0.008186507728974238	-0.009687522654723878	-0.006500448245415465	False	helps
+pancreas	gene_batch_fraction	0.05	1	wnnls	P_pcc_sample	0.017978591792403575	0.013702489877108573	0.02196673870560164	True	helps
+pancreas	gene_batch_fraction	0.1	1	dssc3_noanchor	P_pcc	-0.5722763106241602	-0.6166112502697045	-0.5264122723596679	True	hurts
+pancreas	gene_batch_fraction	0.1	1	dssc3_noanchor	P_rmse	0.1438322943156559	0.13867261829977065	0.1491265290904693	False	hurts
+pancreas	gene_batch_fraction	0.1	1	dssc3_noanchor	P_pcc_sample	-0.5981161963337114	-0.6431093829631525	-0.557287275894181	True	hurts
+pancreas	gene_batch_fraction	0.1	1	dssc3_anchor	P_pcc	0.0013788505786758165	-0.0037113037909211944	0.00678484554569023	True	no clear effect
+pancreas	gene_batch_fraction	0.1	1	dssc3_anchor	P_rmse	0.010118218048639945	0.0069106206978529405	0.013547994927864519	False	hurts
+pancreas	gene_batch_fraction	0.1	1	dssc3_anchor	P_pcc_sample	-0.000796996968730701	-0.005684071453236817	0.004377362848183516	True	no clear effect
+pancreas	gene_batch_fraction	0.1	1	nusvr	P_pcc	0.01972105576665517	0.017276952174991665	0.021990762897213755	True	helps
+pancreas	gene_batch_fraction	0.1	1	nusvr	P_rmse	-0.009861865479455174	-0.010764625521574622	-0.00887886552702262	False	helps
+pancreas	gene_batch_fraction	0.1	1	nusvr	P_pcc_sample	0.01939885366775873	0.016762573143114985	0.021917495348644372	True	helps
+pancreas	gene_batch_fraction	0.1	1	trimmed_nnls	P_pcc	0.006539879758187261	0.004147069892720049	0.009098945643882195	True	helps
+pancreas	gene_batch_fraction	0.1	1	trimmed_nnls	P_rmse	-0.004013576992550234	-0.0050435518466075266	-0.0029885751388616395	False	helps
+pancreas	gene_batch_fraction	0.1	1	trimmed_nnls	P_pcc_sample	0.003279643797020171	-0.0007520375753210933	0.006488205017884679	True	no clear effect
+pancreas	gene_batch_fraction	0.1	1	wnnls	P_pcc	0.009012171120295509	0.006494758853287946	0.01135982722337915	True	helps
+pancreas	gene_batch_fraction	0.1	1	wnnls	P_rmse	-0.0035256976798934483	-0.004643716571323296	-0.0023556283742888723	False	helps
+pancreas	gene_batch_fraction	0.1	1	wnnls	P_pcc_sample	0.002863787146659802	-0.00018449135774627478	0.005938403910594814	True	no clear effect
+pancreas	gene_batch_fraction	0.2	1	dssc3_noanchor	P_pcc	-0.5591516609047076	-0.6016962682074398	-0.5132211535145212	True	hurts
+pancreas	gene_batch_fraction	0.2	1	dssc3_noanchor	P_rmse	0.15361372000869944	0.1477337190948016	0.1591122797609153	False	hurts
+pancreas	gene_batch_fraction	0.2	1	dssc3_noanchor	P_pcc_sample	-0.591784288553868	-0.6358625056621414	-0.5510442690753055	True	hurts
+pancreas	gene_batch_fraction	0.2	1	dssc3_anchor	P_pcc	-0.0381565168301754	-0.04549417052352053	-0.03055191393668055	True	hurts
+pancreas	gene_batch_fraction	0.2	1	dssc3_anchor	P_rmse	0.024948105526987972	0.022012824845166968	0.02803270611268749	False	hurts
+pancreas	gene_batch_fraction	0.2	1	dssc3_anchor	P_pcc_sample	-0.0432266834154823	-0.051677230651664734	-0.03394514414622539	True	hurts
+pancreas	gene_batch_fraction	0.2	1	nusvr	P_pcc	0.006608412517688955	0.0038852103169413287	0.009131863698300852	True	helps
+pancreas	gene_batch_fraction	0.2	1	nusvr	P_rmse	-0.002019480657567116	-0.003098580198167571	-0.0007590867163487385	False	helps
+pancreas	gene_batch_fraction	0.2	1	nusvr	P_pcc_sample	0.00901643534507135	0.005568375790708127	0.012978825013530869	True	helps
+pancreas	gene_batch_fraction	0.2	1	trimmed_nnls	P_pcc	-0.005181682862709924	-0.008238501566159772	-0.002781584764929336	True	hurts
+pancreas	gene_batch_fraction	0.2	1	trimmed_nnls	P_rmse	0.003395348768224213	0.0023351700316165173	0.00465188156224752	False	hurts
+pancreas	gene_batch_fraction	0.2	1	trimmed_nnls	P_pcc_sample	-0.007707686238899947	-0.012214071628215323	-0.003779876399311645	True	hurts
+pancreas	gene_batch_fraction	0.2	1	wnnls	P_pcc	-0.02121616118844749	-0.025250313678362644	-0.017380479749479226	True	hurts
+pancreas	gene_batch_fraction	0.2	1	wnnls	P_rmse	0.008536119042564967	0.007293567759804297	0.009662344643979675	False	hurts
+pancreas	gene_batch_fraction	0.2	1	wnnls	P_pcc_sample	-0.02863378062121802	-0.03355914751880599	-0.02389456372670983	True	hurts
+pancreas	gene_batch_fraction	0.4	1	dssc3_noanchor	P_pcc	-0.3237845749355906	-0.37971515473162093	-0.2691943077674689	True	hurts
+pancreas	gene_batch_fraction	0.4	1	dssc3_noanchor	P_rmse	0.12202162327595495	0.11234859814093359	0.13388388632627107	False	hurts
+pancreas	gene_batch_fraction	0.4	1	dssc3_noanchor	P_pcc_sample	-0.2786866040185135	-0.34163763169214456	-0.22122227667424293	True	hurts
+pancreas	gene_batch_fraction	0.4	1	dssc3_anchor	P_pcc	-0.02695334361585089	-0.07174995665267436	0.015626050057620324	True	no clear effect
+pancreas	gene_batch_fraction	0.4	1	dssc3_anchor	P_rmse	0.001449524343132863	-0.008360807742168786	0.011011647363422798	False	no clear effect
+pancreas	gene_batch_fraction	0.4	1	dssc3_anchor	P_pcc_sample	-0.02715164884616056	-0.06404834792362406	0.014354249820784112	True	no clear effect
+pancreas	gene_batch_fraction	0.4	1	nusvr	P_pcc	-0.020761473567608935	-0.025711072200302283	-0.0165065791032487	True	hurts
+pancreas	gene_batch_fraction	0.4	1	nusvr	P_rmse	0.0029196171490806777	0.0020642826041356796	0.0037430458285291745	False	hurts
+pancreas	gene_batch_fraction	0.4	1	nusvr	P_pcc_sample	-0.019121859228738547	-0.025239237558141555	-0.013496336338038102	True	hurts
+pancreas	gene_batch_fraction	0.4	1	trimmed_nnls	P_pcc	0.4286653846438789	0.38524421400655395	0.46965919179608934	True	helps
+pancreas	gene_batch_fraction	0.4	1	trimmed_nnls	P_rmse	-0.12550585494980707	-0.13556374527990372	-0.1154661674908875	False	helps
+pancreas	gene_batch_fraction	0.4	1	trimmed_nnls	P_pcc_sample	0.5235223105633671	0.4839837354787414	0.5609934492118374	True	helps
+pancreas	gene_batch_fraction	0.4	1	wnnls	P_pcc	0.11302997305686535	0.09626365333056942	0.13010361791121808	True	helps
+pancreas	gene_batch_fraction	0.4	1	wnnls	P_rmse	-0.03845364933742168	-0.04251668769268912	-0.03470628791579413	False	helps
+pancreas	gene_batch_fraction	0.4	1	wnnls	P_pcc_sample	0.08863423124838143	0.07027767401010752	0.1074015967844124	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_noanchor	P_pcc	0.0005409620356064959	0.00043804059708360543	0.0006634377813847981	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_noanchor	P_rmse	-0.0003051456707969108	-0.0003666060136799286	-0.0002522085381617273	False	helps
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_noanchor	P_pcc_sample	0.0005933882960099668	0.0004621677560351811	0.0007527198290047915	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_anchor	P_pcc	0.00323932132160909	-0.0006299471722721216	0.007216025928566513	True	no clear effect
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_anchor	P_rmse	0.010489742028969837	0.007677725000672232	0.013426699964768583	False	hurts
+pancreas	natural_batch	intra:segerstolpe	1	dssc3_anchor	P_pcc_sample	0.001808557619635609	-0.0016470750759393278	0.005636742043152842	True	no clear effect
+pancreas	natural_batch	intra:segerstolpe	1	nusvr	P_pcc	-0.0006002142845966674	-0.0014755690843602427	0.00036465767244628475	True	no clear effect
+pancreas	natural_batch	intra:segerstolpe	1	nusvr	P_rmse	0.0003651600929262741	-0.00016143383304573696	0.0008257936617484813	False	no clear effect
+pancreas	natural_batch	intra:segerstolpe	1	nusvr	P_pcc_sample	-0.00048217124578897597	-0.0013739896546684587	0.0007981918867000222	True	no clear effect
+pancreas	natural_batch	intra:segerstolpe	1	trimmed_nnls	P_pcc	0.0027078608268870097	0.0013765904306694027	0.003943699184150775	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	trimmed_nnls	P_rmse	-0.0018494732372141068	-0.0026524110928055652	-0.0011256430631550712	False	helps
+pancreas	natural_batch	intra:segerstolpe	1	trimmed_nnls	P_pcc_sample	0.0028423710081529885	0.0011825653090917433	0.004763341513335636	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	wnnls	P_pcc	0.0011524086630390062	0.0004497809411982384	0.0019554082612673576	True	helps
+pancreas	natural_batch	intra:segerstolpe	1	wnnls	P_rmse	-0.0005705543880233852	-0.0010236172075854563	-0.0001764538730602613	False	helps
+pancreas	natural_batch	intra:segerstolpe	1	wnnls	P_pcc_sample	0.0013090679169014408	0.0005242464044658557	0.0021811060652301806	True	helps
+pancreas	natural_batch	inter:baron	1	dssc3_noanchor	P_pcc	-0.3762429754071429	-0.41022855994621105	-0.34396968079142787	True	hurts
+pancreas	natural_batch	inter:baron	1	dssc3_noanchor	P_rmse	0.11888048735487075	0.11475996996780059	0.1241022496969074	False	hurts
+pancreas	natural_batch	inter:baron	1	dssc3_noanchor	P_pcc_sample	-0.3677058828655104	-0.40054404937333277	-0.34010587773242235	True	hurts
+pancreas	natural_batch	inter:baron	1	dssc3_anchor	P_pcc	0.2407145061384225	0.19183497493108764	0.2916083359696955	True	helps
+pancreas	natural_batch	inter:baron	1	dssc3_anchor	P_rmse	-0.04993010260301382	-0.060533820731786855	-0.04013390819147958	False	helps
+pancreas	natural_batch	inter:baron	1	dssc3_anchor	P_pcc_sample	0.22956220187388132	0.18100410207651343	0.27709505828613606	True	helps
+pancreas	natural_batch	inter:baron	1	nusvr	P_pcc	0.19028574924431552	0.16410904779523192	0.21556971803465522	True	helps
+pancreas	natural_batch	inter:baron	1	nusvr	P_rmse	-0.04107724788753851	-0.04533081116360795	-0.03661163542210316	False	helps
+pancreas	natural_batch	inter:baron	1	nusvr	P_pcc_sample	0.1532474054490489	0.12846326123289914	0.18154694345541403	True	helps
+pancreas	natural_batch	inter:baron	1	trimmed_nnls	P_pcc	0.2689626564321145	0.23278759755135225	0.30912334118862184	True	helps
+pancreas	natural_batch	inter:baron	1	trimmed_nnls	P_rmse	-0.05367775080108518	-0.06183228634103061	-0.0463207511145189	False	helps
+pancreas	natural_batch	inter:baron	1	trimmed_nnls	P_pcc_sample	0.26397909061604785	0.2266089035122705	0.299923014874953	True	helps
+pancreas	natural_batch	inter:baron	1	wnnls	P_pcc	0.05705107705396861	0.03784789233235357	0.07342909999363713	True	helps
+pancreas	natural_batch	inter:baron	1	wnnls	P_rmse	-0.015075468250408397	-0.018908543716729547	-0.01078605035801748	False	helps
+pancreas	natural_batch	inter:baron	1	wnnls	P_pcc_sample	0.014627385129386772	-0.001183615517526076	0.029164583796293556	True	no clear effect
+pancreas	natural_batch	inter:muraro	1	dssc3_noanchor	P_pcc	-0.2063024623373093	-0.2277186271977474	-0.18361967547100833	True	hurts
+pancreas	natural_batch	inter:muraro	1	dssc3_noanchor	P_rmse	0.050801858752081736	0.04703203404855897	0.05538698770505354	False	hurts
+pancreas	natural_batch	inter:muraro	1	dssc3_noanchor	P_pcc_sample	-0.2217874124693875	-0.24070717034865424	-0.19952217848019102	True	hurts
+pancreas	natural_batch	inter:muraro	1	dssc3_anchor	P_pcc	-0.031050728315301424	-0.04905928978509628	-0.01279231733017881	True	hurts
+pancreas	natural_batch	inter:muraro	1	dssc3_anchor	P_rmse	0.009426519825084162	0.0045141428088727965	0.015612514203816028	False	hurts
+pancreas	natural_batch	inter:muraro	1	dssc3_anchor	P_pcc_sample	-0.022662519847042373	-0.042748253862642194	-0.0022339476960566546	True	hurts
+pancreas	natural_batch	inter:muraro	1	nusvr	P_pcc	-0.16027632949931236	-0.18815088737883434	-0.1346191800313546	True	hurts
+pancreas	natural_batch	inter:muraro	1	nusvr	P_rmse	0.030786926189393965	0.025358716202334073	0.0363848267324986	False	hurts
+pancreas	natural_batch	inter:muraro	1	nusvr	P_pcc_sample	-0.17719020164970467	-0.21223311562189717	-0.1489037508147934	True	hurts
+pancreas	natural_batch	inter:muraro	1	trimmed_nnls	P_pcc	0.05818613677506945	0.03830275495865002	0.07364558447531169	True	helps
+pancreas	natural_batch	inter:muraro	1	trimmed_nnls	P_rmse	-0.023797446901088523	-0.028643370765103662	-0.01875489717135084	False	helps
+pancreas	natural_batch	inter:muraro	1	trimmed_nnls	P_pcc_sample	0.04568828884406617	0.02124889461411042	0.06679824135864808	True	helps
+pancreas	natural_batch	inter:muraro	1	wnnls	P_pcc	-0.09397582904221524	-0.11265396938284318	-0.07665208923214092	True	hurts
+pancreas	natural_batch	inter:muraro	1	wnnls	P_rmse	0.016479697669561755	0.011276219137786505	0.022291892963650677	False	hurts
+pancreas	natural_batch	inter:muraro	1	wnnls	P_pcc_sample	-0.08627759519248113	-0.10835915034218369	-0.06347175940150807	True	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_noanchor	P_pcc	-0.0003517720138661584	-0.0005209674573075391	-0.0001877256803904632	True	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_noanchor	P_rmse	0.00015742005088470457	6.0779780010364155e-05	0.00026730614784878734	False	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_noanchor	P_pcc_sample	-0.00041915347024956695	-0.0007713790529318947	-0.00011476149613791075	True	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_anchor	P_pcc	-0.029013144254573797	-0.03323833416968147	-0.02574695635523158	True	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_anchor	P_rmse	0.027479156740004472	0.024358009643291042	0.031123565615322774	False	hurts
+pancreas	gene_batch_fraction	0.0	2	dssc3_anchor	P_pcc_sample	-0.023570224137805185	-0.027762933606067422	-0.01958812408507181	True	hurts
+pancreas	gene_batch_fraction	0.0	2	nusvr	P_pcc	0.0009868444683258648	0.00018976348602418871	0.001636506711708635	True	helps
+pancreas	gene_batch_fraction	0.0	2	nusvr	P_rmse	-0.0005311353954440198	-0.0009679033366907942	-3.620608722074513e-05	False	helps
+pancreas	gene_batch_fraction	0.0	2	nusvr	P_pcc_sample	0.0009974048750620579	3.18753825891277e-05	0.0018428772110483907	True	helps
+pancreas	gene_batch_fraction	0.0	2	trimmed_nnls	P_pcc	0.0025544220394690953	0.001388693846391073	0.003902150882843768	True	helps
+pancreas	gene_batch_fraction	0.0	2	trimmed_nnls	P_rmse	-0.0017821179142688132	-0.0025412005612311713	-0.0010441429212982953	False	helps
+pancreas	gene_batch_fraction	0.0	2	trimmed_nnls	P_pcc_sample	0.004712418978082056	0.0029930523020574836	0.006733767982439465	True	helps
+pancreas	gene_batch_fraction	0.0	2	wnnls	P_pcc	0.0030765358136265464	0.0023900066347857297	0.0037449660699570893	True	helps
+pancreas	gene_batch_fraction	0.0	2	wnnls	P_rmse	-0.001595457419937829	-0.001969042117775612	-0.0011990709738308298	False	helps
+pancreas	gene_batch_fraction	0.0	2	wnnls	P_pcc_sample	0.00216112991897488	0.0015754671586923452	0.002866809967288933	True	helps
+pancreas	gene_batch_fraction	0.05	2	dssc3_noanchor	P_pcc	-0.012140945793661873	-0.0147285672781755	-0.009868888205414943	True	hurts
+pancreas	gene_batch_fraction	0.05	2	dssc3_noanchor	P_rmse	0.002536450654638381	0.0018683199391835807	0.003258924378823556	False	hurts
+pancreas	gene_batch_fraction	0.05	2	dssc3_noanchor	P_pcc_sample	-0.01601935737684468	-0.019473139750865297	-0.012291485883229722	True	hurts
+pancreas	gene_batch_fraction	0.05	2	dssc3_anchor	P_pcc	-0.013300783161575347	-0.017407587279896553	-0.009586053861573879	True	hurts
+pancreas	gene_batch_fraction	0.05	2	dssc3_anchor	P_rmse	0.018690989850245407	0.01594265319987542	0.02165510090411244	False	hurts
+pancreas	gene_batch_fraction	0.05	2	dssc3_anchor	P_pcc_sample	0.00046840522779856286	-0.003501023955453131	0.004316384860812729	True	no clear effect
+pancreas	gene_batch_fraction	0.05	2	nusvr	P_pcc	0.0003771273402084496	-0.0006419567165181827	0.001477437969056451	True	no clear effect
+pancreas	gene_batch_fraction	0.05	2	nusvr	P_rmse	0.00044681480664603146	6.802819162929492e-05	0.0007983257120078456	False	hurts
+pancreas	gene_batch_fraction	0.05	2	nusvr	P_pcc_sample	0.000851713302135737	-0.0005458927116352569	0.002077934661280087	True	no clear effect
+pancreas	gene_batch_fraction	0.05	2	trimmed_nnls	P_pcc	0.08117508925079253	0.06759350000235667	0.0957926640423193	True	helps
+pancreas	gene_batch_fraction	0.05	2	trimmed_nnls	P_rmse	-0.03289463627488688	-0.03616162947966402	-0.029671565286882508	False	helps
+pancreas	gene_batch_fraction	0.05	2	trimmed_nnls	P_pcc_sample	0.10986533924706543	0.09346636906163013	0.12957701086826706	True	helps
+pancreas	gene_batch_fraction	0.05	2	wnnls	P_pcc	0.013690553112846504	0.007522862824224994	0.021244841008304684	True	helps
+pancreas	gene_batch_fraction	0.05	2	wnnls	P_rmse	-0.0032928647466156646	-0.00529795126066675	-0.0015936238239600664	False	helps
+pancreas	gene_batch_fraction	0.05	2	wnnls	P_pcc_sample	0.01628075291366715	0.009685471137196191	0.023542799484465037	True	helps
+pancreas	gene_batch_fraction	0.1	2	dssc3_noanchor	P_pcc	-0.0012560664391116916	-0.001855425266524871	-0.0007407464732856863	True	hurts
+pancreas	gene_batch_fraction	0.1	2	dssc3_noanchor	P_rmse	0.0006768997051462972	0.00036129947591546035	0.0010353138374499201	False	hurts
+pancreas	gene_batch_fraction	0.1	2	dssc3_noanchor	P_pcc_sample	-0.0016107954874011732	-0.0025935559095358134	-0.0006981197423445842	True	hurts
+pancreas	gene_batch_fraction	0.1	2	dssc3_anchor	P_pcc	-0.029300340298984207	-0.03305255731562691	-0.026018887025959024	True	hurts
+pancreas	gene_batch_fraction	0.1	2	dssc3_anchor	P_rmse	0.027858318748334172	0.024660231823910247	0.031429316031792304	False	hurts
+pancreas	gene_batch_fraction	0.1	2	dssc3_anchor	P_pcc_sample	-0.021188282981984607	-0.024635731360772715	-0.018617877912258923	True	hurts
+pancreas	gene_batch_fraction	0.1	2	nusvr	P_pcc	0.0008587049367270172	2.631298780453317e-06	0.0015787127650307318	True	helps
+pancreas	gene_batch_fraction	0.1	2	nusvr	P_rmse	-0.0005036045237322637	-0.0009531464928679382	2.720428162052538e-05	False	no clear effect
+pancreas	gene_batch_fraction	0.1	2	nusvr	P_pcc_sample	0.0006792928855418046	-0.00033325672200445463	0.0015928573591641733	True	no clear effect
+pancreas	gene_batch_fraction	0.1	2	trimmed_nnls	P_pcc	0.0013383728280496054	-3.168667701015924e-05	0.0027642688140927536	True	no clear effect
+pancreas	gene_batch_fraction	0.1	2	trimmed_nnls	P_rmse	-0.0011182441964024126	-0.001927522920037747	-0.000256037539427092	False	helps
+pancreas	gene_batch_fraction	0.1	2	trimmed_nnls	P_pcc_sample	0.003240836113108214	0.0014629414322209822	0.005121696709278511	True	helps
+pancreas	gene_batch_fraction	0.1	2	wnnls	P_pcc	0.002974596325341361	0.002237015412172652	0.0036880894220114114	True	helps
+pancreas	gene_batch_fraction	0.1	2	wnnls	P_rmse	-0.001534323760431902	-0.001916274268591225	-0.0011255378875922731	False	helps
+pancreas	gene_batch_fraction	0.1	2	wnnls	P_pcc_sample	0.0020575187675523354	0.0014558786015523351	0.0027583088126724915	True	helps
+pancreas	gene_batch_fraction	0.2	2	dssc3_noanchor	P_pcc	-0.9338462153799881	-0.9783168940925674	-0.882918641304009	True	hurts
+pancreas	gene_batch_fraction	0.2	2	dssc3_noanchor	P_rmse	0.32052451888880135	0.3131507632199517	0.32763679334225443	False	hurts
+pancreas	gene_batch_fraction	0.2	2	dssc3_noanchor	P_pcc_sample	-0.9184745851975658	-0.9683317573479587	-0.8662222330668472	True	hurts
+pancreas	gene_batch_fraction	0.2	2	dssc3_anchor	P_pcc	-0.3396286039867258	-0.3792332920546385	-0.30209061391065534	True	hurts
+pancreas	gene_batch_fraction	0.2	2	dssc3_anchor	P_rmse	0.10910672837715303	0.10146634222928527	0.11599393015740703	False	hurts
+pancreas	gene_batch_fraction	0.2	2	dssc3_anchor	P_pcc_sample	-0.34365586666394377	-0.3840393237353558	-0.3091720912519677	True	hurts
+pancreas	gene_batch_fraction	0.2	2	nusvr	P_pcc	0.01027428106813566	0.00794563518394136	0.012799516931901506	True	helps
+pancreas	gene_batch_fraction	0.2	2	nusvr	P_rmse	-0.005986345549119261	-0.007304071823037869	-0.004750514568493401	False	helps
+pancreas	gene_batch_fraction	0.2	2	nusvr	P_pcc_sample	0.011339604266200842	0.0087905619779494	0.014752789341907206	True	helps
+pancreas	gene_batch_fraction	0.2	2	trimmed_nnls	P_pcc	0.007883432109735744	0.0059381293548483064	0.01011632056694143	True	helps
+pancreas	gene_batch_fraction	0.2	2	trimmed_nnls	P_rmse	-0.004661580051879055	-0.005750630129550182	-0.0035543568994091035	False	helps
+pancreas	gene_batch_fraction	0.2	2	trimmed_nnls	P_pcc_sample	0.010658074841721987	0.007541939874057791	0.014213714459079905	True	helps
+pancreas	gene_batch_fraction	0.2	2	wnnls	P_pcc	0.0005301862094071463	-0.0028588338416418585	0.0039234736696065345	True	no clear effect
+pancreas	gene_batch_fraction	0.2	2	wnnls	P_rmse	0.0034181468163447734	0.0012116695954519944	0.0056655491508117205	False	hurts
+pancreas	gene_batch_fraction	0.2	2	wnnls	P_pcc_sample	0.0003673596727097328	-0.0032603935674526824	0.004633782875572993	True	no clear effect
+pancreas	gene_batch_fraction	0.4	2	dssc3_noanchor	P_pcc	-0.5601961018656917	-0.6063681225289264	-0.5029841418383101	True	hurts
+pancreas	gene_batch_fraction	0.4	2	dssc3_noanchor	P_rmse	0.2441080278994845	0.2372934856373721	0.24947762295091874	False	hurts
+pancreas	gene_batch_fraction	0.4	2	dssc3_noanchor	P_pcc_sample	-0.49963975325160154	-0.5561091091373114	-0.4377578678530921	True	hurts
+pancreas	gene_batch_fraction	0.4	2	dssc3_anchor	P_pcc	-0.36387910258042694	-0.4129826173896263	-0.30644830721044636	True	hurts
+pancreas	gene_batch_fraction	0.4	2	dssc3_anchor	P_rmse	0.11992328211862918	0.11103709386800761	0.12709216838814158	False	hurts
+pancreas	gene_batch_fraction	0.4	2	dssc3_anchor	P_pcc_sample	-0.2814660760718185	-0.3385202981760344	-0.22116914126226553	True	hurts
+pancreas	gene_batch_fraction	0.4	2	nusvr	P_pcc	0.3663567031943633	0.3342306041446713	0.4023027415551057	True	helps
+pancreas	gene_batch_fraction	0.4	2	nusvr	P_rmse	-0.08926705726572391	-0.09293075254446562	-0.08556551037436369	False	helps
+pancreas	gene_batch_fraction	0.4	2	nusvr	P_pcc_sample	0.3922044737699205	0.3544369336898937	0.4352277770304628	True	helps
+pancreas	gene_batch_fraction	0.4	2	trimmed_nnls	P_pcc	0.2955539300557918	0.2708265571379287	0.32277226912479523	True	helps
+pancreas	gene_batch_fraction	0.4	2	trimmed_nnls	P_rmse	-0.07258745310684667	-0.0763570914851209	-0.06947703715657677	False	helps
+pancreas	gene_batch_fraction	0.4	2	trimmed_nnls	P_pcc_sample	0.32612668130051314	0.29986853096847077	0.35377487682459013	True	helps
+pancreas	gene_batch_fraction	0.4	2	wnnls	P_pcc	-0.20238907649639548	-0.23268095919065493	-0.17436127641453064	True	hurts
+pancreas	gene_batch_fraction	0.4	2	wnnls	P_rmse	0.07493992623697684	0.07063722906275104	0.07874638920588904	False	hurts
+pancreas	gene_batch_fraction	0.4	2	wnnls	P_pcc_sample	-0.21820217174745477	-0.24473736846785724	-0.19019292391294404	True	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_noanchor	P_pcc	-0.0003517720138661584	-0.0005209674573075391	-0.0001877256803904632	True	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_noanchor	P_rmse	0.00015742005088470457	6.0779780010364155e-05	0.00026730614784878734	False	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_noanchor	P_pcc_sample	-0.00041915347024956695	-0.0007713790529318947	-0.00011476149613791075	True	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_anchor	P_pcc	-0.029013144254573797	-0.03323833416968147	-0.02574695635523158	True	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_anchor	P_rmse	0.027479156740004472	0.024358009643291042	0.031123565615322774	False	hurts
+pancreas	natural_batch	intra:segerstolpe	2	dssc3_anchor	P_pcc_sample	-0.023570224137805185	-0.027762933606067422	-0.01958812408507181	True	hurts
+pancreas	natural_batch	intra:segerstolpe	2	nusvr	P_pcc	0.0009868444683258648	0.00018976348602418871	0.001636506711708635	True	helps
+pancreas	natural_batch	intra:segerstolpe	2	nusvr	P_rmse	-0.0005311353954440198	-0.0009679033366907942	-3.620608722074513e-05	False	helps
+pancreas	natural_batch	intra:segerstolpe	2	nusvr	P_pcc_sample	0.0009974048750620579	3.18753825891277e-05	0.0018428772110483907	True	helps
+pancreas	natural_batch	intra:segerstolpe	2	trimmed_nnls	P_pcc	0.0025544220394690953	0.001388693846391073	0.003902150882843768	True	helps
+pancreas	natural_batch	intra:segerstolpe	2	trimmed_nnls	P_rmse	-0.0017821179142688132	-0.0025412005612311713	-0.0010441429212982953	False	helps
+pancreas	natural_batch	intra:segerstolpe	2	trimmed_nnls	P_pcc_sample	0.004712418978082056	0.0029930523020574836	0.006733767982439465	True	helps
+pancreas	natural_batch	intra:segerstolpe	2	wnnls	P_pcc	0.0030765358136265464	0.0023900066347857297	0.0037449660699570893	True	helps
+pancreas	natural_batch	intra:segerstolpe	2	wnnls	P_rmse	-0.001595457419937829	-0.001969042117775612	-0.0011990709738308298	False	helps
+pancreas	natural_batch	intra:segerstolpe	2	wnnls	P_pcc_sample	0.00216112991897488	0.0015754671586923452	0.002866809967288933	True	helps
+pancreas	natural_batch	inter:baron	2	dssc3_noanchor	P_pcc	-0.38948855327701926	-0.4217623777426872	-0.3480140329024994	True	hurts
+pancreas	natural_batch	inter:baron	2	dssc3_noanchor	P_rmse	0.11958059253607511	0.11442988061301253	0.12396567941817675	False	hurts
+pancreas	natural_batch	inter:baron	2	dssc3_noanchor	P_pcc_sample	-0.3686601822122806	-0.39972528396319373	-0.3290767611737572	True	hurts
+pancreas	natural_batch	inter:baron	2	dssc3_anchor	P_pcc	0.2037419999185578	0.1554614907701468	0.25451721120237564	True	helps
+pancreas	natural_batch	inter:baron	2	dssc3_anchor	P_rmse	-0.036477289679270636	-0.047259261958004964	-0.02641739776893736	False	helps
+pancreas	natural_batch	inter:baron	2	dssc3_anchor	P_pcc_sample	0.17179603588758796	0.12416065577078805	0.22280088734344214	True	helps
+pancreas	natural_batch	inter:baron	2	nusvr	P_pcc	0.1508271406774937	0.12449195034460354	0.17809017451408346	True	helps
+pancreas	natural_batch	inter:baron	2	nusvr	P_rmse	-0.031448778433768976	-0.03673235714967146	-0.026573273954466986	False	helps
+pancreas	natural_batch	inter:baron	2	nusvr	P_pcc_sample	0.10438135935686588	0.080120857545874	0.12816347021190852	True	helps
+pancreas	natural_batch	inter:baron	2	trimmed_nnls	P_pcc	0.23204832114206897	0.19623645468116396	0.275806156275148	True	helps
+pancreas	natural_batch	inter:baron	2	trimmed_nnls	P_rmse	-0.04396967893565498	-0.05248527416989304	-0.03683027241644113	False	helps
+pancreas	natural_batch	inter:baron	2	trimmed_nnls	P_pcc_sample	0.21831484711592375	0.18428392714347253	0.25792171094252336	True	helps
+pancreas	natural_batch	inter:baron	2	wnnls	P_pcc	0.06177613002151927	0.043314934703593835	0.08206208615164101	True	helps
+pancreas	natural_batch	inter:baron	2	wnnls	P_rmse	-0.012459434617796084	-0.01674745519273312	-0.008334008392347107	False	helps
+pancreas	natural_batch	inter:baron	2	wnnls	P_pcc_sample	0.01828340582636523	0.004590870405965359	0.03156058030117783	True	helps
+pancreas	natural_batch	inter:muraro	2	dssc3_noanchor	P_pcc	-0.1254166854271318	-0.14010954180884225	-0.11106272613647608	True	hurts
+pancreas	natural_batch	inter:muraro	2	dssc3_noanchor	P_rmse	0.030879261566404137	0.02714668907503986	0.03524338296431881	False	hurts
+pancreas	natural_batch	inter:muraro	2	dssc3_noanchor	P_pcc_sample	-0.14314078405933628	-0.15785890949067707	-0.1269354253693678	True	hurts
+pancreas	natural_batch	inter:muraro	2	dssc3_anchor	P_pcc	0.0270953571991136	0.015131090757892124	0.04086301136220909	True	helps
+pancreas	natural_batch	inter:muraro	2	dssc3_anchor	P_rmse	-0.010624502313330675	-0.015063024478910126	-0.006660653293887781	False	helps
+pancreas	natural_batch	inter:muraro	2	dssc3_anchor	P_pcc_sample	0.04466711150851599	0.028701009508680493	0.06023717315882044	True	helps
+pancreas	natural_batch	inter:muraro	2	nusvr	P_pcc	-0.20366076945605505	-0.23745989260149006	-0.17411991104176142	True	hurts
+pancreas	natural_batch	inter:muraro	2	nusvr	P_rmse	0.04625694172398312	0.04032289502565755	0.05175586066116549	False	hurts
+pancreas	natural_batch	inter:muraro	2	nusvr	P_pcc_sample	-0.21765405356220313	-0.25092665839679207	-0.19110120665412383	True	hurts
+pancreas	natural_batch	inter:muraro	2	trimmed_nnls	P_pcc	0.07421957610025909	0.058087802789309625	0.09251066627021062	True	helps
+pancreas	natural_batch	inter:muraro	2	trimmed_nnls	P_rmse	-0.026206893867942033	-0.03120125433507695	-0.021513111983130186	False	helps
+pancreas	natural_batch	inter:muraro	2	trimmed_nnls	P_pcc_sample	0.09148985081934158	0.07222443471594407	0.11231065218212057	True	helps
+pancreas	natural_batch	inter:muraro	2	wnnls	P_pcc	-0.09603455694836793	-0.12000028173832814	-0.07250490397049579	True	hurts
+pancreas	natural_batch	inter:muraro	2	wnnls	P_rmse	0.00873335893420829	0.0023962145334674944	0.015840187770484793	False	hurts
+pancreas	natural_batch	inter:muraro	2	wnnls	P_pcc_sample	-0.09267181538448732	-0.11735605029399121	-0.06823472861627045	True	hurts

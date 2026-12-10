@@ -4,12 +4,17 @@ datasets.zip
 data/
 *.pdf
 
-# Workflow outputs: keep only the published merged table and results page
+# Workflow outputs: keep only the published results the README and web app cite (about 3 MB)
 runs/*
 !runs/core/
 runs/core/*
 !runs/core/bulk.tsv
 !runs/core/report.html
+!runs/challenges/
+runs/challenges/*
+!runs/challenges/full/
+!runs/dna/
+!runs/applications/
 logs/
 .snakemake/
 

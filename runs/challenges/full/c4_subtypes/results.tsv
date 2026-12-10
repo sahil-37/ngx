@@ -1,0 +1,619 @@
+challenge	dataset	stressor	level	seed	arm	role	seconds	metric	value	higher_is_better	pair
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	P_pcc	0.46712329243379447	True	
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	P_rmse	0.15238511892589954	False	
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	P_pcc_sample	0.4996237345326302	True	
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	pair_err_corr	-0.40584312697839864	True	
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	pair_rmse	0.1588913326317818	False	
+c4_subtypes	wholeblood	reference	lm22	0	ols_all	baseline	0.014353036880493164	pair_pcc	0.6443594812480609	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	P_pcc	0.4493316569453209	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	P_rmse	0.1686387706743737	False	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	P_pcc_sample	0.46366713724695746	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	pair_err_corr	-0.7241851911462986	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	pair_rmse	0.11080743690412376	False	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_all	mitigation	0.005940914154052734	pair_pcc	0.6350773796148816	True	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	P_pcc	0.45225719671643694	True	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	P_rmse	0.16882185419729265	False	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	P_pcc_sample	0.4658611575734058	True	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	pair_err_corr	-0.7116748747856299	True	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	pair_rmse	0.10977939369257536	False	
+c4_subtypes	wholeblood	reference	lm22	0	ridge_all	mitigation	0.39574503898620605	pair_pcc	0.6245184649435591	True	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	P_pcc	0.4481394639209617	True	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	P_rmse	0.16899012720277057	False	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	P_pcc_sample	0.4627556479642741	True	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	pair_err_corr	-0.7265195318701311	True	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	pair_rmse	0.11071938622523479	False	
+c4_subtypes	wholeblood	reference	lm22	0	elasticnet_all	mitigation	0.012125968933105469	pair_pcc	0.6361763167766965	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	P_pcc	0.8507146136543137	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	P_rmse	0.08205794127127262	False	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	P_pcc_sample	0.8486499897897272	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	pair_err_corr	-0.3331800310586141	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	pair_rmse	0.11128107668152828	False	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_all	mitigation	2.975417137145996	pair_pcc	0.8278624371513001	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	P_pcc	0.37025933126563343	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	P_rmse	0.19281980364604948	False	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	P_pcc_sample	0.2581639761830292	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	pair_err_corr	-0.5522607402975866	True	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	pair_rmse	0.2153617296561017	False	
+c4_subtypes	wholeblood	reference	lm22	0	nnls_coarse	mitigation	0.008546113967895508	pair_pcc	0.6926489742553308	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	P_pcc	0.5271613820639633	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	P_rmse	0.20159330125648192	False	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	P_pcc_sample	0.40754953489545415	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	pair_err_corr	-0.4009560576744361	True	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	pair_rmse	0.18063305694554443	False	
+c4_subtypes	wholeblood	reference	lm22	0	nusvr_coarse	mitigation	0.14466404914855957	pair_pcc	0.8499743659473005	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	P_pcc	-0.2942203270292619	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	P_rmse	0.3154978215094311	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	P_pcc_sample	-0.3399067728732624	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	pair_err_corr	-0.24925609395794393	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	pair_rmse	0.3200106584857745	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ols_all	baseline	0.03664708137512207	pair_pcc	0.005540399422813841	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	P_pcc	0.27508045991273	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	P_rmse	0.2729496762212096	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	P_pcc_sample	0.12526773347013906	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	pair_err_corr	-0.12035492567974283	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	pair_rmse	0.2560436242923776	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_all	mitigation	0.045783042907714844	pair_pcc		True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	P_pcc	0.6736745139710618	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	P_rmse	0.13904400565329017	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	P_pcc_sample	0.6717355577545145	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	pair_err_corr	-0.5474295340647471	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	pair_rmse	0.16701936607328874	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nnls_markers	mitigation	0.022375106811523438	pair_pcc	0.6620186748700901	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	P_pcc	0.6765461652145721	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	P_rmse	0.13913005499438114	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	P_pcc_sample	0.671319780495852	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	pair_err_corr	-0.5423519684651011	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	pair_rmse	0.1643753350792156	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	ridge_markers	mitigation	0.029619932174682617	pair_pcc	0.3546279342739185	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	P_pcc	0.6739818127539848	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	P_rmse	0.1384049152534656	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	P_pcc_sample	0.6708723450306963	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	pair_err_corr	-0.5483066593599543	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	pair_rmse	0.16431287471462985	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	elasticnet_markers	mitigation	0.02511310577392578	pair_pcc	0.6639994911167832	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	P_pcc	0.698407056492757	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	P_rmse	0.12326021236022709	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	P_pcc_sample	0.7096607195588033	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	pair_err_corr	-0.6115410418624112	True	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	pair_rmse	0.14445680089977675	False	
+c4_subtypes	wholeblood	reference	3pbmcs	0	nusvr_markers	mitigation	0.6741859912872314	pair_pcc	0.7190688718317426	True	
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	P_pcc	0.9691070407289134	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	P_rmse	0.03580764585325684	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	P_pcc_sample	0.9655942770380685	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	pair_err_corr	-0.13535678430455797	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	pair_rmse	0.027983256958979155	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ols_all	baseline	0.13463687896728516	pair_pcc	0.9899450499965481	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	P_pcc	0.969078497997247	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	P_rmse	0.035832954083078586	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	P_pcc_sample	0.9655644257875051	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	pair_err_corr	-0.13247735271208616	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	pair_rmse	0.028026339123788196	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_all	mitigation	0.7170989513397217	pair_pcc	0.989948885390151	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	P_pcc	0.9587535118494537	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	P_rmse	0.04185456414947607	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	P_pcc_sample	0.9537328284108939	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	pair_err_corr	-0.05815552071542072	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	pair_rmse	0.029684197316921637	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nnls_markers	mitigation	0.07685613632202148	pair_pcc	0.98911655726862	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	P_pcc	0.958249872794404	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	P_rmse	0.042095317076894935	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	P_pcc_sample	0.9530939707834182	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	pair_err_corr	-0.05279591594588285	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	pair_rmse	0.029806119875257314	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	ridge_markers	mitigation	0.2656857967376709	pair_pcc	0.9890088960350398	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	P_pcc	0.9468599542217221	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	P_rmse	0.04884213222813848	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	P_pcc_sample	0.9378789376836668	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	pair_err_corr	-0.03959599018157081	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	pair_rmse	0.03177306661320839	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	elasticnet_markers	mitigation	0.13518881797790527	pair_pcc	0.9879207748988394	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	P_pcc	0.9581722821301584	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	P_rmse	0.04196849068193155	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	P_pcc_sample	0.9529810541241331	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	pair_err_corr	-0.039529365977827816	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	pair_rmse	0.030520749859659177	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	1	nusvr_markers	mitigation	21.218118906021118	pair_pcc	0.9883528200208785	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	P_pcc	0.9615613632930573	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	P_rmse	0.04065427128247112	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	P_pcc_sample	0.9586587796794822	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	pair_err_corr	-0.6223945156425132	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	pair_rmse	0.041961290940262116	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ols_all	baseline	0.15605688095092773	pair_pcc	0.9774980811830163	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	P_pcc	0.9621379232423777	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	P_rmse	0.040377214441837644	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	P_pcc_sample	0.9589744283297413	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	pair_err_corr	-0.6559236967644212	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	pair_rmse	0.041118912398604074	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_all	mitigation	0.7472729682922363	pair_pcc	0.9776400058409	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	P_pcc	0.9274075080757599	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	P_rmse	0.054679804751190574	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	P_pcc_sample	0.9189527796841067	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	pair_err_corr	-0.5888991145110761	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	pair_rmse	0.06480022372533115	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nnls_markers	mitigation	0.060610055923461914	pair_pcc	0.9145871538232273	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	P_pcc	0.726522339333307	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	P_rmse	0.11953683761628271	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	P_pcc_sample	0.7010596597340408	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	pair_err_corr	-0.4562205173367058	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	pair_rmse	0.17449217808879391	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	ridge_markers	mitigation	0.22716808319091797	pair_pcc	0.8011367485172056	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	P_pcc	0.7210334770033987	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	P_rmse	0.12328619763312694	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	P_pcc_sample	0.6957480589666099	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	pair_err_corr	-0.4376768718770564	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	pair_rmse	0.17634465855581327	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	elasticnet_markers	mitigation	0.11397814750671387	pair_pcc	0.9408941874721427	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	P_pcc	0.8324716998032405	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	P_rmse	0.08708063322964912	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	P_pcc_sample	0.8062106455754793	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	pair_err_corr	-0.4725264187701158	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	pair_rmse	0.12207709358557191	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	1	nusvr_markers	mitigation	12.033979892730713	pair_pcc	0.9152499327256459	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	P_pcc	0.9426906491014682	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	P_rmse	0.04988248053267647	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	P_pcc_sample	0.9389908089237115	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	pair_err_corr	-0.8466902618336719	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	pair_rmse	0.0645372939153328	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ols_all	baseline	0.13820695877075195	pair_pcc	0.9289209155288914	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	P_pcc	0.945701119246228	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	P_rmse	0.04848382386874411	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	P_pcc_sample	0.9411026128217351	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	pair_err_corr	-0.8901456347260114	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	pair_rmse	0.061411817509658614	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_all	mitigation	0.6459598541259766	pair_pcc	0.9317422453723183	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	P_pcc	0.9076158358359807	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	P_rmse	0.06237456802401869	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	P_pcc_sample	0.8969601756518895	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	pair_err_corr	-0.6962557357863284	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	pair_rmse	0.08239151131065835	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nnls_markers	mitigation	0.06940412521362305	pair_pcc	0.8638303496193412	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	P_pcc	0.7204294332447428	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	P_rmse	0.12195704901826755	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	P_pcc_sample	0.6960752555209749	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	pair_err_corr	-0.4014879651293304	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	pair_rmse	0.1770006694658334	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	ridge_markers	mitigation	0.2762880325317383	pair_pcc	0.694513531749094	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	P_pcc	0.7157667612855071	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	P_rmse	0.12608059056046356	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	P_pcc_sample	0.6919065261663735	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	pair_err_corr	-0.38923619712299573	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	pair_rmse	0.1784266262212827	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	elasticnet_markers	mitigation	0.13288593292236328	pair_pcc	0.901137278050487	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	P_pcc	0.8070494263368072	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	P_rmse	0.09511832043098259	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	P_pcc_sample	0.7790133942818691	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	pair_err_corr	-0.4771325800624077	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	pair_rmse	0.13499874341534734	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	1	nusvr_markers	mitigation	10.99030613899231	pair_pcc	0.8485670859212948	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	P_pcc	0.8520678771010451	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	P_rmse	0.0813687613247081	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	P_pcc_sample	0.8465080833170189	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	pair_err_corr	-0.9187551349004043	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	pair_rmse	0.12752281272233357	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ols_all	baseline	0.16118884086608887	pair_pcc	0.7130195921367439	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	P_pcc	0.8703967283428417	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	P_rmse	0.07578748350857631	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	P_pcc_sample	0.8616566510808112	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	pair_err_corr	-0.9744386787471981	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	pair_rmse	0.11787423050474151	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_all	mitigation	0.6991338729858398	pair_pcc	0.7311039849825112	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	P_pcc	0.8102734810947566	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	P_rmse	0.09620223370325955	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	P_pcc_sample	0.7945299580016427	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	pair_err_corr	-0.6173215763704155	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	pair_rmse	0.1416446885185835	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nnls_markers	mitigation	0.06794595718383789	pair_pcc	0.6545794894340646	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	P_pcc	0.6799599348958865	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	P_rmse	0.1337942981576799	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	P_pcc_sample	0.6547262807158374	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	pair_err_corr	-0.30071177586207926	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	pair_rmse	0.192093334605779	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	ridge_markers	mitigation	0.2558720111846924	pair_pcc	0.4750196844617407	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	P_pcc	0.6772840880600933	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	P_rmse	0.13954251984394855	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	P_pcc_sample	0.6525203629121684	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	pair_err_corr	-0.31216708808991744	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	pair_rmse	0.1918940503372067	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	elasticnet_markers	mitigation	0.14637112617492676	pair_pcc	0.7331107620449354	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	P_pcc	0.7385647787061899	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	P_rmse	0.11357462581365826	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	P_pcc_sample	0.7086284151367133	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	pair_err_corr	-0.4730487068296272	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	pair_rmse	0.1625642858193669	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	1	nusvr_markers	mitigation	9.931588888168335	pair_pcc	0.6632224775862825	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	P_pcc	0.7330193068531794	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	P_rmse	0.11269692465598662	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	P_pcc_sample	0.7417159760615389	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	pair_err_corr	-0.9063481916540999	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	pair_rmse	0.1834484952096815	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ols_all	baseline	0.1590418815612793	pair_pcc	0.49775072419001043	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	P_pcc	0.7859978618613985	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	P_rmse	0.09895426469834218	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	P_pcc_sample	0.7859605141946217	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	pair_err_corr	-0.986654123182048	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	pair_rmse	0.16129443928912288	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_all	mitigation	0.7313158512115479	pair_pcc	0.5321743104775	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	P_pcc	0.7211107837171421	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	P_rmse	0.12067691923399411	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	P_pcc_sample	0.7049430047419867	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	pair_err_corr	-0.6832547209033488	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	pair_rmse	0.18602771125214265	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nnls_markers	mitigation	0.08257293701171875	pair_pcc	0.4802079787889282	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	P_pcc	0.6280621669186431	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	P_rmse	0.149033394571577	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	P_pcc_sample	0.6022367565118751	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	pair_err_corr	-0.25017599302165133	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	pair_rmse	0.21272552712055387	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	ridge_markers	mitigation	0.26853513717651367	pair_pcc	0.3596975836625966	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	P_pcc	0.6314692250267997	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	P_rmse	0.15338248899455978	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	P_pcc_sample	0.6098993700654474	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	pair_err_corr	-0.31893624214736205	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	pair_rmse	0.20616737581523314	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	elasticnet_markers	mitigation	0.12667083740234375	pair_pcc	0.5649298146072698	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	P_pcc	0.6881562750484391	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	P_rmse	0.12129128323796748	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	P_pcc_sample	0.6554503024387691	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	pair_err_corr	-0.5424561997043901	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	pair_rmse	0.17371744789451038	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	1	nusvr_markers	mitigation	9.480257987976074	pair_pcc	0.4712953634226117	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	P_pcc	0.9600998138977938	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	P_rmse	0.038921284395581894	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	P_pcc_sample	0.959309296128723	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	pair_err_corr	-0.04810385575450076	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	pair_rmse	0.040035023597378316	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ols_all	baseline	0.1606590747833252	pair_pcc	0.9920744351476771	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	P_pcc	0.9600271844244246	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	P_rmse	0.03896556530812325	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	P_pcc_sample	0.9592940605741792	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	pair_err_corr	-0.04783899820938824	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	pair_rmse	0.04003744610230704	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_all	mitigation	0.6914851665496826	pair_pcc	0.9920745622143696	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	P_pcc	0.9714552685042855	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	P_rmse	0.03359948904675729	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	P_pcc_sample	0.966497859184384	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	pair_err_corr	-0.0848981231836961	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	pair_rmse	0.035948389629756994	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nnls_markers	mitigation	0.07841086387634277	pair_pcc	0.990268084607876	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	P_pcc	0.9712559698825526	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	P_rmse	0.03375143496964677	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	P_pcc_sample	0.9663970751943621	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	pair_err_corr	-0.07582842725705109	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	pair_rmse	0.03593876774982135	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	ridge_markers	mitigation	0.25142717361450195	pair_pcc	0.990280694806373	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	P_pcc	0.9654799247022342	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	P_rmse	0.03811566833408895	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	P_pcc_sample	0.9597571673643427	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	pair_err_corr	-0.00668309598963458	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	pair_rmse	0.03559132775856721	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	elasticnet_markers	mitigation	0.14765024185180664	pair_pcc	0.990490579063461	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	P_pcc	0.973114574137967	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	P_rmse	0.032340709672828635	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	P_pcc_sample	0.9683974927220205	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	pair_err_corr	-0.13517898511642254	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	pair_rmse	0.03461039586933773	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	2	nusvr_markers	mitigation	24.30242896080017	pair_pcc	0.9908318641968565	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	P_pcc	0.9519176604222397	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	P_rmse	0.04261841377413409	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	P_pcc_sample	0.9496565039278744	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	pair_err_corr	-0.771222963581807	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	pair_rmse	0.05480245966726275	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ols_all	baseline	0.22655487060546875	pair_pcc	0.9749996850395712	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	P_pcc	0.9517054096689451	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	P_rmse	0.04273030830759439	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	P_pcc_sample	0.9495824415013764	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	pair_err_corr	-0.7721157850806435	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	pair_rmse	0.05483032671098697	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_all	mitigation	0.7185540199279785	pair_pcc	0.9748694122554008	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	P_pcc	0.9498208461391167	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	P_rmse	0.04456345222099932	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	P_pcc_sample	0.9458796693054466	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	pair_err_corr	-0.5545872856445978	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	pair_rmse	0.05653502166749549	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nnls_markers	mitigation	0.07282090187072754	pair_pcc	0.9380306258354221	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	P_pcc	0.7724509339416158	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	P_rmse	0.10850657876245337	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	P_pcc_sample	0.7508936896152895	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	pair_err_corr	-0.5604934375278313	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	pair_rmse	0.15250979115627133	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	ridge_markers	mitigation	0.2495412826538086	pair_pcc	0.6757895823886599	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	P_pcc	0.7675562433907692	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	P_rmse	0.11273645718136316	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	P_pcc_sample	0.7492257202300653	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	pair_err_corr	-0.5515318098163456	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	pair_rmse	0.1550357608168469	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	elasticnet_markers	mitigation	0.13864517211914062	pair_pcc	0.9521322545384696	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	P_pcc	0.9377189563699758	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	P_rmse	0.048783412039811146	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	P_pcc_sample	0.9356140930158214	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	pair_err_corr	-0.5944168438323234	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	pair_rmse	0.06288316749109397	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.5	2	nusvr_markers	mitigation	14.96081280708313	pair_pcc	0.9329399786377661	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	P_pcc	0.9277887165809917	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	P_rmse	0.05245809685707936	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	P_pcc_sample	0.9197228157586606	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	pair_err_corr	-0.9210188779845723	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	pair_rmse	0.07700449229900741	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ols_all	baseline	0.2471308708190918	pair_pcc	0.9167213490604742	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	P_pcc	0.9276259612278741	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	P_rmse	0.05258334919006786	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	P_pcc_sample	0.9198670245470051	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	pair_err_corr	-0.9233854071393819	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	pair_rmse	0.0768876936833106	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_all	mitigation	1.2515900135040283	pair_pcc	0.9165795683317468	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	P_pcc	0.8707887046305783	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	P_rmse	0.0746402877053533	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	P_pcc_sample	0.8702884165041256	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	pair_err_corr	-0.4348693435791516	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	pair_rmse	0.1051170861957227	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nnls_markers	mitigation	0.0613408088684082	pair_pcc	0.7797204999587678	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	P_pcc	0.7606768090722905	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	P_rmse	0.11248933467214933	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	P_pcc_sample	0.7400541838439271	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	pair_err_corr	-0.4110484719964699	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	pair_rmse	0.15763139081163094	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	ridge_markers	mitigation	0.2404320240020752	pair_pcc	0.658679104423158	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	P_pcc	0.7587768710120913	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	P_rmse	0.11621296502704517	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	P_pcc_sample	0.7404728529677916	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	pair_err_corr	-0.40182078849449526	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	pair_rmse	0.15858840088738316	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	elasticnet_markers	mitigation	0.1195371150970459	pair_pcc	0.9066035698700531	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	P_pcc	0.8730277984673727	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	P_rmse	0.07293950685617781	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	P_pcc_sample	0.8521024238981634	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	pair_err_corr	-0.5123968403148031	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	pair_rmse	0.10021128453771304	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.75	2	nusvr_markers	mitigation	13.157302856445312	pair_pcc	0.8679812382233274	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	P_pcc	0.8483597572944759	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	P_rmse	0.07795932494074582	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	P_pcc_sample	0.840007400871641	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	pair_err_corr	-0.9634116966062042	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	pair_rmse	0.12625563089204497	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ols_all	baseline	0.13619613647460938	pair_pcc	0.7082857934696047	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	P_pcc	0.856521738067308	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	P_rmse	0.0760754157063071	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	P_pcc_sample	0.8476848568290931	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	pair_err_corr	-0.9788611829127964	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	pair_rmse	0.12243437278515115	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_all	mitigation	0.6580181121826172	pair_pcc	0.7202031970664178	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	P_pcc	0.8220752907268316	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	P_rmse	0.08974999301009785	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	P_pcc_sample	0.8167204181950043	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	pair_err_corr	-0.5197118450970862	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	pair_rmse	0.13268872480527025	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nnls_markers	mitigation	0.06003308296203613	pair_pcc	0.6303149981364204	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	P_pcc	0.7265091162505454	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	P_rmse	0.12249036881053402	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	P_pcc_sample	0.7047215625720123	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	pair_err_corr	-0.26953252232820263	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	pair_rmse	0.17127199086680825	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	ridge_markers	mitigation	0.24033617973327637	pair_pcc	0.4676650141422221	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	P_pcc	0.7207673914552563	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	P_rmse	0.12899548370781583	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	P_pcc_sample	0.7002639573348503	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	pair_err_corr	-0.27537903629593435	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	pair_rmse	0.17398447753254714	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	elasticnet_markers	mitigation	0.11578011512756348	pair_pcc	0.722752340034398	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	P_pcc	0.8341751365070144	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	P_rmse	0.08359552286695437	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	P_pcc_sample	0.8066536757251841	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	pair_err_corr	-0.5856603037697641	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	pair_rmse	0.12122280099266837	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.9	2	nusvr_markers	mitigation	12.17006516456604	pair_pcc	0.6879539840186704	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	P_pcc	0.7458425754065805	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	P_rmse	0.10460088392199769	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	P_pcc_sample	0.7475781188080578	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	pair_err_corr	-0.9485993975216894	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	pair_rmse	0.17337073083573248	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ols_all	baseline	0.12749576568603516	pair_pcc	0.5057704045122389	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	P_pcc	0.7850667839846525	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	P_rmse	0.09597497488170827	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	P_pcc_sample	0.7818043899405546	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	pair_err_corr	-0.9891034589213853	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	pair_rmse	0.15889829854227694	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_all	mitigation	0.6627969741821289	pair_pcc	0.5411546658934576	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	P_pcc	0.7559604586167468	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	P_rmse	0.10898325943618486	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	P_pcc_sample	0.7497282343025209	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	pair_err_corr	-0.5526084313476958	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	pair_rmse	0.16473189903279703	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nnls_markers	mitigation	0.06823182106018066	pair_pcc	0.4708014179713892	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	P_pcc	0.6792907333314991	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	P_rmse	0.13576152438272404	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	P_pcc_sample	0.6611046533701251	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	pair_err_corr	-0.2091504925800091	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	pair_rmse	0.19050390306441187	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	ridge_markers	mitigation	0.2381269931793213	pair_pcc	0.33219082925803256	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	P_pcc	0.6708775469310969	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	P_rmse	0.1440329373476165	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	P_pcc_sample	0.6511505984013616	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	pair_err_corr	-0.25896123119391484	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	pair_rmse	0.19296151204498344	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	elasticnet_markers	mitigation	0.11591315269470215	pair_pcc	0.4950731011345094	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	P_pcc	0.7763546102811163	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	P_rmse	0.09737462626522325	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	P_pcc_sample	0.7467953343232455	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	pair_err_corr	-0.6360953056889771	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	pair_rmse	0.1463569680582609	False	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.95	2	nusvr_markers	mitigation	11.768024921417236	pair_pcc	0.5086504830476767	True	alpha|beta
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	P_pcc	0.9320613514346747	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	P_rmse	0.05373611804656099	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	P_pcc_sample	0.9155288867058932	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	pair_err_corr	0.013731226515180453	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	pair_rmse	0.032252175671885056	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ols_all	baseline	0.15328001976013184	pair_pcc	0.9881185812346651	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	P_pcc	0.931782462089399	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	P_rmse	0.05389702079591123	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	P_pcc_sample	0.9154633498818202	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	pair_err_corr	0.0174045199333203	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	pair_rmse	0.032256927656161095	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_all	mitigation	0.7144699096679688	pair_pcc	0.9881074238388642	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	P_pcc	0.9365593656917512	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	P_rmse	0.053008039442807325	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	P_pcc_sample	0.9182970461716397	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	pair_err_corr	0.0803615108769223	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	pair_rmse	0.035186058826756066	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nnls_markers	mitigation	0.07851123809814453	pair_pcc	0.98275775808782	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	P_pcc	0.9370538101852964	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	P_rmse	0.053006005149333964	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	P_pcc_sample	0.9186533179695372	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	pair_err_corr	0.10711131966213393	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	pair_rmse	0.03505532905916747	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	ridge_markers	mitigation	0.2740819454193115	pair_pcc	0.9822662762544392	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	P_pcc	0.9395095635484237	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	P_rmse	0.05355888920817099	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	P_pcc_sample	0.9228254185685592	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	pair_err_corr	0.16750617455353894	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	pair_rmse	0.03030010258524049	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	elasticnet_markers	mitigation	0.13354802131652832	pair_pcc	0.983610228168953	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	P_pcc	0.941767271008599	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	P_rmse	0.04953743388856036	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	P_pcc_sample	0.9232197864979973	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	pair_err_corr	0.03612954845669488	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	pair_rmse	0.029804548774744893	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.0	0	nusvr_markers	mitigation	22.946034908294678	pair_pcc	0.986136914860567	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	P_pcc	0.928797252644249	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	P_rmse	0.05504322463866642	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	P_pcc_sample	0.9123727083824249	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	pair_err_corr	-0.6011602718410423	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	pair_rmse	0.04173881067194246	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ols_all	baseline	0.15639090538024902	pair_pcc	0.9691088188620443	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	P_pcc	0.9283233239436558	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	P_rmse	0.055333153936911315	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	P_pcc_sample	0.9122726428695641	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	pair_err_corr	-0.5999047918768848	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	pair_rmse	0.041803918045474515	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_all	mitigation	0.705482006072998	pair_pcc	0.9690687405642293	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	P_pcc	0.8409920583146626	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	P_rmse	0.0886195716995431	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	P_pcc_sample	0.8151396063917262	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	pair_err_corr	-0.6049928918574309	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	pair_rmse	0.10795756041560517	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nnls_markers	mitigation	0.06819987297058105	pair_pcc	0.7615089607312533	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	P_pcc	0.8358760292357408	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	P_rmse	0.09133795290934509	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	P_pcc_sample	0.8074053105532044	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	pair_err_corr	-0.6095444649798144	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	pair_rmse	0.11218791886436165	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	ridge_markers	mitigation	0.28809309005737305	pair_pcc	0.7573384902270115	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	P_pcc	0.8268114231648965	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	P_rmse	0.09864319674726175	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	P_pcc_sample	0.794543936331252	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	pair_err_corr	-0.5556290938345441	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	pair_rmse	0.12102690626952817	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	elasticnet_markers	mitigation	0.12461280822753906	pair_pcc	0.7837188064691709	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	P_pcc	0.8604965182423406	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	P_rmse	0.0799519783350733	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	P_pcc_sample	0.8268646743140667	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	pair_err_corr	-0.6217160507371935	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	pair_rmse	0.09750756660809815	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.5	0	nusvr_markers	mitigation	15.189302921295166	pair_pcc	0.8185342651511037	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	P_pcc	0.9053179646572567	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	P_rmse	0.06395349440763742	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	P_pcc_sample	0.8832150001542156	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	pair_err_corr	-0.8717224675762286	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	pair_rmse	0.07104486992657	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ols_all	baseline	0.15735101699829102	pair_pcc	0.8948461163128818	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	P_pcc	0.9051606462054427	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	P_rmse	0.06426580548298051	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	P_pcc_sample	0.8835260111995292	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	pair_err_corr	-0.8779191837746524	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	pair_rmse	0.07058870255659314	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_all	mitigation	0.7081568241119385	pair_pcc	0.8970672173905273	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	P_pcc	0.8265660520753206	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	P_rmse	0.0920522284360807	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	P_pcc_sample	0.7876307022010545	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	pair_err_corr	-0.5182676239711641	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	pair_rmse	0.11874475844458403	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nnls_markers	mitigation	0.06041979789733887	pair_pcc	0.7145517039955271	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	P_pcc	0.7396759737583647	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	P_rmse	0.11873090292155858	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	P_pcc_sample	0.7026974184400242	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	pair_err_corr	-0.40370859003754184	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	pair_rmse	0.1599401052234093	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	ridge_markers	mitigation	0.2602238655090332	pair_pcc	0.6572383667571826	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	P_pcc	0.7433846953466443	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	P_rmse	0.12072603138696271	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	P_pcc_sample	0.7081100660264834	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	pair_err_corr	-0.39610635830578866	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	pair_rmse	0.16172264042883738	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	elasticnet_markers	mitigation	0.13730907440185547	pair_pcc	0.8688771500267403	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	P_pcc	0.8009173324084776	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	P_rmse	0.0980497052425337	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	P_pcc_sample	0.7599205136479799	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	pair_err_corr	-0.4731964991409303	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	pair_rmse	0.12999604091451827	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.75	0	nusvr_markers	mitigation	13.214713096618652	pair_pcc	0.8048621850904416	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	P_pcc	0.8018336592665619	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	P_rmse	0.09553537064351084	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	P_pcc_sample	0.7816492581766017	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	pair_err_corr	-0.9438510397681004	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	pair_rmse	0.14306590818231965	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ols_all	baseline	0.14788413047790527	pair_pcc	0.6400320136910331	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	P_pcc	0.815409649252704	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	P_rmse	0.09269512405912594	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	P_pcc_sample	0.7947428375955271	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	pair_err_corr	-0.9684093678786477	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	pair_rmse	0.13560690905950065	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_all	mitigation	0.7087359428405762	pair_pcc	0.6602737164012902	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	P_pcc	0.7477328624128528	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	P_rmse	0.11395909914021424	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	P_pcc_sample	0.7286827673575762	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	pair_err_corr	-0.6236918324759756	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	pair_rmse	0.16175334411497516	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nnls_markers	mitigation	0.06740832328796387	pair_pcc	0.5091664337761186	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	P_pcc	0.6892797492885238	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	P_rmse	0.1312543237063014	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	P_pcc_sample	0.6538508883530271	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	pair_err_corr	-0.2923379281139459	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	pair_rmse	0.1823966828518985	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	ridge_markers	mitigation	0.29262614250183105	pair_pcc	0.5002574027307444	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	P_pcc	0.691340022956568	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	P_rmse	0.1350065883311728	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	P_pcc_sample	0.6574865567030886	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	pair_err_corr	-0.2912435796711415	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	pair_rmse	0.18540659724613845	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	elasticnet_markers	mitigation	0.16788291931152344	pair_pcc	0.6250563768482149	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	P_pcc	0.7311288989271861	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	P_rmse	0.11384626384485476	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	P_pcc_sample	0.701811968041625	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	pair_err_corr	-0.5466214584063751	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	pair_rmse	0.16208399043755853	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.9	0	nusvr_markers	mitigation	12.764838218688965	pair_pcc	0.4827499994096611	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	P_pcc	0.6904529444712202	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	P_rmse	0.1243493518110975	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	P_pcc_sample	0.6851694577299543	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	pair_err_corr	-0.9266128475075012	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	pair_rmse	0.19761076363120814	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ols_all	baseline	0.14506292343139648	pair_pcc	0.4617712383162916	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	P_pcc	0.7494022511098261	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	P_rmse	0.1107433053647416	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	P_pcc_sample	0.7400135183257549	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	pair_err_corr	-0.9803445448267633	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	pair_rmse	0.17144698560461344	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_all	mitigation	0.7092132568359375	pair_pcc	0.510582282588053	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	P_pcc	0.6844425305546994	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	P_rmse	0.13058692238780217	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	P_pcc_sample	0.6597725520755486	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	pair_err_corr	-0.6198586700663875	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	pair_rmse	0.19370814149559915	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nnls_markers	mitigation	0.06972694396972656	pair_pcc	0.3967169055928291	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	P_pcc	0.6400862270854882	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	P_rmse	0.1433564976553613	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	P_pcc_sample	0.6052667494438022	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	pair_err_corr	-0.2340356476198379	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	pair_rmse	0.2044913916169872	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	ridge_markers	mitigation	0.27813100814819336	pair_pcc	0.3767593868425141	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	P_pcc	0.6500980916957341	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	P_rmse	0.1470663822095748	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	P_pcc_sample	0.6187200534476722	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	pair_err_corr	-0.25713405867002564	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	pair_rmse	0.20447343355881686	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	elasticnet_markers	mitigation	0.12947320938110352	pair_pcc	0.4826558135856316	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	P_pcc	0.6724794304153526	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	P_rmse	0.12448857341374035	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	P_pcc_sample	0.6387384139178818	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	pair_err_corr	-0.5527564046654712	True	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	pair_rmse	0.1814332218196533	False	beta|alpha
+c4_subtypes	pancreas	blend_beta	0.95	0	nusvr_markers	mitigation	12.477214813232422	pair_pcc	0.3545494628432233	True	beta|alpha

@@ -78,6 +78,13 @@ def challenge(run: str, cid: str):
     means = (res.groupby(["dataset", "stressor", "level", "arm", "metric"], dropna=False)["value"]
              .mean().reset_index())
     deltas = pd.read_csv(d / "deltas.tsv", sep="\t") if (d / "deltas.tsv").stat().st_size > 1 else pd.DataFrame()
+    if not deltas.empty:
+        # Recompute verdicts with the current rule, so runs written by older code read the same.
+        from types import SimpleNamespace
+
+        from ngx.challenges.base import verdict_table
+        summary["verdicts"] = verdict_table(SimpleNamespace(deltas=deltas, primary=summary.get("primary", []))) \
+            .to_dict(orient="records")
     return _clean({"summary": summary, "plots": plots,
                    "means": means.astype(object).where(means.notna(), None).to_dict(orient="records"),
                    "deltas": deltas.astype(object).where(deltas.notna(), None).to_dict(orient="records")})

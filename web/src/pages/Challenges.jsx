@@ -8,8 +8,12 @@ import { Status, Table, Verdict, useGet } from "../ui";
 export default function Challenges() {
   const defs = useGet("/challenges");
   const runs = useGet("/challenges/runs");
-  const [run, setRun] = useState("");
-  const [cid, setCid] = useState("");
+  const q = new URLSearchParams(window.location.hash.split("?")[1] || "");
+  const [run, setRun] = useState(q.get("run") || "");
+  const [cid, setCid] = useState(q.get("c") || "");
+  useEffect(() => {  // keep the view linkable: #/challenges?run=...&c=...
+    if (run) window.history.replaceState(null, "", `#/challenges?run=${encodeURIComponent(run)}${cid ? `&c=${cid}` : ""}`);
+  }, [run, cid]);
 
   useEffect(() => {
     if (!run && runs.data?.length) {
@@ -55,10 +59,13 @@ export default function Challenges() {
             </div>
             <nav className="tabs" role="tablist">
               {(defs.data || []).map((d) => {
-                const avail = current?.challenges.includes(d.id);
+                // a tab opens this run's result, or else the latest run that has this challenge
+                const owner = current?.challenges.includes(d.id) ? current : runs.data.find((r) => r.challenges.includes(d.id));
                 return (
-                  <button key={d.id} role="tab" aria-selected={cid === d.id} disabled={!avail}
-                    className={cid === d.id ? "tab active" : "tab"} onClick={() => setCid(d.id)}>
+                  <button key={d.id} role="tab" aria-selected={cid === d.id} disabled={!owner}
+                    title={owner && owner !== current ? `from run ${owner.run}` : undefined}
+                    className={cid === d.id ? "tab active" : "tab"}
+                    onClick={() => { if (owner.run !== run) setRun(owner.run); setCid(d.id); }}>
                     {d.key.toUpperCase()} · {d.title}
                   </button>
                 );
@@ -157,8 +164,22 @@ function DeltaDots({ deltas }) {
   );
 }
 
-function Curves({ plots, means, metric, baseline }) {
-  const curves = plots?.curves?.[metric] || plots?.by_type?.[metric] || {};
+// Integer levels (k offsets, cohort sizes) get ticks at the levels only; positive levels spanning
+// 30x or more (n = 10 .. 1000) go on a log axis so the small-n end is readable.
+function xAxisFor(numeric, xs) {
+  if (!numeric) return { type: "category" };
+  const v = [...new Set(xs.map(Number))].sort((a, b) => a - b);
+  const log = v[0] > 0 && v[v.length - 1] / v[0] >= 30;
+  const ints = v.every(Number.isInteger) && v.length <= 12;
+  return { type: log ? "log" : "linear", ...(ints || log ? { tickvals: v, ticktext: v.map(String) } : {}) };
+}
+
+function Curves({ plots, means, metric: verdictMetric, baseline }) {
+  const all = plots?.curves || plots?.by_type || {};
+  const metrics = Object.keys(all);
+  const [metric, setMetric] = useState(metrics.includes(verdictMetric) ? verdictMetric : metrics[0]);
+  useEffect(() => { if (metrics.includes(verdictMetric)) setMetric(verdictMetric); }, [verdictMetric]); // eslint-disable-line
+  const curves = all[metric] || {};
   const panels = Object.keys(curves);
   const [panel, setPanel] = useState(panels[0]);
   useEffect(() => { if (!panels.includes(panel)) setPanel(panels[0]); }, [metric]); // eslint-disable-line
@@ -171,7 +192,7 @@ function Curves({ plots, means, metric, baseline }) {
   const folded = arms.filter((a) => !cmap[a]);
   const numeric = shown.every((a) => series[a].x.every((x) => !Number.isNaN(Number(x))));
   const data = shown.map((a) => ({
-    type: "scatter", mode: "lines+markers", name: a,
+    type: "scatter", mode: numeric ? "lines+markers" : "markers", name: a,
     x: series[a].x, y: series[a].y,
     line: { color: cmap[a].color, width: 2, dash: cmap[a].dash, shape: "linear" },
     marker: { size: 8, color: cmap[a].color, line: { color: tokens().surface, width: 2 } },
@@ -183,14 +204,19 @@ function Curves({ plots, means, metric, baseline }) {
   return (
     <section className="card">
       <div className="card-head">
-        <h3>Stressor curve · {metric}</h3>
-        <select value={panel} onChange={(e) => setPanel(e.target.value)} aria-label="Dataset and stressor">
-          {panels.map((p) => <option key={p}>{p}</option>)}
-        </select>
+        <h3>{numeric ? "Stressor curve" : "By stressor level"} · {metric}</h3>
+        <div className="toolbar" style={{ margin: 0 }}>
+          <select value={metric} onChange={(e) => setMetric(e.target.value)} aria-label="Metric">
+            {metrics.map((m) => <option key={m}>{m}</option>)}
+          </select>
+          <select value={panel} onChange={(e) => setPanel(e.target.value)} aria-label="Dataset and stressor">
+            {panels.map((p) => <option key={p}>{p}</option>)}
+          </select>
+        </div>
       </div>
       <Plot data={data} height={340} ariaLabel={`${metric} by stressor level for each arm`}
-        layout={{ xaxis: { title: { text: stressor || "level" }, type: numeric ? "linear" : "category" },
-          yaxis: { title: { text: metric } }, hovermode: "x unified" }} />
+        layout={{ xaxis: { title: { text: stressor || "level" }, ...xAxisFor(numeric, shown.flatMap((a) => series[a].x)) },
+          yaxis: { title: { text: metric } }, hovermode: numeric ? "x unified" : "closest" }} />
       {folded.length > 0 && <p className="muted">Not drawn (more than 8 arms): {folded.join(", ")}. See the table.</p>}
       <details><summary>Table view</summary><Table rows={tableRows} /></details>
     </section>
@@ -211,14 +237,23 @@ function Extras({ id, plots }) {
       <Table rows={plots.spread.map((r) => ({ dataset: r.dataset, spread: fmt(r.spread, 4), references: (r.references || []).join(", ") }))} /></section>;
   if (id === "c4_subtypes" && plots.condition_numbers)
     return <section className="card"><h3>Reference condition numbers (collinearity)</h3>
-      <pre className="json">{JSON.stringify(plots.condition_numbers, (k, v) => (typeof v === "number" ? Number(v.toPrecision(4)) : v), 1)}</pre></section>;
+      <p className="muted">Higher = the reference columns are closer to collinear, so related types are harder to separate.</p>
+      <Table rows={flatten(plots.condition_numbers)} /></section>;
   return null;
+}
+
+function flatten(obj, path = []) {
+  return Object.entries(obj).flatMap(([k, v]) => (v && typeof v === "object"
+    ? flatten(v, [...path, k])
+    : [{ case: path[0], level: path.slice(1).join(" · ") || "–", setting: k, condition_number: fmt(v, 2) }]));
 }
 
 function dedupe(rows) {
   const seen = new Set();
   return rows.filter((r) => { const k = `${r.dataset}|${r.n}`; if (seen.has(k)) return false; seen.add(k); return true; });
 }
+
+const LOG_TICKS = [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2];
 
 function Detection({ curves }) {
   const keys = Object.keys(curves);
@@ -244,8 +279,8 @@ function Detection({ curves }) {
         <select value={k} onChange={(e) => setK(e.target.value)} aria-label="Design">{keys.map((x) => <option key={x}>{x}</option>)}</select>
       </div>
       <Plot data={data} height={340} ariaLabel="Estimated versus planted rare-type fraction"
-        layout={{ xaxis: { type: "log", title: { text: "Planted fraction" }, tickformat: ".2%" },
-          yaxis: { type: "log", title: { text: "Mean estimated fraction" }, tickformat: ".2%" } }} />
+        layout={{ xaxis: { type: "log", title: { text: "Planted fraction" }, tickvals: LOG_TICKS, tickformat: ".2~%" },
+          yaxis: { type: "log", title: { text: "Mean estimated fraction" }, tickvals: LOG_TICKS, tickformat: ".2~%" } }} />
       <details><summary>Table view</summary>
         <Table rows={levels.map((l) => ({ planted: `${(l * 100).toFixed(2)}%`,
           ...Object.fromEntries(arms.map((a) => [a, `${(curves[k][a][String(l)] * 100).toFixed(3)}%`])) }))} />

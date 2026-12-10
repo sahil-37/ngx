@@ -1,0 +1,491 @@
+dataset	stressor	level	seed	arm	metric	delta	lo	hi	higher_is_better	verdict
+pancreas	leave_one_out	acinar	0	dssc3_adaptive	known_rmse_abs	0.0005391643036594673	0.00025483539427889786	0.0007726197095744365	False	hurts
+pancreas	leave_one_out	acinar	0	dssc3_adaptive	known_pcc_renorm	-0.0010514796775148438	-0.002024308347476947	-0.00016805954999312006	True	hurts
+pancreas	leave_one_out	acinar	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	acinar	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	0	dssc3_adaptive	P_rmse	0.00030992600604001774	0.00014976245322696237	0.0004368750536877654	False	hurts
+pancreas	leave_one_out	acinar	0	dssc_unknown	known_rmse_abs	-0.010717181563703826	-0.012119411807629925	-0.009025023839161475	False	helps
+pancreas	leave_one_out	acinar	0	dssc_unknown	known_pcc_renorm	0.0056569398647662306	0.0036661968931378714	0.007812729750830989	True	helps
+pancreas	leave_one_out	acinar	0	dssc_unknown	missing_abs_err	-0.03791075871003041	-0.047623510243081535	-0.027002657455289354	False	helps
+pancreas	leave_one_out	acinar	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	0	dssc_unknown	P_rmse	-0.02166517911706904	-0.025343235080949798	-0.017307286270092204	False	helps
+pancreas	leave_one_out	acinar	0	epic_open	known_rmse_abs	-0.019250293060195607	-0.022354372847127515	-0.015776965727011517	False	helps
+pancreas	leave_one_out	acinar	0	epic_open	known_pcc_renorm	0.0	-3.3306690738754696e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	acinar	0	epic_open	missing_abs_err	-0.0924121275763048	-0.10584138448752907	-0.07985135604395283	False	helps
+pancreas	leave_one_out	acinar	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	0	epic_open	P_rmse	-0.04779164243618345	-0.05479185753010557	-0.040663289314821556	False	helps
+pancreas	leave_one_out	acinar	0	nnls_oracle	known_rmse_abs	-0.026316834657272227	-0.030142973475672113	-0.022254202244416873	False	helps
+pancreas	leave_one_out	acinar	0	nnls_oracle	known_pcc_renorm	0.022452013035302643	0.017373871333767936	0.028790685831198457	True	helps
+pancreas	leave_one_out	acinar	0	nnls_oracle	missing_abs_err	-0.09980978914652583	-0.11209983346937621	-0.08870962872823222	False	helps
+pancreas	leave_one_out	acinar	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	0	nnls_oracle	P_rmse	-0.0548464290851029	-0.061967549104695284	-0.04752610731937734	False	helps
+pancreas	leave_one_out	alpha	0	dssc3_adaptive	known_rmse_abs	0.007822640502880535	0.005865731532168787	0.009790458141785556	False	hurts
+pancreas	leave_one_out	alpha	0	dssc3_adaptive	known_pcc_renorm	-0.03358093589137967	-0.042752727660353644	-0.026447767421534575	True	hurts
+pancreas	leave_one_out	alpha	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	alpha	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	0	dssc3_adaptive	P_rmse	0.004640423897926627	0.0034715658891855137	0.005844625661996964	False	hurts
+pancreas	leave_one_out	alpha	0	dssc_unknown	known_rmse_abs	-0.0011060646352634845	-0.0025754737385546658	0.00028938283862929944	False	no clear effect
+pancreas	leave_one_out	alpha	0	dssc_unknown	known_pcc_renorm	-0.019210876062638604	-0.023239457616844744	-0.016181307771399304	True	hurts
+pancreas	leave_one_out	alpha	0	dssc_unknown	missing_abs_err	-0.04357529877038316	-0.053405354514521004	-0.03595056873080125	False	helps
+pancreas	leave_one_out	alpha	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	0	dssc_unknown	P_rmse	-0.015792452399863266	-0.01940011519797638	-0.012584215233338818	False	helps
+pancreas	leave_one_out	alpha	0	epic_open	known_rmse_abs	-0.029027312344229665	-0.03430150718539714	-0.024390099428346475	False	helps
+pancreas	leave_one_out	alpha	0	epic_open	known_pcc_renorm	0.0	-4.440892098500626e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	alpha	0	epic_open	missing_abs_err	-0.12894052272077275	-0.14679681646492182	-0.11505441340546604	False	helps
+pancreas	leave_one_out	alpha	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	0	epic_open	P_rmse	-0.06598064109164542	-0.07525157359010545	-0.05771918811462822	False	helps
+pancreas	leave_one_out	alpha	0	nnls_oracle	known_rmse_abs	-0.03296050069192459	-0.0383595660863886	-0.02822784685367405	False	helps
+pancreas	leave_one_out	alpha	0	nnls_oracle	known_pcc_renorm	0.002010960071394785	0.0015838818849861214	0.002542419546329127	True	helps
+pancreas	leave_one_out	alpha	0	nnls_oracle	missing_abs_err	-0.15149844721007713	-0.16801558857187862	-0.1376533836173024	False	helps
+pancreas	leave_one_out	alpha	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	0	nnls_oracle	P_rmse	-0.07355212437408462	-0.08301181655118195	-0.06485194211362429	False	helps
+pancreas	leave_one_out	beta	0	dssc3_adaptive	known_rmse_abs	0.008047018628457261	0.0061247388085284415	0.010146120371781581	False	hurts
+pancreas	leave_one_out	beta	0	dssc3_adaptive	known_pcc_renorm	-0.03317643178875873	-0.04168754065839479	-0.025755849267981856	True	hurts
+pancreas	leave_one_out	beta	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	beta	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	0	dssc3_adaptive	P_rmse	0.0049769898005532776	0.0037570954656079556	0.006271560023094008	False	hurts
+pancreas	leave_one_out	beta	0	dssc_unknown	known_rmse_abs	0.0031301421622198927	0.00208220549748129	0.004189445299164768	False	hurts
+pancreas	leave_one_out	beta	0	dssc_unknown	known_pcc_renorm	-0.017085278836874718	-0.0202169901008398	-0.013986260817655817	True	hurts
+pancreas	leave_one_out	beta	0	dssc_unknown	missing_abs_err	-0.03696234654884731	-0.042149848867788865	-0.0320991932760013	False	helps
+pancreas	leave_one_out	beta	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	0	dssc_unknown	P_rmse	-0.00867865934680584	-0.010877621742943912	-0.006576783807287398	False	helps
+pancreas	leave_one_out	beta	0	epic_open	known_rmse_abs	-0.022088079703190634	-0.026524118558987373	-0.01833741793358821	False	helps
+pancreas	leave_one_out	beta	0	epic_open	known_pcc_renorm	0.0	-4.440892098500626e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	beta	0	epic_open	missing_abs_err	-0.10674103537970307	-0.12171995961165653	-0.09202134428349641	False	helps
+pancreas	leave_one_out	beta	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	0	epic_open	P_rmse	-0.05255530355890184	-0.06199762133520879	-0.04473727653757921	False	helps
+pancreas	leave_one_out	beta	0	nnls_oracle	known_rmse_abs	-0.027356560544333323	-0.03232573779210625	-0.023172082731858053	False	helps
+pancreas	leave_one_out	beta	0	nnls_oracle	known_pcc_renorm	0.0003856674417586081	0.00018187004353946158	0.000625059044221665	True	helps
+pancreas	leave_one_out	beta	0	nnls_oracle	missing_abs_err	-0.14203320741312297	-0.15725824765774188	-0.12607912938556998	False	helps
+pancreas	leave_one_out	beta	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	0	nnls_oracle	P_rmse	-0.06317824491121424	-0.07267303597318532	-0.05437428258331731	False	helps
+pancreas	leave_one_out	delta	0	dssc3_adaptive	known_rmse_abs	0.014162976403690936	0.011762661483578194	0.01653796824164045	False	hurts
+pancreas	leave_one_out	delta	0	dssc3_adaptive	known_pcc_renorm	-0.057447316676489724	-0.07112537475855875	-0.04581354388116343	True	hurts
+pancreas	leave_one_out	delta	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	delta	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	0	dssc3_adaptive	P_rmse	0.008853105160135905	0.007417391238687136	0.010464434564798168	False	hurts
+pancreas	leave_one_out	delta	0	dssc_unknown	known_rmse_abs	0.000603362575240185	-0.0003330017227818345	0.0012896469669646093	False	no clear effect
+pancreas	leave_one_out	delta	0	dssc_unknown	known_pcc_renorm	-0.010265338835549809	-0.012958183547288402	-0.007372987860341446	True	hurts
+pancreas	leave_one_out	delta	0	dssc_unknown	missing_abs_err	-0.0417536410749445	-0.047774126457742226	-0.03527379607678681	False	helps
+pancreas	leave_one_out	delta	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	0	dssc_unknown	P_rmse	-0.013530052924836555	-0.016278495013202332	-0.011396189166194039	False	helps
+pancreas	leave_one_out	delta	0	epic_open	known_rmse_abs	-0.023209464084392603	-0.02718825839734858	-0.019059672768103903	False	helps
+pancreas	leave_one_out	delta	0	epic_open	known_pcc_renorm	0.0	-4.440892098500626e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	delta	0	epic_open	missing_abs_err	-0.11620292595141651	-0.13131809822284154	-0.100910280908257	False	helps
+pancreas	leave_one_out	delta	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	0	epic_open	P_rmse	-0.056565989679837794	-0.06544344557892343	-0.047864244006148415	False	helps
+pancreas	leave_one_out	delta	0	nnls_oracle	known_rmse_abs	-0.02767247703524365	-0.031834880785685846	-0.023472481306700748	False	helps
+pancreas	leave_one_out	delta	0	nnls_oracle	known_pcc_renorm	0.00023742780447644218	-0.000246697384143163	0.0008725467570733187	True	no clear effect
+pancreas	leave_one_out	delta	0	nnls_oracle	missing_abs_err	-0.1456831699224093	-0.16069292049675823	-0.13075384535134368	False	helps
+pancreas	leave_one_out	delta	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	0	nnls_oracle	P_rmse	-0.0646210158849358	-0.07342846451825197	-0.05623929431852929	False	helps
+pancreas	leave_one_out	ductal	0	dssc3_adaptive	known_rmse_abs	0.0001976795198353476	0.0001477183433646608	0.00025134472641543255	False	hurts
+pancreas	leave_one_out	ductal	0	dssc3_adaptive	known_pcc_renorm	-0.0006242050083712369	-0.0007502693832894675	-0.0005131333389740423	True	hurts
+pancreas	leave_one_out	ductal	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	ductal	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	0	dssc3_adaptive	P_rmse	0.0001137552899481975	8.460085503350576e-05	0.0001449837765504329	False	hurts
+pancreas	leave_one_out	ductal	0	dssc_unknown	known_rmse_abs	0.004729658700882974	0.003952409743674759	0.005511241211137127	False	hurts
+pancreas	leave_one_out	ductal	0	dssc_unknown	known_pcc_renorm	-0.021191560949266885	-0.02549595783929096	-0.01787320156360795	True	hurts
+pancreas	leave_one_out	ductal	0	dssc_unknown	missing_abs_err	-0.036516509144397774	-0.0407846658246609	-0.032656453285907	False	helps
+pancreas	leave_one_out	ductal	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	0	dssc_unknown	P_rmse	-0.007598657433339928	-0.00917339637840495	-0.006223083157817887	False	helps
+pancreas	leave_one_out	ductal	0	epic_open	known_rmse_abs	-0.025969133826678537	-0.030194023105192196	-0.02157344963198113	False	helps
+pancreas	leave_one_out	ductal	0	epic_open	known_pcc_renorm	-2.220446049250313e-16	-5.551115123125783e-16	2.220446049250313e-16	True	no clear effect
+pancreas	leave_one_out	ductal	0	epic_open	missing_abs_err	-0.13565431524297672	-0.15159285619310822	-0.12016144667520201	False	helps
+pancreas	leave_one_out	ductal	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	0	epic_open	P_rmse	-0.06308032442960404	-0.07207639895195575	-0.05380174440080445	False	helps
+pancreas	leave_one_out	ductal	0	nnls_oracle	known_rmse_abs	-0.028291276642559537	-0.03282949688164768	-0.0239724946405451	False	helps
+pancreas	leave_one_out	ductal	0	nnls_oracle	known_pcc_renorm	-0.0012341230000860737	-0.0016049729742168921	-0.0008528629147912471	True	hurts
+pancreas	leave_one_out	ductal	0	nnls_oracle	missing_abs_err	-0.13358229125232715	-0.1497149109183279	-0.11871280332854338	False	helps
+pancreas	leave_one_out	ductal	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	0	nnls_oracle	P_rmse	-0.06443858092510243	-0.07298664716405984	-0.05565900074281746	False	helps
+pancreas	leave_one_out	gamma	0	dssc3_adaptive	known_rmse_abs	0.012875814722744086	0.0109269731219317	0.014834907115329138	False	hurts
+pancreas	leave_one_out	gamma	0	dssc3_adaptive	known_pcc_renorm	-0.05019796770114027	-0.05919750441439472	-0.04227544653476776	True	hurts
+pancreas	leave_one_out	gamma	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	gamma	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	0	dssc3_adaptive	P_rmse	0.007586175442572618	0.006352863426492052	0.008849448789329868	False	hurts
+pancreas	leave_one_out	gamma	0	dssc_unknown	known_rmse_abs	-0.005636838791476362	-0.006757026926632603	-0.004537520685644048	False	helps
+pancreas	leave_one_out	gamma	0	dssc_unknown	known_pcc_renorm	-0.0022716588221612932	-0.004246225287611677	-0.00027974369121041296	True	hurts
+pancreas	leave_one_out	gamma	0	dssc_unknown	missing_abs_err	-0.04677415932948631	-0.053615612141602695	-0.03994717808178095	False	helps
+pancreas	leave_one_out	gamma	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	0	dssc_unknown	P_rmse	-0.021766431589693394	-0.02459297794164491	-0.018634143013451964	False	helps
+pancreas	leave_one_out	gamma	0	epic_open	known_rmse_abs	-0.024584299387922934	-0.029080735311939235	-0.020246463057114316	False	helps
+pancreas	leave_one_out	gamma	0	epic_open	known_pcc_renorm	0.0	-2.220446049250313e-16	4.440892098500626e-16	True	no clear effect
+pancreas	leave_one_out	gamma	0	epic_open	missing_abs_err	-0.11531412510826035	-0.12966351673132354	-0.10070250073233532	False	helps
+pancreas	leave_one_out	gamma	0	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	0	epic_open	P_rmse	-0.05924866326582784	-0.06830685966975462	-0.049885594773237694	False	helps
+pancreas	leave_one_out	gamma	0	nnls_oracle	known_rmse_abs	-0.02701358170805379	-0.03145461417685896	-0.022289407605652452	False	helps
+pancreas	leave_one_out	gamma	0	nnls_oracle	known_pcc_renorm	-0.0002337424057260451	-0.0011482596817599584	0.00048318236885897746	True	no clear effect
+pancreas	leave_one_out	gamma	0	nnls_oracle	missing_abs_err	-0.09951048787225114	-0.11383193387426732	-0.08612299961206916	False	helps
+pancreas	leave_one_out	gamma	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	0	nnls_oracle	P_rmse	-0.05767384511598634	-0.06601439800999541	-0.048562385918058885	False	helps
+pancreas	leave_one_out	acinar	1	dssc3_adaptive	known_rmse_abs	0.0031498797597681594	0.0025571615597405166	0.003961661339792962	False	hurts
+pancreas	leave_one_out	acinar	1	dssc3_adaptive	known_pcc_renorm	-0.008206520886030688	-0.012248277046822742	-0.0052986418219573604	True	hurts
+pancreas	leave_one_out	acinar	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	acinar	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	1	dssc3_adaptive	P_rmse	0.0016177116139370618	0.001314244841864163	0.0020283978677293154	False	hurts
+pancreas	leave_one_out	acinar	1	dssc_unknown	known_rmse_abs	-0.004728226514012612	-0.0074801284900830305	-0.0024098920767196895	False	helps
+pancreas	leave_one_out	acinar	1	dssc_unknown	known_pcc_renorm	0.01367806163586116	0.006692929399955999	0.022966330666234207	True	helps
+pancreas	leave_one_out	acinar	1	dssc_unknown	missing_abs_err	-0.03101241795293841	-0.03445606596082246	-0.027360935885856696	False	helps
+pancreas	leave_one_out	acinar	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	1	dssc_unknown	P_rmse	-0.016995022070255134	-0.020492863050039986	-0.013781140276777253	False	helps
+pancreas	leave_one_out	acinar	1	epic_open	known_rmse_abs	-0.02772092845800426	-0.031947936767088625	-0.023128259415073172	False	helps
+pancreas	leave_one_out	acinar	1	epic_open	known_pcc_renorm	-1.1102230246251565e-16	-5.551115123125783e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	acinar	1	epic_open	missing_abs_err	-0.10320605075407671	-0.11943284758223913	-0.0888797838531412	False	helps
+pancreas	leave_one_out	acinar	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	1	epic_open	P_rmse	-0.061589849066135495	-0.0702028169090514	-0.05271486059980431	False	helps
+pancreas	leave_one_out	acinar	1	nnls_oracle	known_rmse_abs	-0.030572963315334864	-0.035118347520305626	-0.025547241796530548	False	helps
+pancreas	leave_one_out	acinar	1	nnls_oracle	known_pcc_renorm	0.01189956104288703	0.004802509933275564	0.021251828838411143	True	helps
+pancreas	leave_one_out	acinar	1	nnls_oracle	missing_abs_err	-0.11260743567894932	-0.12474054366668096	-0.10076782495530227	False	helps
+pancreas	leave_one_out	acinar	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	acinar	1	nnls_oracle	P_rmse	-0.06553907811485013	-0.07359305838510832	-0.057591956293266154	False	helps
+pancreas	leave_one_out	alpha	1	dssc3_adaptive	known_rmse_abs	0.011290498842610325	0.007478100337611622	0.0150012601060231	False	hurts
+pancreas	leave_one_out	alpha	1	dssc3_adaptive	known_pcc_renorm	-0.06599628044255768	-0.0838499494153273	-0.04747748227761003	True	hurts
+pancreas	leave_one_out	alpha	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	alpha	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	1	dssc3_adaptive	P_rmse	0.006255997690706144	0.004201987968581579	0.008256246451583798	False	hurts
+pancreas	leave_one_out	alpha	1	dssc_unknown	known_rmse_abs	-0.007325722062214199	-0.008728807962553512	-0.005825864128897883	False	helps
+pancreas	leave_one_out	alpha	1	dssc_unknown	known_pcc_renorm	0.0029727364901964703	0.0015145915392791615	0.00430914979626514	True	helps
+pancreas	leave_one_out	alpha	1	dssc_unknown	missing_abs_err	-0.04603954218776607	-0.05088046988756026	-0.04092905774749043	False	helps
+pancreas	leave_one_out	alpha	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	1	dssc_unknown	P_rmse	-0.02410389259580975	-0.026824846899114258	-0.02093356716980086	False	helps
+pancreas	leave_one_out	alpha	1	epic_open	known_rmse_abs	-0.0323687262977967	-0.03653419269399137	-0.02798712283616594	False	helps
+pancreas	leave_one_out	alpha	1	epic_open	known_pcc_renorm	-1.1102230246251565e-16	-3.913536161803676e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	alpha	1	epic_open	missing_abs_err	-0.1422065143998404	-0.15958919572747043	-0.12552884314446872	False	helps
+pancreas	leave_one_out	alpha	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	1	epic_open	P_rmse	-0.07418802866830765	-0.0822501901633149	-0.0651810151758849	False	helps
+pancreas	leave_one_out	alpha	1	nnls_oracle	known_rmse_abs	-0.03250222824993948	-0.03684506970547082	-0.02783057167730401	False	helps
+pancreas	leave_one_out	alpha	1	nnls_oracle	known_pcc_renorm	-0.0026834840771247093	-0.00349501814324889	-0.0018781535444393235	True	hurts
+pancreas	leave_one_out	alpha	1	nnls_oracle	missing_abs_err	-0.15749310330822555	-0.17451807894701934	-0.14166199055049852	False	helps
+pancreas	leave_one_out	alpha	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	alpha	1	nnls_oracle	P_rmse	-0.07723388633710355	-0.08523020620735611	-0.06844368123444498	False	helps
+pancreas	leave_one_out	beta	1	dssc3_adaptive	known_rmse_abs	-0.0031076933401888995	-0.0037949516016649323	-0.0024345705758553244	False	helps
+pancreas	leave_one_out	beta	1	dssc3_adaptive	known_pcc_renorm	0.0041889757997068955	0.002591266759864724	0.005826347933448505	True	helps
+pancreas	leave_one_out	beta	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	beta	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	1	dssc3_adaptive	P_rmse	-0.0016788175824985624	-0.002051043580967099	-0.0013234347728192642	False	helps
+pancreas	leave_one_out	beta	1	dssc_unknown	known_rmse_abs	-0.017573534224928383	-0.0207546812987379	-0.01454298521004686	False	helps
+pancreas	leave_one_out	beta	1	dssc_unknown	known_pcc_renorm	0.019792824653353858	0.015664921148913942	0.024168259030884393	True	helps
+pancreas	leave_one_out	beta	1	dssc_unknown	missing_abs_err	-0.04917380852898119	-0.05835682033868775	-0.040065149748748204	False	helps
+pancreas	leave_one_out	beta	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	1	dssc_unknown	P_rmse	-0.02784294201483664	-0.032854511685106856	-0.023729983590456725	False	helps
+pancreas	leave_one_out	beta	1	epic_open	known_rmse_abs	-0.03246882223522842	-0.03813247610123749	-0.028295281954803013	False	helps
+pancreas	leave_one_out	beta	1	epic_open	known_pcc_renorm	0.0	-3.3306690738754696e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	beta	1	epic_open	missing_abs_err	-0.13727461726638746	-0.15380020053481838	-0.12223506037365912	False	helps
+pancreas	leave_one_out	beta	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	1	epic_open	P_rmse	-0.07167023874889158	-0.08176545661296629	-0.0639156837101392	False	helps
+pancreas	leave_one_out	beta	1	nnls_oracle	known_rmse_abs	-0.034987403759604685	-0.040619118177514096	-0.031008046618613568	False	helps
+pancreas	leave_one_out	beta	1	nnls_oracle	known_pcc_renorm	0.0005078294549593076	0.00016906156709568798	0.000869830103567401	True	helps
+pancreas	leave_one_out	beta	1	nnls_oracle	missing_abs_err	-0.1528228221233959	-0.16817030150557985	-0.1395646520133105	False	helps
+pancreas	leave_one_out	beta	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	beta	1	nnls_oracle	P_rmse	-0.07644680425992875	-0.08612949697176163	-0.06869945244991087	False	helps
+pancreas	leave_one_out	delta	1	dssc3_adaptive	known_rmse_abs	-0.002469711306772024	-0.002951770209803516	-0.0019989137458134	False	helps
+pancreas	leave_one_out	delta	1	dssc3_adaptive	known_pcc_renorm	0.0038111040463910673	0.002904795876652028	0.004878068597876243	True	helps
+pancreas	leave_one_out	delta	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	delta	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	1	dssc3_adaptive	P_rmse	-0.0013336422666925807	-0.001571473250110238	-0.001074157746583481	False	helps
+pancreas	leave_one_out	delta	1	dssc_unknown	known_rmse_abs	-0.013789611267766518	-0.016821984592109967	-0.011370714847285131	False	helps
+pancreas	leave_one_out	delta	1	dssc_unknown	known_pcc_renorm	0.00913696132598385	0.004791094845848587	0.013064415448034569	True	helps
+pancreas	leave_one_out	delta	1	dssc_unknown	missing_abs_err	-0.044276489939178224	-0.05713225063555772	-0.03559922440601383	False	helps
+pancreas	leave_one_out	delta	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	1	dssc_unknown	P_rmse	-0.02720721812051781	-0.03274039090799817	-0.022945148768499415	False	helps
+pancreas	leave_one_out	delta	1	epic_open	known_rmse_abs	-0.02727153364973832	-0.03177716248943671	-0.024071186572118538	False	helps
+pancreas	leave_one_out	delta	1	epic_open	known_pcc_renorm	0.0	-5.023759186428833e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	delta	1	epic_open	missing_abs_err	-0.12595764007591104	-0.1435884927088691	-0.11303286040669197	False	helps
+pancreas	leave_one_out	delta	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	1	epic_open	P_rmse	-0.06351458332414231	-0.07186098815098821	-0.0562386265039303	False	helps
+pancreas	leave_one_out	delta	1	nnls_oracle	known_rmse_abs	-0.028175369615165632	-0.032031275163281976	-0.025084746897928747	False	helps
+pancreas	leave_one_out	delta	1	nnls_oracle	known_pcc_renorm	0.0005891092181304902	0.0001882322767452649	0.0009469580015507073	True	helps
+pancreas	leave_one_out	delta	1	nnls_oracle	missing_abs_err	-0.13750930395978092	-0.15295941832685545	-0.12609540774005112	False	helps
+pancreas	leave_one_out	delta	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	delta	1	nnls_oracle	P_rmse	-0.06646018198236285	-0.07473570241972415	-0.05964071588095241	False	helps
+pancreas	leave_one_out	ductal	1	dssc3_adaptive	known_rmse_abs	0.00022512212024432265	0.00016469447288003022	0.00028679302586065566	False	hurts
+pancreas	leave_one_out	ductal	1	dssc3_adaptive	known_pcc_renorm	0.0003014277669060039	0.00023200864689053579	0.00037944484464298706	True	helps
+pancreas	leave_one_out	ductal	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	ductal	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	1	dssc3_adaptive	P_rmse	0.00011771105132349358	8.485856277495665e-05	0.00015089059033021842	False	hurts
+pancreas	leave_one_out	ductal	1	dssc_unknown	known_rmse_abs	-0.011404759477775785	-0.014287651916140004	-0.008368564789102893	False	helps
+pancreas	leave_one_out	ductal	1	dssc_unknown	known_pcc_renorm	0.009828016456625788	0.0067413673578870376	0.012771470746939611	True	helps
+pancreas	leave_one_out	ductal	1	dssc_unknown	missing_abs_err	-0.03573408279087928	-0.04372770487286991	-0.028663266948678566	False	helps
+pancreas	leave_one_out	ductal	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	1	dssc_unknown	P_rmse	-0.019497806242959492	-0.023089871792071184	-0.015542559602215211	False	helps
+pancreas	leave_one_out	ductal	1	epic_open	known_rmse_abs	-0.03173006892082836	-0.03726185270885057	-0.026692548030709775	False	helps
+pancreas	leave_one_out	ductal	1	epic_open	known_pcc_renorm	2.220446049250313e-16	-4.440892098500626e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	ductal	1	epic_open	missing_abs_err	-0.12691848501320863	-0.14181618478392954	-0.11427855781449142	False	helps
+pancreas	leave_one_out	ductal	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	1	epic_open	P_rmse	-0.07038160237234187	-0.07975893574760651	-0.06184996404666997	False	helps
+pancreas	leave_one_out	ductal	1	nnls_oracle	known_rmse_abs	-0.03135669520368468	-0.036941779073575945	-0.02631599853667468	False	helps
+pancreas	leave_one_out	ductal	1	nnls_oracle	known_pcc_renorm	-0.0010336611881256452	-0.001749194479016772	-0.0004088118998053949	True	hurts
+pancreas	leave_one_out	ductal	1	nnls_oracle	missing_abs_err	-0.12739019593715917	-0.14123203241743537	-0.11489378377937	False	helps
+pancreas	leave_one_out	ductal	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	ductal	1	nnls_oracle	P_rmse	-0.06987850076654262	-0.07943970669367717	-0.06131542924258818	False	helps
+pancreas	leave_one_out	gamma	1	dssc3_adaptive	known_rmse_abs	-0.00588405111537775	-0.007332766375647718	-0.004522837779232629	False	helps
+pancreas	leave_one_out	gamma	1	dssc3_adaptive	known_pcc_renorm	0.0037462510893546686	0.0013803986453052447	0.006491568555268328	True	helps
+pancreas	leave_one_out	gamma	1	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+pancreas	leave_one_out	gamma	1	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	1	dssc3_adaptive	P_rmse	-0.003270427769028375	-0.004023876002512426	-0.0025604944040161135	False	helps
+pancreas	leave_one_out	gamma	1	dssc_unknown	known_rmse_abs	-0.02239684420720764	-0.025841830494420997	-0.019199503641535172	False	helps
+pancreas	leave_one_out	gamma	1	dssc_unknown	known_pcc_renorm	0.013864578066257294	0.009512981249391473	0.017858302325934952	True	helps
+pancreas	leave_one_out	gamma	1	dssc_unknown	missing_abs_err	-0.07593605888451198	-0.08699156465478655	-0.06598025251988987	False	helps
+pancreas	leave_one_out	gamma	1	dssc_unknown	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	1	dssc_unknown	P_rmse	-0.041895063468635294	-0.04709944677350969	-0.03657942227773303	False	helps
+pancreas	leave_one_out	gamma	1	epic_open	known_rmse_abs	-0.02664970050319118	-0.030946941283996478	-0.02196292153765466	False	helps
+pancreas	leave_one_out	gamma	1	epic_open	known_pcc_renorm	-3.3306690738754696e-16	-3.3306690738754696e-16	3.3306690738754696e-16	True	no clear effect
+pancreas	leave_one_out	gamma	1	epic_open	missing_abs_err	-0.11814521065478911	-0.13292141765071092	-0.10482534192507642	False	helps
+pancreas	leave_one_out	gamma	1	epic_open	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	1	epic_open	P_rmse	-0.05934052487433215	-0.0674522975933021	-0.05124412218927629	False	helps
+pancreas	leave_one_out	gamma	1	nnls_oracle	known_rmse_abs	-0.03082049533870536	-0.03538831762181503	-0.02575004292745098	False	helps
+pancreas	leave_one_out	gamma	1	nnls_oracle	known_pcc_renorm	0.001477980335963025	0.0009260109338130457	0.0020657039770550388	True	helps
+pancreas	leave_one_out	gamma	1	nnls_oracle	missing_abs_err	-0.1429018355427764	-0.15638476253102562	-0.12869788178303893	False	helps
+pancreas	leave_one_out	gamma	1	nnls_oracle	missing_pcc				True	hurts (no CI)
+pancreas	leave_one_out	gamma	1	nnls_oracle	P_rmse	-0.0672010519068742	-0.07545298806672003	-0.05850910346524356	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc3_adaptive	known_rmse_abs	-0.0070194365051227114	-0.013463064416896636	0.0012386985809041222	False	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc3_adaptive	known_pcc_renorm	-0.004206973572577599	-0.008019360410098866	-0.001366876096617005	True	hurts
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc3_adaptive	P_rmse	-0.0039436548026814955	-0.007711384129212888	0.0006657143330419572	False	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc_unknown	known_rmse_abs	-0.05307936129071186	-0.14641198700581745	0.010908842381728326	False	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc_unknown	known_pcc_renorm	-0.06431643397101583	-0.16783236722258443	-0.001729164524328402	True	hurts
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc_unknown	missing_abs_err	-0.1785466033979326	-0.35083760857841123	-0.05875125478270147	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Neuronal	0	dssc_unknown	P_rmse	-0.08334669727604721	-0.1939052530899586	-0.017046886171107837	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	epic_open	known_rmse_abs	-0.13286727350416963	-0.19770365624566474	-0.05863742971229657	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	epic_open	known_pcc_renorm	0.0	-2.220446049250313e-16	2.220446049250313e-16	True	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	epic_open	missing_abs_err	-0.22987720369077186	-0.3313692925879877	-0.12401575927548156	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Neuronal	0	epic_open	P_rmse	-0.16357746045618748	-0.24147784160176186	-0.07654681076235535	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	nnls_oracle	known_rmse_abs	-0.22478780239193977	-0.2872003518540625	-0.15474435634853634	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	nnls_oracle	known_pcc_renorm	-0.0011973446482073102	-0.007564702304962095	0.001369139155961975	True	no clear effect
+mixture:RatBrain	leave_one_out	Neuronal	0	nnls_oracle	missing_abs_err	-0.4548639536042077	-0.5524140687576785	-0.3613931734737898	False	helps
+mixture:RatBrain	leave_one_out	Neuronal	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Neuronal	0	nnls_oracle	P_rmse	-0.3052918094267733	-0.37281991217941124	-0.2282478223302363	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc3_adaptive	known_rmse_abs	0.002589630556955491	0.0009633798465927533	0.003635623829172917	False	hurts
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc3_adaptive	known_pcc_renorm	0.0012224079428196921	0.0005724832304695226	0.0027248413661622208	True	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc3_adaptive	P_rmse	0.001466699061853427	0.0005365314122284478	0.002075745518172516	False	hurts
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc_unknown	known_rmse_abs	-0.05549806976644131	-0.08486209953544026	-0.010438035572052164	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc_unknown	known_pcc_renorm	-0.03415725808961778	-0.10288898485433441	-0.005516668121983408	True	hurts
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc_unknown	missing_abs_err	-0.192847384240855	-0.22980897231081598	-0.16161415726076706	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Astrocytic	0	dssc_unknown	P_rmse	-0.09947407010182965	-0.13114358463351242	-0.05733556875822319	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	epic_open	known_rmse_abs	-0.12426994122266438	-0.179590881641864	-0.05312294934050895	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	epic_open	known_pcc_renorm	-6.661338147750939e-16	-5.551115123125783e-16	3.3306690738754696e-16	True	no clear effect
+mixture:RatBrain	leave_one_out	Astrocytic	0	epic_open	missing_abs_err	-0.19231940377783946	-0.2974416687343287	-0.07872199229879318	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Astrocytic	0	epic_open	P_rmse	-0.1614720829201866	-0.23513757533259108	-0.06597217871045111	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	nnls_oracle	known_rmse_abs	-0.17550521225980906	-0.2334393540719708	-0.10078557532368741	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	nnls_oracle	known_pcc_renorm	0.005983528343138755	0.0020003805362587947	0.011888181795223815	True	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	nnls_oracle	missing_abs_err	-0.3671608893319604	-0.4645894460522549	-0.2590860753852996	False	helps
+mixture:RatBrain	leave_one_out	Astrocytic	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Astrocytic	0	nnls_oracle	P_rmse	-0.25026909493528543	-0.32318368291212646	-0.15351756108055015	False	helps
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc3_adaptive	known_rmse_abs	0.0006736161164995827	-0.00020466171682831448	0.0017929308132565043	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc3_adaptive	known_pcc_renorm	-2.4572625390018032e-05	-0.0005302188783066292	0.00041071895946132584	True	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc3_adaptive	P_rmse	0.00032489687969627923	-9.927572361569902e-05	0.0009250808654665362	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc_unknown	known_rmse_abs	0.058507785228553606	0.024040527490058416	0.09160724338551185	False	hurts
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc_unknown	known_pcc_renorm	-0.07094086534640143	-0.09965114661957694	-0.03850510235205448	True	hurts
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc_unknown	missing_abs_err	0.05514349430101856	-0.04519434266284149	0.1691683865805187	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	dssc_unknown	P_rmse	0.05838471841981897	0.0008301047002147973	0.11979707178859071	False	hurts
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	epic_open	known_rmse_abs	1.3877787807814457e-17	-3.469446951953614e-17	5.915407053080896e-17	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	epic_open	known_pcc_renorm	0.0	-4.440892098500626e-16	3.3306690738754696e-16	True	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	epic_open	missing_abs_err	1.3877787807814457e-17	0.0	4.163336342344337e-17	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	epic_open	P_rmse	0.0	-2.7755575615628914e-17	2.7755575615628914e-17	False	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	nnls_oracle	known_rmse_abs	-0.019235693927314723	-0.03001312862429978	-0.0069094031287563525	False	helps
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	nnls_oracle	known_pcc_renorm	0.000716468905863632	-0.0006249618591527533	0.001638465428169053	True	no clear effect
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	nnls_oracle	missing_abs_err	-0.05194573696369278	-0.09990714114638961	-0.011742453582562947	False	helps
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Oligodendrocytic	0	nnls_oracle	P_rmse	-0.04479633955143967	-0.06465515271753729	-0.02043634656937185	False	helps
+mixture:RatBrain	leave_one_out	Microglial	0	dssc3_adaptive	known_rmse_abs	9.004362128373078e-05	-0.0014285613589066126	0.0015839809743521088	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	dssc3_adaptive	known_pcc_renorm	0.0004894427852131233	-0.0009049349767685094	0.0032786742727204795	True	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Microglial	0	dssc3_adaptive	P_rmse	7.142983649924273e-05	-0.0011337030075640954	0.0012918737635701475	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	dssc_unknown	known_rmse_abs	0.06951934676462534	0.03330511137018163	0.09955280383630197	False	hurts
+mixture:RatBrain	leave_one_out	Microglial	0	dssc_unknown	known_pcc_renorm	-0.10232634519653683	-0.18784741887357345	-0.04640722436030468	True	hurts
+mixture:RatBrain	leave_one_out	Microglial	0	dssc_unknown	missing_abs_err	0.09004908542781981	0.00755958728681973	0.17103969558643578	False	hurts
+mixture:RatBrain	leave_one_out	Microglial	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Microglial	0	dssc_unknown	P_rmse	0.0852206825098186	0.03860102756981092	0.12622110174799608	False	hurts
+mixture:RatBrain	leave_one_out	Microglial	0	epic_open	known_rmse_abs	6.938893903907228e-17	1.3877787807814457e-17	1.3548190347378848e-16	False	hurts
+mixture:RatBrain	leave_one_out	Microglial	0	epic_open	known_pcc_renorm	-2.220446049250313e-16	-5.551115123125783e-16	2.220446049250313e-16	True	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	epic_open	missing_abs_err	1.0408340855860843e-17	-2.42861286636753e-17	4.5102810375396984e-17	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Microglial	0	epic_open	P_rmse	4.85722573273506e-17	0.0	1.1102230246251565e-16	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	nnls_oracle	known_rmse_abs	-0.011650485152902408	-0.01999893711002019	-0.0030363556841763437	False	helps
+mixture:RatBrain	leave_one_out	Microglial	0	nnls_oracle	known_pcc_renorm	0.011358426127092036	0.0016747221017840875	0.035747040558852444	True	helps
+mixture:RatBrain	leave_one_out	Microglial	0	nnls_oracle	missing_abs_err	-0.015596120580767439	-0.03641748943561907	0.0	False	no clear effect
+mixture:RatBrain	leave_one_out	Microglial	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:RatBrain	leave_one_out	Microglial	0	nnls_oracle	P_rmse	-0.014466507916544906	-0.025546433476040332	-0.002629561157421997	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	dssc3_adaptive	known_rmse_abs	-0.00018097544256723275	-0.0004253159490674861	7.215787133660527e-05	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc3_adaptive	known_pcc_renorm	-0.0004212488099581968	-0.0012935298394427031	0.0002080097996816268	True	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Jurkat	0	dssc3_adaptive	P_rmse	-0.00012773696721625483	-0.00027410197262344517	5.845170847282628e-05	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc_unknown	known_rmse_abs	0.017161152411285602	-0.0019839714675741896	0.03269831511350286	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc_unknown	known_pcc_renorm	0.06394655810707739	0.014904043852800239	0.13475378346864436	True	helps
+mixture:CellLines	leave_one_out	Jurkat	0	dssc_unknown	missing_abs_err	-0.006574878461092351	-0.026249041069122635	0.01639307547725519	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Jurkat	0	dssc_unknown	P_rmse	0.006622428225773455	-0.0032464082623488164	0.01430989160234754	False	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	epic_open	known_rmse_abs	-0.010086724996028723	-0.0187471818515289	-1.592476150946712e-16	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	epic_open	known_pcc_renorm	2.220446049250313e-16	-2.8033131371785197e-16	1.057487430955459e-15	True	no clear effect
+mixture:CellLines	leave_one_out	Jurkat	0	epic_open	missing_abs_err	-0.021511079044350588	-0.04476749248738522	-1.734723475976807e-17	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Jurkat	0	epic_open	P_rmse	-0.018386484548848725	-0.03200211411518106	-1.3877787807814457e-16	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	nnls_oracle	known_rmse_abs	-0.02514755338786749	-0.04664485417936611	-0.0017616138177188121	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	nnls_oracle	known_pcc_renorm	0.005913686363546167	0.00351349933081527	0.00964640944013	True	helps
+mixture:CellLines	leave_one_out	Jurkat	0	nnls_oracle	missing_abs_err	-0.062287139006474465	-0.11412508625825966	-0.012614856443092848	False	helps
+mixture:CellLines	leave_one_out	Jurkat	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Jurkat	0	nnls_oracle	P_rmse	-0.041313977032235244	-0.07229559200614367	-0.002795789633125942	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	dssc3_adaptive	known_rmse_abs	-0.000604478470584785	-0.0008415851276836701	-0.00032387758809026906	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	dssc3_adaptive	known_pcc_renorm	-0.000228855768245384	-0.0016156434203099534	0.0011230636811222624	True	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	IM.9	0	dssc3_adaptive	P_rmse	-0.000301881401035653	-0.0004211669930480284	-0.00016201066153592253	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	dssc_unknown	known_rmse_abs	0.02436991736942365	0.0074598669802421694	0.03879905869535641	False	hurts
+mixture:CellLines	leave_one_out	IM.9	0	dssc_unknown	known_pcc_renorm	-0.06526955252470368	-0.09578647068745835	-0.03928942499195198	True	hurts
+mixture:CellLines	leave_one_out	IM.9	0	dssc_unknown	missing_abs_err	-0.03282253772121202	-0.040633904300412985	-0.02549637905350775	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	IM.9	0	dssc_unknown	P_rmse	-0.0003937690848596631	-0.008780230267114943	0.007791369534796768	False	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	epic_open	known_rmse_abs	-0.012228526948032198	-0.022503414211437374	-5.551115123125783e-17	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	epic_open	known_pcc_renorm	-1.1102230246251565e-16	-3.913536161803676e-16	4.440892098500626e-16	True	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	epic_open	missing_abs_err	-0.021388884772100714	-0.04409771546166826	0.0	False	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	IM.9	0	epic_open	P_rmse	-0.018119100542641847	-0.03362553332380646	-2.7755575615628914e-17	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	nnls_oracle	known_rmse_abs	-0.08227474195938711	-0.10835961198487899	-0.05717516021422372	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	nnls_oracle	known_pcc_renorm	-0.01356530876289308	-0.028484605025705934	0.005925349027538778	True	no clear effect
+mixture:CellLines	leave_one_out	IM.9	0	nnls_oracle	missing_abs_err	-0.2243371816148787	-0.29418083745627266	-0.16726253135267585	False	helps
+mixture:CellLines	leave_one_out	IM.9	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	IM.9	0	nnls_oracle	P_rmse	-0.14150821922123888	-0.17952861143495563	-0.1068913467082338	False	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc3_adaptive	known_rmse_abs	-0.002458147103194447	-0.00297583222525698	-0.0019298302348874953	False	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc3_adaptive	known_pcc_renorm	0.006452270905469515	0.004842181434751919	0.00797973951429425	True	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:CellLines	leave_one_out	Raji	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Raji	0	dssc3_adaptive	P_rmse	-0.0012488382169991707	-0.0016112013613842722	-0.0009309296295524435	False	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc_unknown	known_rmse_abs	-0.024540415846318123	-0.045808108501616256	-0.0005003045070916799	False	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc_unknown	known_pcc_renorm	-0.060836874131857566	-0.08337586375986922	-0.03172190372882254	True	hurts
+mixture:CellLines	leave_one_out	Raji	0	dssc_unknown	missing_abs_err	-0.12443388836411134	-0.1566802104907269	-0.0956561925387271	False	helps
+mixture:CellLines	leave_one_out	Raji	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Raji	0	dssc_unknown	P_rmse	-0.06480014738507625	-0.08918093739860519	-0.038183278130201566	False	helps
+mixture:CellLines	leave_one_out	Raji	0	epic_open	known_rmse_abs	-0.03788231560165213	-0.055326462223974346	-0.01951681651185313	False	helps
+mixture:CellLines	leave_one_out	Raji	0	epic_open	known_pcc_renorm	2.220446049250313e-16	-4.440892098500626e-16	4.440892098500626e-16	True	no clear effect
+mixture:CellLines	leave_one_out	Raji	0	epic_open	missing_abs_err	-0.0975635201953984	-0.14852644226545664	-0.0493162250579158	False	helps
+mixture:CellLines	leave_one_out	Raji	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Raji	0	epic_open	P_rmse	-0.06423742805310531	-0.09289267718189524	-0.032311448655928186	False	helps
+mixture:CellLines	leave_one_out	Raji	0	nnls_oracle	known_rmse_abs	-0.05902423251478829	-0.07602524254415581	-0.0420339820274587	False	helps
+mixture:CellLines	leave_one_out	Raji	0	nnls_oracle	known_pcc_renorm	-0.08606747333061238	-0.12991546746666738	-0.047907595152505	True	hurts
+mixture:CellLines	leave_one_out	Raji	0	nnls_oracle	missing_abs_err	-0.2892067683596263	-0.3578718297289274	-0.2279084780265113	False	helps
+mixture:CellLines	leave_one_out	Raji	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	Raji	0	nnls_oracle	P_rmse	-0.13328279162389392	-0.167083887206709	-0.0965913923410629	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	dssc3_adaptive	known_rmse_abs	-0.0008416019658782081	-0.001614854788462425	-0.00020149435130816543	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	dssc3_adaptive	known_pcc_renorm	-0.008638780300138649	-0.015316713888744967	-0.0011043999176589174	True	hurts
+mixture:CellLines	leave_one_out	THP.1	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:CellLines	leave_one_out	THP.1	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	THP.1	0	dssc3_adaptive	P_rmse	-0.00042243145466439036	-0.0007787231517292035	-0.00010046255243940543	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	dssc_unknown	known_rmse_abs	0.033296787930440414	0.004684067450996079	0.05456284327171578	False	hurts
+mixture:CellLines	leave_one_out	THP.1	0	dssc_unknown	known_pcc_renorm	-0.021553478622811872	-0.06610906143669075	0.01107139133419833	True	no clear effect
+mixture:CellLines	leave_one_out	THP.1	0	dssc_unknown	missing_abs_err	-0.08575011826520021	-0.09816429319594652	-0.07345576796273867	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	THP.1	0	dssc_unknown	P_rmse	-0.011798696736261743	-0.031063105672948475	0.0031125399048943193	False	no clear effect
+mixture:CellLines	leave_one_out	THP.1	0	epic_open	known_rmse_abs	-0.04192256734511238	-0.05208989603277165	-0.030071399889257274	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	epic_open	known_pcc_renorm	-2.220446049250313e-16	-6.661338147750939e-16	1.1102230246251565e-16	True	no clear effect
+mixture:CellLines	leave_one_out	THP.1	0	epic_open	missing_abs_err	-0.15056375891432033	-0.19784943337539795	-0.10218998417472253	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	THP.1	0	epic_open	P_rmse	-0.08257171641107298	-0.10444480223730052	-0.06096201216395438	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	nnls_oracle	known_rmse_abs	-0.07102203890896074	-0.09176805768317965	-0.049978554577188285	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	nnls_oracle	known_pcc_renorm	0.040601250392569566	0.013207875466546299	0.061585386295861355	True	helps
+mixture:CellLines	leave_one_out	THP.1	0	nnls_oracle	missing_abs_err	-0.20497282911787917	-0.2592456982975888	-0.1571765194244518	False	helps
+mixture:CellLines	leave_one_out	THP.1	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:CellLines	leave_one_out	THP.1	0	nnls_oracle	P_rmse	-0.12177190150242931	-0.14942881522306026	-0.09471818870162277	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc3_adaptive	known_rmse_abs	0.004933430182222309	0.0018937026212627842	0.008297505390149406	False	hurts
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc3_adaptive	known_pcc_renorm	0.0019621017241009397	0.00013469933872402307	0.005057605065355291	True	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc3_adaptive	P_rmse	0.002463985847800776	0.0009418092424096358	0.00419346064554511	False	hurts
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc_unknown	known_rmse_abs	-0.10943101734443267	-0.1278979356282189	-0.09095133418306822	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc_unknown	known_pcc_renorm	0.003570028483171228	-0.0010556920735473123	0.007906430784173708	True	no clear effect
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc_unknown	missing_abs_err	-0.2674327527431954	-0.3050415681918033	-0.22420496303307488	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Liver	0	dssc_unknown	P_rmse	-0.17645002922137276	-0.20063043744473574	-0.15118353427467987	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	epic_open	known_rmse_abs	-0.14704228816735665	-0.1736773746421134	-0.11938026189770601	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	epic_open	known_pcc_renorm	2.220446049250313e-16	-3.3306690738754696e-16	6.661338147750939e-16	True	no clear effect
+mixture:LiverBrainLung	leave_one_out	Liver	0	epic_open	missing_abs_err	-0.23717227999747942	-0.2850692949053133	-0.18833381735606816	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Liver	0	epic_open	P_rmse	-0.19167400560043654	-0.22496035105124682	-0.15672196306884417	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	nnls_oracle	known_rmse_abs	-0.23999703115288995	-0.27408825329507197	-0.19971866916676365	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	nnls_oracle	known_pcc_renorm	0.002092707556133999	-0.0007703673534389666	0.006140932002039487	True	no clear effect
+mixture:LiverBrainLung	leave_one_out	Liver	0	nnls_oracle	missing_abs_err	-0.4507086625595369	-0.5109680259077487	-0.37342019826612766	False	helps
+mixture:LiverBrainLung	leave_one_out	Liver	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Liver	0	nnls_oracle	P_rmse	-0.33616136526300844	-0.37294269567678656	-0.2891454670968978	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc3_adaptive	known_rmse_abs	0.0017655148594633019	-8.320151311726336e-05	0.00404451601149168	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc3_adaptive	known_pcc_renorm	-0.0008179281694863372	-0.0014486136914895116	-3.6410909631401485e-05	True	hurts
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc3_adaptive	P_rmse	0.0008914989062877576	-4.198926996441393e-05	0.002046953671167309	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc_unknown	known_rmse_abs	-0.04817332218414633	-0.06927058979279437	-0.02793130500534374	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc_unknown	known_pcc_renorm	-0.015011253466792662	-0.025019520149476702	-0.006596591627957515	True	hurts
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc_unknown	missing_abs_err	-0.1072708530703057	-0.1409354191203016	-0.08094802421837871	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Brain	0	dssc_unknown	P_rmse	-0.08121885838840456	-0.11094370073362203	-0.05292734148704408	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	epic_open	known_rmse_abs	-0.04106770948389768	-0.06718767411533089	-0.014382618698470455	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	epic_open	known_pcc_renorm	-3.3306690738754696e-16	-4.440892098500626e-16	5.551115123125783e-16	True	no clear effect
+mixture:LiverBrainLung	leave_one_out	Brain	0	epic_open	missing_abs_err	-0.04699460373008796	-0.07971695070405668	-0.01737922534015298	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Brain	0	epic_open	P_rmse	-0.05083003096089048	-0.08406165090422223	-0.017223630512908615	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	nnls_oracle	known_rmse_abs	-0.14600144632592563	-0.17742332056017807	-0.11234488367679647	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	nnls_oracle	known_pcc_renorm	-0.0005632026817106173	-0.0009543858243003328	-0.0002950953825939629	True	hurts
+mixture:LiverBrainLung	leave_one_out	Brain	0	nnls_oracle	missing_abs_err	-0.2911521247055203	-0.3313741852357065	-0.25042155022529683	False	helps
+mixture:LiverBrainLung	leave_one_out	Brain	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Brain	0	nnls_oracle	P_rmse	-0.21297787269838292	-0.24798622093997202	-0.17569969639057853	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc3_adaptive	known_rmse_abs	0.0001934780389753199	-0.0009874188523439295	0.0010926445645859045	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc3_adaptive	known_pcc_renorm	0.0046600295336001185	0.0019439571248204225	0.007765340438957624	True	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc3_adaptive	missing_abs_err	0.0	0.0	0.0	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc3_adaptive	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc3_adaptive	P_rmse	9.548929329461497e-05	-0.0005032263697863262	0.0005316987573791863	False	no clear effect
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc_unknown	known_rmse_abs	0.04434620214547719	0.02568573970891919	0.06406025710327032	False	hurts
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc_unknown	known_pcc_renorm	-0.08192937227740527	-0.12287327063581113	-0.050771830489325105	True	hurts
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc_unknown	missing_abs_err	-0.029321191108001077	-0.03407923209832054	-0.0250560850946673	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc_unknown	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Lung	0	dssc_unknown	P_rmse	0.014047551409663489	0.003583015529329173	0.02259158110318199	False	hurts
+mixture:LiverBrainLung	leave_one_out	Lung	0	epic_open	known_rmse_abs	-0.040629719158309485	-0.0761244099654137	-0.015163640766584814	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	epic_open	known_pcc_renorm	-2.220446049250313e-16	-4.440892098500626e-16	5.551115123125783e-16	True	no clear effect
+mixture:LiverBrainLung	leave_one_out	Lung	0	epic_open	missing_abs_err	-0.03355941571008694	-0.07825753806500244	-0.011010375196282923	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	epic_open	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Lung	0	epic_open	P_rmse	-0.05747709374047236	-0.10547115002377525	-0.02171123952901846	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	nnls_oracle	known_rmse_abs	-0.08293899842260583	-0.1276719306509504	-0.04570250819308386	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	nnls_oracle	known_pcc_renorm	-0.0028054334279933313	-0.00388693857361134	-0.0014632946911161168	True	hurts
+mixture:LiverBrainLung	leave_one_out	Lung	0	nnls_oracle	missing_abs_err	-0.13264966116422922	-0.18964138184632215	-0.08884447537234803	False	helps
+mixture:LiverBrainLung	leave_one_out	Lung	0	nnls_oracle	missing_pcc				True	hurts (no CI)
+mixture:LiverBrainLung	leave_one_out	Lung	0	nnls_oracle	P_rmse	-0.13121578036136344	-0.19096643006747077	-0.0804137455984535	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	known_rmse_abs	0.23229851396201412	0.2116283995972461	0.2526576946469225	False	hurts
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	known_pcc_renorm	-0.22212714950143686	-0.4506072013063764	0.006931671245724134	True	no clear effect
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	missing_abs_err	0.19671767154783865	0.17068354342313258	0.2270017812758083	False	hurts
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	missing_pcc	-0.3176625838736828	-0.8775217664540097	0.1271880953786753	True	no clear effect
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	P_rmse	0.20812633132396968	0.19037325106868228	0.22826948632884417	False	hurts
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	known_rmse_abs	-0.06841734072976016	-0.09225603637048095	-0.04583561576914042	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	known_pcc_renorm	-0.35770994413056256	-0.7855473261820509	-0.026261717509695692	True	hurts
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	missing_abs_err	-0.2762147747298633	-0.3784561751992899	-0.1637844469142532	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	missing_pcc	0.47668867550922095	0.009020946246419699	1.1241160097150587	True	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	P_rmse	-0.12133655833256446	-0.16339834642098391	-0.083216013090596	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	epic_open	known_rmse_abs	-0.08634184431816246	-0.09318046174286211	-0.07756438478477203	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	epic_open	known_pcc_renorm	-1.1102230246251565e-16	-6.661338147750939e-16	2.220446049250313e-16	True	no clear effect
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	epic_open	missing_abs_err	-0.30758420143529697	-0.37081533260936883	-0.22044808780789604	False	helps
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	epic_open	missing_pcc	-0.23135019678880864	-0.5025165368410818	0.2633519300420441	True	no clear effect
+wholeblood:3pbmcs	natural_missing	neutrophils+other	0	epic_open	P_rmse	-0.14484472545442062	-0.1663283085066445	-0.12028794634098618	False	helps
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	known_rmse_abs	0.13235850926449225	0.08087007700817465	0.1762089455784655	False	hurts
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	known_pcc_renorm	-0.2227777319947261	-0.4946319091930499	0.045084783290377725	True	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	missing_abs_err	0.0005517265131650406	-0.10040904411950007	0.08002980337971112	False	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	missing_pcc	0.6839483464599636	0.035238189440831916	1.1462747325034313	True	helps
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc3_adaptive	P_rmse	0.09532776079463823	0.03530608096266961	0.1447024605258844	False	hurts
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	known_rmse_abs	0.0445184637045587	0.019377522224155133	0.06795982778768052	False	hurts
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	known_pcc_renorm	-0.10850975339250402	-0.35422088321546974	0.1344415754808377	True	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	missing_abs_err	-0.04775081724463992	-0.13049303481061206	0.04261162528916761	False	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	missing_pcc	0.183047408901704	-0.10071008700139988	0.5477699058812098	True	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	dssc_unknown	P_rmse	0.020532938864666506	-0.009582724191615415	0.043611187140420386	False	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	epic_open	known_rmse_abs	-0.093866722382779	-0.10895129814409175	-0.07921073990030132	False	helps
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	epic_open	known_pcc_renorm	1.1102230246251565e-16	-3.3306690738754696e-16	4.440892098500626e-16	True	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	epic_open	missing_abs_err	-0.2580982372428687	-0.37589329718337783	-0.1330689356236331	False	helps
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	epic_open	missing_pcc	-0.03615831472089692	-0.24485862826161123	0.19131817860074202	True	no clear effect
+wholeblood:5pbmcs	natural_missing	neutrophils+other	0	epic_open	P_rmse	-0.132678417731649	-0.17661991937867885	-0.08894661340990435	False	helps

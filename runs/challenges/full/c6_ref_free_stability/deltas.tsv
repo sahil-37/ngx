@@ -1,0 +1,701 @@
+dataset	stressor	level	seed	arm	metric	delta	lo	hi	higher_is_better	verdict
+segerstolpe	n_samples	10	0	nmf_markers	P_pcc	0.1027397993916238	-0.1932092950354277	0.2559684484610048	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_markers	P_rmse	-0.02768567210963	-0.0669665224841316	0.0329048784285175	False	no clear effect
+segerstolpe	n_samples	10	0	nmf_markers	P_pcc_sample	0.0442133969767339	-0.2080079817779863	0.1982752311063167	True	no clear effect
+segerstolpe	n_samples	10	0	dssc2_markers	P_pcc	0.0183499793067702	-0.2506539094700529	0.1761602559801373	True	no clear effect
+segerstolpe	n_samples	10	0	dssc2_markers	P_rmse	-0.0032895281537955	-0.0402376940692495	0.0532786507335405	False	no clear effect
+segerstolpe	n_samples	10	0	dssc2_markers	P_pcc_sample	-0.0263181192956525	-0.2872801350215569	0.1685754927594291	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_consensus	P_pcc	0.047261896255596	-0.2178381241334582	0.1878314571410294	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_consensus	P_rmse	-0.0137623318641898	-0.0461549493508071	0.0349913716724259	False	no clear effect
+segerstolpe	n_samples	10	0	nmf_consensus	P_pcc_sample	0.0192715170212588	-0.210632312430152	0.1557956246103269	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_best	P_pcc	0.098609738262903	-0.1612271619132056	0.2720853517969052	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_best	P_rmse	-0.0132605363467221	-0.0553225592940513	0.0327658102795816	False	no clear effect
+segerstolpe	n_samples	10	0	nmf_best	P_pcc_sample	0.0417674841799758	-0.1710802653493003	0.1988647873355459	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_khat	P_pcc	0.1027397993916238	-0.1932092950354277	0.2559684484610048	True	no clear effect
+segerstolpe	n_samples	10	0	nmf_khat	P_rmse	-0.02768567210963	-0.0669665224841316	0.0329048784285175	False	no clear effect
+segerstolpe	n_samples	10	0	nmf_khat	P_pcc_sample	0.0442133969767339	-0.2080079817779863	0.1982752311063167	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_markers	P_pcc	-0.1602074437984331	-0.2563952647869522	-0.0562468230102934	True	hurts
+segerstolpe	n_samples	10	1	nmf_markers	P_rmse	0.0384193380958161	0.0223678511044823	0.057287434879411	False	hurts
+segerstolpe	n_samples	10	1	nmf_markers	P_pcc_sample	-0.121068788669056	-0.2174393150938649	-0.0349943227972839	True	hurts
+segerstolpe	n_samples	10	1	dssc2_markers	P_pcc	-0.0596582723284419	-0.1678656090386113	0.0530378534419159	True	no clear effect
+segerstolpe	n_samples	10	1	dssc2_markers	P_rmse	0.0247590657752206	0.0008710985152479	0.0464798364888072	False	hurts
+segerstolpe	n_samples	10	1	dssc2_markers	P_pcc_sample	-0.050427300009615	-0.1377634434313577	0.0430765219354569	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_consensus	P_pcc	0.0167196213217338	-0.0791661074209533	0.0719903277591152	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_consensus	P_rmse	-0.0038255667118939	-0.0217787634366852	0.0120315474609378	False	no clear effect
+segerstolpe	n_samples	10	1	nmf_consensus	P_pcc_sample	-0.0086235131740539	-0.0841912420082351	0.0631295324714899	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_best	P_pcc	0.0034595214963754	-0.1028515800278294	0.0780715631397967	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_best	P_rmse	0.0048494744615952	-0.0175052251925427	0.0219462287565039	False	no clear effect
+segerstolpe	n_samples	10	1	nmf_best	P_pcc_sample	-0.0174825236018393	-0.1091745913647626	0.0692433340204408	True	no clear effect
+segerstolpe	n_samples	10	1	nmf_khat	P_pcc	-0.1602074437984331	-0.2563952647869522	-0.0562468230102934	True	hurts
+segerstolpe	n_samples	10	1	nmf_khat	P_rmse	0.0384193380958161	0.0223678511044823	0.057287434879411	False	hurts
+segerstolpe	n_samples	10	1	nmf_khat	P_pcc_sample	-0.121068788669056	-0.2174393150938649	-0.0349943227972839	True	hurts
+segerstolpe	n_samples	10	2	nmf_markers	P_pcc	-0.0945661481550881	-0.2758704946714603	0.0100865217307751	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_markers	P_rmse	0.0261629850402837	0.0026653363692978	0.0554832396609513	False	hurts
+segerstolpe	n_samples	10	2	nmf_markers	P_pcc_sample	-0.1267264711232858	-0.3094064503952497	0.0064092562581176	True	no clear effect
+segerstolpe	n_samples	10	2	dssc2_markers	P_pcc	0.0488900258303406	-0.0128864457634886	0.0826134561081511	True	no clear effect
+segerstolpe	n_samples	10	2	dssc2_markers	P_rmse	-0.0098594516224984	-0.0397451864969898	0.0212000451716267	False	no clear effect
+segerstolpe	n_samples	10	2	dssc2_markers	P_pcc_sample	0.0236291605131847	-0.0263076850554699	0.0693911700385818	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_consensus	P_pcc	0.0690004650586448	-0.0312112081456717	0.1426553483021071	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_consensus	P_rmse	-0.0228547810913185	-0.0460826294279726	0.0064232919700475	False	no clear effect
+segerstolpe	n_samples	10	2	nmf_consensus	P_pcc_sample	0.0412996119953538	-0.0355900955590719	0.1201425322384354	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_best	P_pcc	0.0647522753127253	-0.0620835736013507	0.141715129859113	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_best	P_rmse	-0.0164487913751991	-0.0360388328041456	0.0086633178547156	False	no clear effect
+segerstolpe	n_samples	10	2	nmf_best	P_pcc_sample	0.0015005426732257	-0.0865076944128905	0.06736573969228	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_khat	P_pcc	-0.0945661481550881	-0.2758704946714603	0.0100865217307751	True	no clear effect
+segerstolpe	n_samples	10	2	nmf_khat	P_rmse	0.0261629850402837	0.0026653363692978	0.0554832396609513	False	hurts
+segerstolpe	n_samples	10	2	nmf_khat	P_pcc_sample	-0.1267264711232858	-0.3094064503952497	0.0064092562581176	True	no clear effect
+segerstolpe	n_samples	10	all	nmf_markers	seed_agreement	0.0229036825599781			True	helps (no CI)
+segerstolpe	n_samples	10	all	dssc2_markers	seed_agreement	0.084732049767531			True	helps (no CI)
+segerstolpe	n_samples	10	all	nmf_consensus	seed_agreement	0.2057054263807411			True	helps (no CI)
+segerstolpe	n_samples	10	all	nmf_best	seed_agreement	0.184702640148052			True	helps (no CI)
+segerstolpe	n_samples	10	all	nmf_khat	seed_agreement	0.0229036825599781			True	helps (no CI)
+segerstolpe	n_samples	30	0	nmf_markers	P_pcc	-0.1383795848775842	-0.25570694775038	-0.0241216607416142	True	hurts
+segerstolpe	n_samples	30	0	nmf_markers	P_rmse	0.0260765696979095	0.0080144410598811	0.0447494946085912	False	hurts
+segerstolpe	n_samples	30	0	nmf_markers	P_pcc_sample	-0.1094793306980536	-0.2266817430586218	-0.0097789695438063	True	hurts
+segerstolpe	n_samples	30	0	dssc2_markers	P_pcc	-0.1556905804914464	-0.2867412377089958	-0.0257916880419786	True	hurts
+segerstolpe	n_samples	30	0	dssc2_markers	P_rmse	0.0368598497352558	0.016767599999526	0.0581602735136395	False	hurts
+segerstolpe	n_samples	30	0	dssc2_markers	P_pcc_sample	-0.1425186731159368	-0.2630447328434602	-0.0265862258533568	True	hurts
+segerstolpe	n_samples	30	0	nmf_consensus	P_pcc	-0.1177923142836145	-0.2001992934200731	-0.0433563460715213	True	hurts
+segerstolpe	n_samples	30	0	nmf_consensus	P_rmse	0.013168372549206	0.0020269945063832	0.0243041115322647	False	hurts
+segerstolpe	n_samples	30	0	nmf_consensus	P_pcc_sample	-0.1073128011384738	-0.18633242754564	-0.0417073517695183	True	hurts
+segerstolpe	n_samples	30	0	nmf_best	P_pcc	-0.102373211580287	-0.191616147054238	-0.0125094204688495	True	hurts
+segerstolpe	n_samples	30	0	nmf_best	P_rmse	0.017982841374453	0.0020213755688478	0.0345049691780806	False	hurts
+segerstolpe	n_samples	30	0	nmf_best	P_pcc_sample	-0.1171740297166346	-0.2049231484890401	-0.0316226310355931	True	hurts
+segerstolpe	n_samples	30	0	nmf_khat	P_pcc	-0.1383795848775842	-0.25570694775038	-0.0241216607416142	True	hurts
+segerstolpe	n_samples	30	0	nmf_khat	P_rmse	0.0260765696979095	0.0080144410598811	0.0447494946085912	False	hurts
+segerstolpe	n_samples	30	0	nmf_khat	P_pcc_sample	-0.1094793306980536	-0.2266817430586218	-0.0097789695438063	True	hurts
+segerstolpe	n_samples	30	1	nmf_markers	P_pcc	-0.0386046660721068	-0.1050119037404662	0.0179578463957889	True	no clear effect
+segerstolpe	n_samples	30	1	nmf_markers	P_rmse	0.0136445402027672	0.00128121566376	0.0285080272958479	False	hurts
+segerstolpe	n_samples	30	1	nmf_markers	P_pcc_sample	-0.0444594302729687	-0.1193280118032859	0.0169467736890121	True	no clear effect
+segerstolpe	n_samples	30	1	dssc2_markers	P_pcc	-0.1759019345249939	-0.294053493477363	-0.041477645894295	True	hurts
+segerstolpe	n_samples	30	1	dssc2_markers	P_rmse	0.0503030238623101	0.0276161426918109	0.0721690343192555	False	hurts
+segerstolpe	n_samples	30	1	dssc2_markers	P_pcc_sample	-0.1803662761793952	-0.2951219441202362	-0.0690862633005586	True	hurts
+segerstolpe	n_samples	30	1	nmf_consensus	P_pcc	-0.0648839302026111	-0.1902779871474841	0.0747733314732535	True	no clear effect
+segerstolpe	n_samples	30	1	nmf_consensus	P_rmse	0.0104785136811826	-0.0133545244972375	0.0341679731929145	False	no clear effect
+segerstolpe	n_samples	30	1	nmf_consensus	P_pcc_sample	-0.0170695621955653	-0.1212486706653759	0.0876176491511366	True	no clear effect
+segerstolpe	n_samples	30	1	nmf_best	P_pcc	-0.1184787726362248	-0.1999440813892018	-0.0366041771802336	True	hurts
+segerstolpe	n_samples	30	1	nmf_best	P_rmse	0.0269571486161586	0.01263494968799	0.0408380295440479	False	hurts
+segerstolpe	n_samples	30	1	nmf_best	P_pcc_sample	-0.1179349312186227	-0.2138819756925071	-0.0081689851046301	True	hurts
+segerstolpe	n_samples	30	1	nmf_khat	P_pcc	-0.0386046660721068	-0.1050119037404662	0.0179578463957889	True	no clear effect
+segerstolpe	n_samples	30	1	nmf_khat	P_rmse	0.0136445402027672	0.00128121566376	0.0285080272958479	False	hurts
+segerstolpe	n_samples	30	1	nmf_khat	P_pcc_sample	-0.0444594302729687	-0.1193280118032859	0.0169467736890121	True	no clear effect
+segerstolpe	n_samples	30	2	nmf_markers	P_pcc	-0.1473031896228679	-0.2643623036361915	-0.0462951323288937	True	hurts
+segerstolpe	n_samples	30	2	nmf_markers	P_rmse	0.0184369815253055	-0.0040152003935571	0.0428248206746905	False	no clear effect
+segerstolpe	n_samples	30	2	nmf_markers	P_pcc_sample	-0.131222158960629	-0.2088673536510802	-0.0559353472957672	True	hurts
+segerstolpe	n_samples	30	2	dssc2_markers	P_pcc	-0.2307357194315444	-0.3714949629195147	-0.1088919963111709	True	hurts
+segerstolpe	n_samples	30	2	dssc2_markers	P_rmse	0.0495073782091625	0.02613475487113	0.0773919868894962	False	hurts
+segerstolpe	n_samples	30	2	dssc2_markers	P_pcc_sample	-0.2197928223265295	-0.3220019178537862	-0.1284257468439027	True	hurts
+segerstolpe	n_samples	30	2	nmf_consensus	P_pcc	-0.1682973264722097	-0.280231926138079	-0.0702168494173641	True	hurts
+segerstolpe	n_samples	30	2	nmf_consensus	P_rmse	0.0229161681304992	0.0016520865383635	0.0487841473477645	False	hurts
+segerstolpe	n_samples	30	2	nmf_consensus	P_pcc_sample	-0.173251786872812	-0.2761367898532867	-0.0859423272255578	True	hurts
+segerstolpe	n_samples	30	2	nmf_best	P_pcc	-0.1213581935180527	-0.2514511165948911	0.0032860447913783	True	no clear effect
+segerstolpe	n_samples	30	2	nmf_best	P_rmse	0.0222933399390996	-0.0033960980477055	0.0532966317730689	False	no clear effect
+segerstolpe	n_samples	30	2	nmf_best	P_pcc_sample	-0.1312123958346777	-0.2438854585728124	-0.0282210448975091	True	hurts
+segerstolpe	n_samples	30	2	nmf_khat	P_pcc	-0.1473031896228679	-0.2643623036361915	-0.0462951323288937	True	hurts
+segerstolpe	n_samples	30	2	nmf_khat	P_rmse	0.0184369815253055	-0.0040152003935571	0.0428248206746905	False	no clear effect
+segerstolpe	n_samples	30	2	nmf_khat	P_pcc_sample	-0.131222158960629	-0.2088673536510802	-0.0559353472957672	True	hurts
+segerstolpe	n_samples	30	all	nmf_markers	seed_agreement	-0.0123700861597996			True	hurts (no CI)
+segerstolpe	n_samples	30	all	dssc2_markers	seed_agreement	-0.0226128031161919			True	hurts (no CI)
+segerstolpe	n_samples	30	all	nmf_consensus	seed_agreement	0.0792912736827172			True	helps (no CI)
+segerstolpe	n_samples	30	all	nmf_best	seed_agreement	-0.1696251044059424			True	hurts (no CI)
+segerstolpe	n_samples	30	all	nmf_khat	seed_agreement	-0.0123700861597996			True	hurts (no CI)
+segerstolpe	n_samples	100	0	nmf_markers	P_pcc	-0.0275858286764566	-0.0610981913251976	-0.0003310220568678	True	hurts
+segerstolpe	n_samples	100	0	nmf_markers	P_rmse	0.005373381525964	-0.000342287880682	0.0120667473930403	False	no clear effect
+segerstolpe	n_samples	100	0	nmf_markers	P_pcc_sample	-0.0171446490335652	-0.0537429885997766	0.0162912881020193	True	no clear effect
+segerstolpe	n_samples	100	0	dssc2_markers	P_pcc	-0.0910743212521466	-0.1404041171693328	-0.0428032511380508	True	hurts
+segerstolpe	n_samples	100	0	dssc2_markers	P_rmse	0.0633033077736273	0.0524696670837298	0.0750771244480298	False	hurts
+segerstolpe	n_samples	100	0	dssc2_markers	P_pcc_sample	-0.0863460290409575	-0.1354931878994173	-0.037056179704818	True	hurts
+segerstolpe	n_samples	100	0	nmf_consensus	P_pcc	-0.002473618424829	-0.0396140826244699	0.0282227440548475	True	no clear effect
+segerstolpe	n_samples	100	0	nmf_consensus	P_rmse	-0.0001882940353943	-0.0060095518816708	0.0074341346597049	False	no clear effect
+segerstolpe	n_samples	100	0	nmf_consensus	P_pcc_sample	0.0290124565079626	-0.0047348145488436	0.0626712919066862	True	no clear effect
+segerstolpe	n_samples	100	0	nmf_best	P_pcc	-0.0275858286764566	-0.0610981913251976	-0.0003310220568678	True	hurts
+segerstolpe	n_samples	100	0	nmf_best	P_rmse	0.005373381525964	-0.000342287880682	0.0120667473930403	False	no clear effect
+segerstolpe	n_samples	100	0	nmf_best	P_pcc_sample	-0.0171446490335652	-0.0537429885997766	0.0162912881020193	True	no clear effect
+segerstolpe	n_samples	100	0	nmf_khat	P_pcc	-0.0275858286764566	-0.0610981913251976	-0.0003310220568678	True	hurts
+segerstolpe	n_samples	100	0	nmf_khat	P_rmse	0.005373381525964	-0.000342287880682	0.0120667473930403	False	no clear effect
+segerstolpe	n_samples	100	0	nmf_khat	P_pcc_sample	-0.0171446490335652	-0.0537429885997766	0.0162912881020193	True	no clear effect
+segerstolpe	n_samples	100	1	nmf_markers	P_pcc	0.1563202560808413	0.0800414560182463	0.2301071389297113	True	helps
+segerstolpe	n_samples	100	1	nmf_markers	P_rmse	-0.0270415906434987	-0.0385786610771982	-0.0141098135699033	False	helps
+segerstolpe	n_samples	100	1	nmf_markers	P_pcc_sample	0.1535486188289271	0.0865745041525359	0.2189895976473399	True	helps
+segerstolpe	n_samples	100	1	dssc2_markers	P_pcc	0.0823626574490511	0.0040421787993238	0.1547814599010116	True	helps
+segerstolpe	n_samples	100	1	dssc2_markers	P_rmse	0.0318906737370555	0.0182971503796441	0.0470913769776595	False	hurts
+segerstolpe	n_samples	100	1	dssc2_markers	P_pcc_sample	0.0511585306725836	-0.0144030343343649	0.1143002979177841	True	no clear effect
+segerstolpe	n_samples	100	1	nmf_consensus	P_pcc	0.1432468426396825	0.0720862726414176	0.2199013528717988	True	helps
+segerstolpe	n_samples	100	1	nmf_consensus	P_rmse	-0.0247408240418429	-0.0372491588400544	-0.0123500428247889	False	helps
+segerstolpe	n_samples	100	1	nmf_consensus	P_pcc_sample	0.131008948538043	0.0722671556450981	0.1965917664292685	True	helps
+segerstolpe	n_samples	100	1	nmf_best	P_pcc	0.085919567536237	-0.0223629761526024	0.1776103625851977	True	no clear effect
+segerstolpe	n_samples	100	1	nmf_best	P_rmse	-0.0099014105722833	-0.0231106406708476	0.0071907813956434	False	no clear effect
+segerstolpe	n_samples	100	1	nmf_best	P_pcc_sample	0.0524768575620888	-0.0370816554285819	0.1403195708302405	True	no clear effect
+segerstolpe	n_samples	100	1	nmf_khat	P_pcc	0.1563202560808413	0.0800414560182463	0.2301071389297113	True	helps
+segerstolpe	n_samples	100	1	nmf_khat	P_rmse	-0.0270415906434987	-0.0385786610771982	-0.0141098135699033	False	helps
+segerstolpe	n_samples	100	1	nmf_khat	P_pcc_sample	0.1535486188289271	0.0865745041525359	0.2189895976473399	True	helps
+segerstolpe	n_samples	100	2	nmf_markers	P_pcc	-0.0125012517521972	-0.0427219361902361	0.0179461212916278	True	no clear effect
+segerstolpe	n_samples	100	2	nmf_markers	P_rmse	0.0021087900554584	-0.00421169823955	0.0081476969478035	False	no clear effect
+segerstolpe	n_samples	100	2	nmf_markers	P_pcc_sample	-0.0034486248110346	-0.0460759048451708	0.0341661749977924	True	no clear effect
+segerstolpe	n_samples	100	2	dssc2_markers	P_pcc	-0.0962397953561364	-0.1451360713322116	-0.0471959349568633	True	hurts
+segerstolpe	n_samples	100	2	dssc2_markers	P_rmse	0.0572948415221469	0.0473307532229266	0.0689521603344115	False	hurts
+segerstolpe	n_samples	100	2	dssc2_markers	P_pcc_sample	-0.082607548948877	-0.1332062626725569	-0.0291121259616047	True	hurts
+segerstolpe	n_samples	100	2	nmf_consensus	P_pcc	-0.0319695562788571	-0.0614433439937559	-0.0031020456282285	True	hurts
+segerstolpe	n_samples	100	2	nmf_consensus	P_rmse	0.0022801346870345	-0.0031192621379004	0.0088636517481486	False	no clear effect
+segerstolpe	n_samples	100	2	nmf_consensus	P_pcc_sample	-0.0161045236098045	-0.0542695256161666	0.0163127585170846	True	no clear effect
+segerstolpe	n_samples	100	2	nmf_best	P_pcc	-0.0319979585867903	-0.0601659273225983	-0.0061195256804342	True	hurts
+segerstolpe	n_samples	100	2	nmf_best	P_rmse	0.0054505249237967	0.0004083152134381	0.0103192010945781	False	hurts
+segerstolpe	n_samples	100	2	nmf_best	P_pcc_sample	-0.0213157310741537	-0.0589148438365117	0.0103058229230139	True	no clear effect
+segerstolpe	n_samples	100	2	nmf_khat	P_pcc	-0.0125012517521972	-0.0427219361902361	0.0179461212916278	True	no clear effect
+segerstolpe	n_samples	100	2	nmf_khat	P_rmse	0.0021087900554584	-0.00421169823955	0.0081476969478035	False	no clear effect
+segerstolpe	n_samples	100	2	nmf_khat	P_pcc_sample	-0.0034486248110346	-0.0460759048451708	0.0341661749977924	True	no clear effect
+segerstolpe	n_samples	100	all	nmf_markers	seed_agreement	0.1480395090956831			True	helps (no CI)
+segerstolpe	n_samples	100	all	dssc2_markers	seed_agreement	0.2329556965690364			True	helps (no CI)
+segerstolpe	n_samples	100	all	nmf_consensus	seed_agreement	0.193735072585931			True	helps (no CI)
+segerstolpe	n_samples	100	all	nmf_best	seed_agreement	0.0760235616038141			True	helps (no CI)
+segerstolpe	n_samples	100	all	nmf_khat	seed_agreement	0.1480395090956831			True	helps (no CI)
+segerstolpe	n_samples	300	0	nmf_markers	P_pcc	-0.0891394190843196	-0.1120484558196732	-0.0670735505327886	True	hurts
+segerstolpe	n_samples	300	0	nmf_markers	P_rmse	0.0155485893665598	0.0121047807985153	0.0191017010798431	False	hurts
+segerstolpe	n_samples	300	0	nmf_markers	P_pcc_sample	-0.114085086094806	-0.1409650814767809	-0.0878043835197102	True	hurts
+segerstolpe	n_samples	300	0	dssc2_markers	P_pcc	-0.0163110854803506	-0.0530033237725358	0.0193502687396379	True	no clear effect
+segerstolpe	n_samples	300	0	dssc2_markers	P_rmse	0.0155138803740153	0.0093891222940054	0.0208805608481209	False	hurts
+segerstolpe	n_samples	300	0	dssc2_markers	P_pcc_sample	-0.0455462894175949	-0.0781722964926875	-0.0109203785064046	True	hurts
+segerstolpe	n_samples	300	0	nmf_consensus	P_pcc	-0.026020158946221	-0.0468369234876948	-0.0038209085924732	True	hurts
+segerstolpe	n_samples	300	0	nmf_consensus	P_rmse	0.0031314235526961	-0.0009294844627476	0.0068463118915023	False	no clear effect
+segerstolpe	n_samples	300	0	nmf_consensus	P_pcc_sample	-0.0222557014960481	-0.0427802856204592	-0.0010993703613452	True	hurts
+segerstolpe	n_samples	300	0	nmf_best	P_pcc	0.0081698793697518	-0.0270377522127554	0.0429036723041032	True	no clear effect
+segerstolpe	n_samples	300	0	nmf_best	P_rmse	-0.0022347446963239	-0.0085883384038757	0.003562185698461	False	no clear effect
+segerstolpe	n_samples	300	0	nmf_best	P_pcc_sample	-0.0042680977349716	-0.0322225041742715	0.0251696223913125	True	no clear effect
+segerstolpe	n_samples	300	0	nmf_khat	P_pcc	-0.0891394190843196	-0.1120484558196732	-0.0670735505327886	True	hurts
+segerstolpe	n_samples	300	0	nmf_khat	P_rmse	0.0155485893665598	0.0121047807985153	0.0191017010798431	False	hurts
+segerstolpe	n_samples	300	0	nmf_khat	P_pcc_sample	-0.114085086094806	-0.1409650814767809	-0.0878043835197102	True	hurts
+segerstolpe	n_samples	300	1	nmf_markers	P_pcc	0.0843960270247645	0.0424087495381318	0.1282061131163751	True	helps
+segerstolpe	n_samples	300	1	nmf_markers	P_rmse	-0.0174093147622261	-0.0248229029222396	-0.0106489343677888	False	helps
+segerstolpe	n_samples	300	1	nmf_markers	P_pcc_sample	0.0829274037172308	0.0498929068217504	0.125193165521358	True	helps
+segerstolpe	n_samples	300	1	dssc2_markers	P_pcc	0.2446640490172341	0.200876825079251	0.2910440627838696	True	helps
+segerstolpe	n_samples	300	1	dssc2_markers	P_rmse	-0.0351878673022075	-0.0425676650197166	-0.026902983219612	False	helps
+segerstolpe	n_samples	300	1	dssc2_markers	P_pcc_sample	0.2209786437030469	0.1844854371388146	0.2585200400854217	True	helps
+segerstolpe	n_samples	300	1	nmf_consensus	P_pcc	0.1128788951514557	0.0743988502423987	0.1531539253481174	True	helps
+segerstolpe	n_samples	300	1	nmf_consensus	P_rmse	-0.0259204697550312	-0.0326106870078674	-0.0194504408502884	False	helps
+segerstolpe	n_samples	300	1	nmf_consensus	P_pcc_sample	0.1067236902706494	0.0751639058637124	0.1413125017877373	True	helps
+segerstolpe	n_samples	300	1	nmf_best	P_pcc	0.1179522393090029	0.0755137071776366	0.164508426629168	True	helps
+segerstolpe	n_samples	300	1	nmf_best	P_rmse	-0.0255459651986545	-0.0331914948670366	-0.0189457735031565	False	helps
+segerstolpe	n_samples	300	1	nmf_best	P_pcc_sample	0.1028171211340995	0.074068491201533	0.1357743773829554	True	helps
+segerstolpe	n_samples	300	1	nmf_khat	P_pcc	0.0843960270247645	0.0424087495381318	0.1282061131163751	True	helps
+segerstolpe	n_samples	300	1	nmf_khat	P_rmse	-0.0174093147622261	-0.0248229029222396	-0.0106489343677888	False	helps
+segerstolpe	n_samples	300	1	nmf_khat	P_pcc_sample	0.0829274037172308	0.0498929068217504	0.125193165521358	True	helps
+segerstolpe	n_samples	300	2	nmf_markers	P_pcc	0.0034698850661072	-0.0253455284919624	0.0314984802225327	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_markers	P_rmse	-0.0029898135171526	-0.008357236664047	0.0023248975067518	False	no clear effect
+segerstolpe	n_samples	300	2	nmf_markers	P_pcc_sample	0.0340928248819675	0.0071651291714023	0.0592287071415433	True	helps
+segerstolpe	n_samples	300	2	dssc2_markers	P_pcc	0.0316208728196905	7.086548865235332e-05	0.0645620169963194	True	helps
+segerstolpe	n_samples	300	2	dssc2_markers	P_rmse	0.0066211771702148	0.000335572095941	0.0127157348503201	False	hurts
+segerstolpe	n_samples	300	2	dssc2_markers	P_pcc_sample	0.0288168924976329	-0.0104157824429177	0.0658872549335026	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_consensus	P_pcc	-0.0194207611645212	-0.054077685860242	0.0091607089722689	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_consensus	P_rmse	-0.0005354924315104	-0.0058739106919829	0.0056271312670009	False	no clear effect
+segerstolpe	n_samples	300	2	nmf_consensus	P_pcc_sample	0.02154818419847	-0.0065532453280947	0.0504383247004849	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_best	P_pcc	0.0115661382602335	-0.0154024382147772	0.0371071419790504	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_best	P_rmse	-0.0041157929949323	-0.0092833794944255	0.001035231001894	False	no clear effect
+segerstolpe	n_samples	300	2	nmf_best	P_pcc_sample	0.0377030991127876	0.0087407115061994	0.0643876467153598	True	helps
+segerstolpe	n_samples	300	2	nmf_khat	P_pcc	0.0034698850661072	-0.0253455284919624	0.0314984802225327	True	no clear effect
+segerstolpe	n_samples	300	2	nmf_khat	P_rmse	-0.0029898135171526	-0.008357236664047	0.0023248975067518	False	no clear effect
+segerstolpe	n_samples	300	2	nmf_khat	P_pcc_sample	0.0340928248819675	0.0071651291714023	0.0592287071415433	True	helps
+segerstolpe	n_samples	300	all	nmf_markers	seed_agreement	0.1698735510820069			True	helps (no CI)
+segerstolpe	n_samples	300	all	dssc2_markers	seed_agreement	0.1348283283064454			True	helps (no CI)
+segerstolpe	n_samples	300	all	nmf_consensus	seed_agreement	0.2304970445795665			True	helps (no CI)
+segerstolpe	n_samples	300	all	nmf_best	seed_agreement	0.2005498893522914			True	helps (no CI)
+segerstolpe	n_samples	300	all	nmf_khat	seed_agreement	0.1698735510820069			True	helps (no CI)
+segerstolpe	n_samples	1000	0	nmf_markers	P_pcc	0.0062749822874694	-0.0069364856310598	0.018952547614791	True	no clear effect
+segerstolpe	n_samples	1000	0	nmf_markers	P_rmse	-0.0024038608537773	-0.004529590917788	-0.0001486984433366	False	helps
+segerstolpe	n_samples	1000	0	nmf_markers	P_pcc_sample	0.0367456060275864	0.0244730833620558	0.0484426597428319	True	helps
+segerstolpe	n_samples	1000	0	dssc2_markers	P_pcc	0.0451115977073541	0.0231329469172235	0.0705368433793061	True	helps
+segerstolpe	n_samples	1000	0	dssc2_markers	P_rmse	0.0009660303207861	-0.0035756605562024	0.0052221598131465	False	no clear effect
+segerstolpe	n_samples	1000	0	dssc2_markers	P_pcc_sample	0.0504283183551109	0.0321556546249751	0.07334518252998	True	helps
+segerstolpe	n_samples	1000	0	nmf_consensus	P_pcc	0.0155049010387449	-0.0005317229909024	0.0327864795368978	True	no clear effect
+segerstolpe	n_samples	1000	0	nmf_consensus	P_rmse	-0.0053287539188849	-0.0084226756374299	-0.0023267621624316	False	helps
+segerstolpe	n_samples	1000	0	nmf_consensus	P_pcc_sample	0.0469570012604599	0.0342098767837061	0.0622692356338702	True	helps
+segerstolpe	n_samples	1000	0	nmf_best	P_pcc	0.0522259999685603	0.0411740302839632	0.0636367033082226	True	helps
+segerstolpe	n_samples	1000	0	nmf_best	P_rmse	-0.0106805652415505	-0.0129038281809158	-0.0086584520850548	False	helps
+segerstolpe	n_samples	1000	0	nmf_best	P_pcc_sample	0.0738329503357319	0.0621097055889697	0.0872737644031228	True	helps
+segerstolpe	n_samples	1000	0	nmf_khat	P_pcc	0.0062749822874694	-0.0069364856310598	0.018952547614791	True	no clear effect
+segerstolpe	n_samples	1000	0	nmf_khat	P_rmse	-0.0024038608537773	-0.004529590917788	-0.0001486984433366	False	helps
+segerstolpe	n_samples	1000	0	nmf_khat	P_pcc_sample	0.0367456060275864	0.0244730833620558	0.0484426597428319	True	helps
+segerstolpe	n_samples	1000	1	nmf_markers	P_pcc	-0.0930926765823711	-0.1098810571412406	-0.0757146832480866	True	hurts
+segerstolpe	n_samples	1000	1	nmf_markers	P_rmse	0.0196239144721974	0.0166574132744732	0.0227484407276447	False	hurts
+segerstolpe	n_samples	1000	1	nmf_markers	P_pcc_sample	-0.0930765341459521	-0.1109979921400964	-0.0761995591386019	True	hurts
+segerstolpe	n_samples	1000	1	dssc2_markers	P_pcc	-0.0365301157623035	-0.0566805122076026	-0.0146130862095378	True	hurts
+segerstolpe	n_samples	1000	1	dssc2_markers	P_rmse	0.0172137433025248	0.0129915701370844	0.0213302349948828	False	hurts
+segerstolpe	n_samples	1000	1	dssc2_markers	P_pcc_sample	-0.0513305696755662	-0.0697318169475286	-0.0334172370227739	True	hurts
+segerstolpe	n_samples	1000	1	nmf_consensus	P_pcc	-0.0658575913691859	-0.0807526240649727	-0.0493609313002	True	hurts
+segerstolpe	n_samples	1000	1	nmf_consensus	P_rmse	0.0121239823328516	0.009156408855284	0.0149990652081836	False	hurts
+segerstolpe	n_samples	1000	1	nmf_consensus	P_pcc_sample	-0.0570672923785297	-0.0705179777416309	-0.0445176139284064	True	hurts
+segerstolpe	n_samples	1000	1	nmf_best	P_pcc	-0.0828218060698704	-0.0994832823886079	-0.067434993791134	True	hurts
+segerstolpe	n_samples	1000	1	nmf_best	P_rmse	0.0192208372668627	0.0164645840590814	0.0219909976048503	False	hurts
+segerstolpe	n_samples	1000	1	nmf_best	P_pcc_sample	-0.0953463258602327	-0.10956700660256	-0.0805684822793712	True	hurts
+segerstolpe	n_samples	1000	1	nmf_khat	P_pcc	-0.0930926765823711	-0.1098810571412406	-0.0757146832480866	True	hurts
+segerstolpe	n_samples	1000	1	nmf_khat	P_rmse	0.0196239144721974	0.0166574132744732	0.0227484407276447	False	hurts
+segerstolpe	n_samples	1000	1	nmf_khat	P_pcc_sample	-0.0930765341459521	-0.1109979921400964	-0.0761995591386019	True	hurts
+segerstolpe	n_samples	1000	2	nmf_markers	P_pcc	-0.0557075321383161	-0.0743289273209069	-0.0360857334890613	True	hurts
+segerstolpe	n_samples	1000	2	nmf_markers	P_rmse	0.0086822631545142	0.0052361646194141	0.0121107121144735	False	hurts
+segerstolpe	n_samples	1000	2	nmf_markers	P_pcc_sample	-0.0390047129872372	-0.0573362088466764	-0.0221152444354217	True	hurts
+segerstolpe	n_samples	1000	2	dssc2_markers	P_pcc	0.0214815186910436	-0.0018223750544879	0.0458436322049391	True	no clear effect
+segerstolpe	n_samples	1000	2	dssc2_markers	P_rmse	0.0070419236574161	0.0026438788370165	0.0115217965140459	False	hurts
+segerstolpe	n_samples	1000	2	dssc2_markers	P_pcc_sample	0.0122344204665731	-0.0095783275285015	0.03416120095935	True	no clear effect
+segerstolpe	n_samples	1000	2	nmf_consensus	P_pcc	-0.0004572863538747	-0.018896393344521	0.0199435589243877	True	no clear effect
+segerstolpe	n_samples	1000	2	nmf_consensus	P_rmse	-0.0038865333231065	-0.0076471049018335	-4.074543207620766e-05	False	helps
+segerstolpe	n_samples	1000	2	nmf_consensus	P_pcc_sample	0.0216199328924817	0.0044204481560655	0.0408591579661322	True	helps
+segerstolpe	n_samples	1000	2	nmf_best	P_pcc	0.0512048624306036	0.0258127203026454	0.0774962214925799	True	helps
+segerstolpe	n_samples	1000	2	nmf_best	P_rmse	-0.0133857723311418	-0.0186387845048349	-0.0086072515418711	False	helps
+segerstolpe	n_samples	1000	2	nmf_best	P_pcc_sample	0.0655078390889727	0.042940287913518	0.0893699570315284	True	helps
+segerstolpe	n_samples	1000	2	nmf_khat	P_pcc	-0.0557075321383161	-0.0743289273209069	-0.0360857334890613	True	hurts
+segerstolpe	n_samples	1000	2	nmf_khat	P_rmse	0.0086822631545142	0.0052361646194141	0.0121107121144735	False	hurts
+segerstolpe	n_samples	1000	2	nmf_khat	P_pcc_sample	-0.0390047129872372	-0.0573362088466764	-0.0221152444354217	True	hurts
+segerstolpe	n_samples	1000	all	nmf_markers	seed_agreement	-0.0143726722841381			True	hurts (no CI)
+segerstolpe	n_samples	1000	all	dssc2_markers	seed_agreement	0.0617526609646872			True	helps (no CI)
+segerstolpe	n_samples	1000	all	nmf_consensus	seed_agreement	0.0630866276753966			True	helps (no CI)
+segerstolpe	n_samples	1000	all	nmf_best	seed_agreement	-0.0713882169081288			True	hurts (no CI)
+segerstolpe	n_samples	1000	all	nmf_khat	seed_agreement	-0.0143726722841381			True	hurts (no CI)
+segerstolpe	k_offset	-1	0	nmf_markers	P_pcc	0.0177449245283561	-0.0087052567050966	0.0461042746361869	True	no clear effect
+segerstolpe	k_offset	-1	0	nmf_markers	P_rmse	-0.00080343750237	-0.0055919712848473	0.0039094920078116	False	no clear effect
+segerstolpe	k_offset	-1	0	nmf_markers	P_pcc_sample	0.0244909402907622	-0.0027427845024002	0.0551299007070178	True	no clear effect
+segerstolpe	k_offset	-1	0	nmf_consensus	P_pcc	0.0360857445184009	0.0156261404628146	0.0593240447051284	True	helps
+segerstolpe	k_offset	-1	0	nmf_consensus	P_rmse	-0.0098337607071206	-0.0137835095136895	-0.0060290487408613	False	helps
+segerstolpe	k_offset	-1	0	nmf_consensus	P_pcc_sample	0.0492279081389652	0.0280595480409123	0.0704761508809944	True	helps
+segerstolpe	k_offset	-1	0	nmf_best	P_pcc	0.0040853247455368	-0.0302760010334535	0.0377381551382989	True	no clear effect
+segerstolpe	k_offset	-1	0	nmf_best	P_rmse	-0.0034544009338875	-0.0091353802229288	0.0021501979831106	False	no clear effect
+segerstolpe	k_offset	-1	0	nmf_best	P_pcc_sample	0.0311048326349285	-0.0165032946909098	0.0772848732290973	True	no clear effect
+segerstolpe	k_offset	-1	1	nmf_markers	P_pcc	-0.030731664920612	-0.068167755595927	0.0050183463922294	True	no clear effect
+segerstolpe	k_offset	-1	1	nmf_markers	P_rmse	0.0082817110479887	0.0027167403724303	0.0147547444786386	False	hurts
+segerstolpe	k_offset	-1	1	nmf_markers	P_pcc_sample	-0.0160673120849018	-0.0642912683380057	0.0343311530719121	True	no clear effect
+segerstolpe	k_offset	-1	1	nmf_consensus	P_pcc	0.0246322883512686	0.0129329072053998	0.037818839300045	True	helps
+segerstolpe	k_offset	-1	1	nmf_consensus	P_rmse	-0.0052210951756454	-0.0073325739223709	-0.0031986812737377	False	helps
+segerstolpe	k_offset	-1	1	nmf_consensus	P_pcc_sample	0.0338885088003315	0.0202132519780977	0.0466851678982724	True	helps
+segerstolpe	k_offset	-1	1	nmf_best	P_pcc	0.0522267707398159	0.0361813760532741	0.0715989758053908	True	helps
+segerstolpe	k_offset	-1	1	nmf_best	P_rmse	-0.0088335279845942	-0.0117187656555164	-0.0061217495231952	False	helps
+segerstolpe	k_offset	-1	1	nmf_best	P_pcc_sample	0.0633432471629186	0.0483101069630209	0.0804249355227004	True	helps
+segerstolpe	k_offset	-1	2	nmf_markers	P_pcc	-0.0717188842223083	-0.0953738708225124	-0.0481451670398379	True	hurts
+segerstolpe	k_offset	-1	2	nmf_markers	P_rmse	0.0171250073111159	0.0127764503920118	0.0216671660642493	False	hurts
+segerstolpe	k_offset	-1	2	nmf_markers	P_pcc_sample	-0.0733470519565758	-0.0937356667986869	-0.0522191524458473	True	hurts
+segerstolpe	k_offset	-1	2	nmf_consensus	P_pcc	0.0283998768040036	0.0147895469595528	0.0433527591153583	True	helps
+segerstolpe	k_offset	-1	2	nmf_consensus	P_rmse	-0.0073449402503598	-0.0101126394411702	-0.004791020629936	False	helps
+segerstolpe	k_offset	-1	2	nmf_consensus	P_pcc_sample	0.0264638571505101	0.0145434647206002	0.0389043780460831	True	helps
+segerstolpe	k_offset	-1	2	nmf_best	P_pcc	0.0693541287214269	0.0492729140228625	0.0930147192827595	True	helps
+segerstolpe	k_offset	-1	2	nmf_best	P_rmse	-0.0090123097626265	-0.0133360706699779	-0.0053151972745052	False	helps
+segerstolpe	k_offset	-1	2	nmf_best	P_pcc_sample	0.0619810716396406	0.0402875566152506	0.0843123026935249	True	helps
+segerstolpe	k_offset	-1	all	nmf_markers	seed_agreement	0.0666411855465416			True	helps (no CI)
+segerstolpe	k_offset	-1	all	nmf_consensus	seed_agreement	0.0693309766381007			True	helps (no CI)
+segerstolpe	k_offset	-1	all	nmf_best	seed_agreement	0.0221505179870766			True	helps (no CI)
+segerstolpe	k_offset	0	0	nmf_markers	P_pcc	-0.0891394190843196	-0.1120484558196732	-0.0670735505327886	True	hurts
+segerstolpe	k_offset	0	0	nmf_markers	P_rmse	0.0155485893665598	0.0121047807985153	0.0191017010798431	False	hurts
+segerstolpe	k_offset	0	0	nmf_markers	P_pcc_sample	-0.114085086094806	-0.1409650814767809	-0.0878043835197102	True	hurts
+segerstolpe	k_offset	0	0	dssc2_markers	P_pcc	-0.0163110854803506	-0.0530033237725358	0.0193502687396379	True	no clear effect
+segerstolpe	k_offset	0	0	dssc2_markers	P_rmse	0.0155138803740153	0.0093891222940054	0.0208805608481209	False	hurts
+segerstolpe	k_offset	0	0	dssc2_markers	P_pcc_sample	-0.0455462894175949	-0.0781722964926875	-0.0109203785064046	True	hurts
+segerstolpe	k_offset	0	0	nmf_consensus	P_pcc	-0.026020158946221	-0.0468369234876948	-0.0038209085924732	True	hurts
+segerstolpe	k_offset	0	0	nmf_consensus	P_rmse	0.0031314235526961	-0.0009294844627476	0.0068463118915023	False	no clear effect
+segerstolpe	k_offset	0	0	nmf_consensus	P_pcc_sample	-0.0222557014960481	-0.0427802856204592	-0.0010993703613452	True	hurts
+segerstolpe	k_offset	0	0	nmf_best	P_pcc	0.0081698793697518	-0.0270377522127554	0.0429036723041032	True	no clear effect
+segerstolpe	k_offset	0	0	nmf_best	P_rmse	-0.0022347446963239	-0.0085883384038757	0.003562185698461	False	no clear effect
+segerstolpe	k_offset	0	0	nmf_best	P_pcc_sample	-0.0042680977349716	-0.0322225041742715	0.0251696223913125	True	no clear effect
+segerstolpe	k_offset	0	1	nmf_markers	P_pcc	0.0843960270247645	0.0424087495381318	0.1282061131163751	True	helps
+segerstolpe	k_offset	0	1	nmf_markers	P_rmse	-0.0174093147622261	-0.0248229029222396	-0.0106489343677888	False	helps
+segerstolpe	k_offset	0	1	nmf_markers	P_pcc_sample	0.0829274037172308	0.0498929068217504	0.125193165521358	True	helps
+segerstolpe	k_offset	0	1	dssc2_markers	P_pcc	0.2446640490172341	0.200876825079251	0.2910440627838696	True	helps
+segerstolpe	k_offset	0	1	dssc2_markers	P_rmse	-0.0351878673022075	-0.0425676650197166	-0.026902983219612	False	helps
+segerstolpe	k_offset	0	1	dssc2_markers	P_pcc_sample	0.2209786437030469	0.1844854371388146	0.2585200400854217	True	helps
+segerstolpe	k_offset	0	1	nmf_consensus	P_pcc	0.1128788951514557	0.0743988502423987	0.1531539253481174	True	helps
+segerstolpe	k_offset	0	1	nmf_consensus	P_rmse	-0.0259204697550312	-0.0326106870078674	-0.0194504408502884	False	helps
+segerstolpe	k_offset	0	1	nmf_consensus	P_pcc_sample	0.1067236902706494	0.0751639058637124	0.1413125017877373	True	helps
+segerstolpe	k_offset	0	1	nmf_best	P_pcc	0.1179522393090029	0.0755137071776366	0.164508426629168	True	helps
+segerstolpe	k_offset	0	1	nmf_best	P_rmse	-0.0255459651986545	-0.0331914948670366	-0.0189457735031565	False	helps
+segerstolpe	k_offset	0	1	nmf_best	P_pcc_sample	0.1028171211340995	0.074068491201533	0.1357743773829554	True	helps
+segerstolpe	k_offset	0	2	nmf_markers	P_pcc	0.0034698850661072	-0.0253455284919624	0.0314984802225327	True	no clear effect
+segerstolpe	k_offset	0	2	nmf_markers	P_rmse	-0.0029898135171526	-0.008357236664047	0.0023248975067518	False	no clear effect
+segerstolpe	k_offset	0	2	nmf_markers	P_pcc_sample	0.0340928248819675	0.0071651291714023	0.0592287071415433	True	helps
+segerstolpe	k_offset	0	2	dssc2_markers	P_pcc	0.0316208728196905	7.086548865235332e-05	0.0645620169963194	True	helps
+segerstolpe	k_offset	0	2	dssc2_markers	P_rmse	0.0066211771702148	0.000335572095941	0.0127157348503201	False	hurts
+segerstolpe	k_offset	0	2	dssc2_markers	P_pcc_sample	0.0288168924976329	-0.0104157824429177	0.0658872549335026	True	no clear effect
+segerstolpe	k_offset	0	2	nmf_consensus	P_pcc	-0.0194207611645212	-0.054077685860242	0.0091607089722689	True	no clear effect
+segerstolpe	k_offset	0	2	nmf_consensus	P_rmse	-0.0005354924315104	-0.0058739106919829	0.0056271312670009	False	no clear effect
+segerstolpe	k_offset	0	2	nmf_consensus	P_pcc_sample	0.02154818419847	-0.0065532453280947	0.0504383247004849	True	no clear effect
+segerstolpe	k_offset	0	2	nmf_best	P_pcc	0.0115661382602335	-0.0154024382147772	0.0371071419790504	True	no clear effect
+segerstolpe	k_offset	0	2	nmf_best	P_rmse	-0.0041157929949323	-0.0092833794944255	0.001035231001894	False	no clear effect
+segerstolpe	k_offset	0	2	nmf_best	P_pcc_sample	0.0377030991127876	0.0087407115061994	0.0643876467153598	True	helps
+segerstolpe	k_offset	0	all	nmf_markers	seed_agreement	0.1698735510820069			True	helps (no CI)
+segerstolpe	k_offset	0	all	dssc2_markers	seed_agreement	0.1348283283064454			True	helps (no CI)
+segerstolpe	k_offset	0	all	nmf_consensus	seed_agreement	0.2304970445795665			True	helps (no CI)
+segerstolpe	k_offset	0	all	nmf_best	seed_agreement	0.2005498893522914			True	helps (no CI)
+segerstolpe	k_offset	1	0	nmf_markers	P_pcc	-0.2186195100262568	-0.2575511083048117	-0.1834824768924172	True	hurts
+segerstolpe	k_offset	1	0	nmf_markers	P_rmse	0.0442230120047549	0.0387831955335103	0.0499395670209075	False	hurts
+segerstolpe	k_offset	1	0	nmf_markers	P_pcc_sample	-0.2183384228125193	-0.2496544524828631	-0.1879936980258495	True	hurts
+segerstolpe	k_offset	1	0	nmf_consensus	P_pcc	-0.154267249827419	-0.1850993157346724	-0.1230756941356587	True	hurts
+segerstolpe	k_offset	1	0	nmf_consensus	P_rmse	0.0286899073960585	0.0230946609862081	0.0338859411419004	False	hurts
+segerstolpe	k_offset	1	0	nmf_consensus	P_pcc_sample	-0.1444656972759475	-0.1703856938480124	-0.1192683194175754	True	hurts
+segerstolpe	k_offset	1	0	nmf_best	P_pcc	-0.0946005352101947	-0.12232776961703	-0.0660375414288144	True	hurts
+segerstolpe	k_offset	1	0	nmf_best	P_rmse	0.018675451946765	0.0133248442663041	0.0242828704062672	False	hurts
+segerstolpe	k_offset	1	0	nmf_best	P_pcc_sample	-0.1035940014854535	-0.1291278851949067	-0.07823026091381	True	hurts
+segerstolpe	k_offset	1	1	nmf_markers	P_pcc	-0.0356109751532518	-0.0628530531378332	-0.0133351679828505	True	hurts
+segerstolpe	k_offset	1	1	nmf_markers	P_rmse	0.0094899634454721	0.004807151772331	0.0148697833999744	False	hurts
+segerstolpe	k_offset	1	1	nmf_markers	P_pcc_sample	-0.0225836541341261	-0.047303239261735	0.001435703453064	True	no clear effect
+segerstolpe	k_offset	1	1	nmf_consensus	P_pcc	0.0308500847336388	0.0081123795651082	0.051234307053615	True	helps
+segerstolpe	k_offset	1	1	nmf_consensus	P_rmse	-0.0058262814696937	-0.0099000587979045	-0.001164707356798	False	helps
+segerstolpe	k_offset	1	1	nmf_consensus	P_pcc_sample	0.0544179803296295	0.0305406324160485	0.074885490850802	True	helps
+segerstolpe	k_offset	1	1	nmf_best	P_pcc	0.0799121908100408	0.0602034220390792	0.0981179859353942	True	helps
+segerstolpe	k_offset	1	1	nmf_best	P_rmse	-0.0154259614561728	-0.019136116032634	-0.0117547646216351	False	helps
+segerstolpe	k_offset	1	1	nmf_best	P_pcc_sample	0.0792922785461122	0.0599188860826078	0.0988766936088021	True	helps
+segerstolpe	k_offset	1	2	nmf_markers	P_pcc	-0.1660858940625915	-0.2017992483045413	-0.1373948353077104	True	hurts
+segerstolpe	k_offset	1	2	nmf_markers	P_rmse	0.0368808098721522	0.031712576371837	0.0428979110300727	False	hurts
+segerstolpe	k_offset	1	2	nmf_markers	P_pcc_sample	-0.1596636827732951	-0.1916582580527071	-0.1341653793506831	True	hurts
+segerstolpe	k_offset	1	2	nmf_consensus	P_pcc	-0.0457648813625318	-0.075794131297721	-0.0234652791601751	True	hurts
+segerstolpe	k_offset	1	2	nmf_consensus	P_rmse	0.009997431589136	0.0046587530982973	0.017060203275483	False	hurts
+segerstolpe	k_offset	1	2	nmf_consensus	P_pcc_sample	-0.0234804344084047	-0.046341342653508	-0.0033276741248929	True	hurts
+segerstolpe	k_offset	1	2	nmf_best	P_pcc	0.012139900500187	-0.013743341276246	0.0333870243880439	True	no clear effect
+segerstolpe	k_offset	1	2	nmf_best	P_rmse	-0.000507171431239	-0.0060640542381705	0.0058655175863688	False	no clear effect
+segerstolpe	k_offset	1	2	nmf_best	P_pcc_sample	0.0272300797429552	0.0028060140997656	0.0481902628406673	True	helps
+segerstolpe	k_offset	1	all	nmf_markers	seed_agreement	0.0922078272220751			True	helps (no CI)
+segerstolpe	k_offset	1	all	nmf_consensus	seed_agreement	0.1603893183937281			True	helps (no CI)
+segerstolpe	k_offset	1	all	nmf_best	seed_agreement	0.1274571295189911			True	helps (no CI)
+camp	n_samples	10	0	nmf_markers	P_pcc	-0.3202141253853114	-0.4786715131918894	-0.1339478956487087	True	hurts
+camp	n_samples	10	0	nmf_markers	P_rmse	0.0587352394014261	0.0246628316725587	0.0900438463454476	False	hurts
+camp	n_samples	10	0	nmf_markers	P_pcc_sample	-0.3764414047001109	-0.513753028489388	-0.1767425851732444	True	hurts
+camp	n_samples	10	0	dssc2_markers	P_pcc	-0.3221901537478677	-0.4848586189558596	-0.1267939286120036	True	hurts
+camp	n_samples	10	0	dssc2_markers	P_rmse	0.0574733208114062	0.0220860426107076	0.0890180859104446	False	hurts
+camp	n_samples	10	0	dssc2_markers	P_pcc_sample	-0.3244591039275267	-0.5013208876340475	-0.1347941821637086	True	hurts
+camp	n_samples	10	0	nmf_consensus	P_pcc	-0.1443541164150251	-0.2788891292689162	0.0270212973898788	True	no clear effect
+camp	n_samples	10	0	nmf_consensus	P_rmse	0.0285913316437546	-0.0061718727435833	0.0572995449229762	False	no clear effect
+camp	n_samples	10	0	nmf_consensus	P_pcc_sample	-0.1572600499847508	-0.2771248007062134	0.0016405707520545	True	no clear effect
+camp	n_samples	10	0	nmf_best	P_pcc	0.0911775489393371	0.0158375362903179	0.1847042730129802	True	helps
+camp	n_samples	10	0	nmf_best	P_rmse	-0.0217674615894619	-0.0466024442035023	-0.0036528964000308	False	helps
+camp	n_samples	10	0	nmf_best	P_pcc_sample	0.0748846838800273	-0.0018260977342583	0.1576070436507687	True	no clear effect
+camp	n_samples	10	0	nmf_khat	P_pcc	-0.2560879594589179	-0.461162433291072	-0.0490294711867769	True	hurts
+camp	n_samples	10	0	nmf_khat	P_rmse	0.0992997148514933	0.0540775580365644	0.1365360982656654	False	hurts
+camp	n_samples	10	0	nmf_khat	P_pcc_sample	-0.3507705946117048	-0.5600027553374421	-0.108542995575034	True	hurts
+camp	n_samples	10	1	nmf_markers	P_pcc	-0.2953100448912905	-0.4949254717806865	-0.0537956553663884	True	hurts
+camp	n_samples	10	1	nmf_markers	P_rmse	0.0531659834385184	0.0072495133465299	0.0945189299983801	False	hurts
+camp	n_samples	10	1	nmf_markers	P_pcc_sample	-0.2648883821753592	-0.436979654384483	-0.0795221950158489	True	hurts
+camp	n_samples	10	1	dssc2_markers	P_pcc	-0.245950062118945	-0.4100111290257208	-0.0594474917025154	True	hurts
+camp	n_samples	10	1	dssc2_markers	P_rmse	0.0460693934973352	0.0097857664377229	0.0804993797921725	False	hurts
+camp	n_samples	10	1	dssc2_markers	P_pcc_sample	-0.2107416877432918	-0.371871172605369	-0.0352941161184461	True	hurts
+camp	n_samples	10	1	nmf_consensus	P_pcc	0.0388739731804685	-0.0213739116805192	0.1082648425776896	True	no clear effect
+camp	n_samples	10	1	nmf_consensus	P_rmse	-0.0090339321327245	-0.0218029427555834	0.006071077999631	False	no clear effect
+camp	n_samples	10	1	nmf_consensus	P_pcc_sample	0.0607378059084436	0.002819438880593	0.1115084210924625	True	helps
+camp	n_samples	10	1	nmf_best	P_pcc	0.1014550264767817	0.0330361245460312	0.1865099367049912	True	helps
+camp	n_samples	10	1	nmf_best	P_rmse	-0.0246414917878864	-0.0390446995796855	-0.0089332630914168	False	helps
+camp	n_samples	10	1	nmf_best	P_pcc_sample	0.1173896276781882	0.0399818827144841	0.2042812166844497	True	helps
+camp	n_samples	10	1	nmf_khat	P_pcc	-0.4688193328725744	-0.7921243354365437	-0.1462494938147757	True	hurts
+camp	n_samples	10	1	nmf_khat	P_rmse	0.1563540469971642	0.1048729316887876	0.2106584360126546	False	hurts
+camp	n_samples	10	1	nmf_khat	P_pcc_sample	-0.4739001613596075	-0.7831840548785031	-0.1649195224368546	True	hurts
+camp	n_samples	10	2	nmf_markers	P_pcc	0.2367492989482603	0.1078273105965949	0.3574410356748882	True	helps
+camp	n_samples	10	2	nmf_markers	P_rmse	-0.0475986461594992	-0.0721518311761064	-0.0216568650648533	False	helps
+camp	n_samples	10	2	nmf_markers	P_pcc_sample	0.2575794832483736	0.1366082886380877	0.3662098922452346	True	helps
+camp	n_samples	10	2	dssc2_markers	P_pcc	0.2514760342721626	0.152921721709131	0.3700125772754678	True	helps
+camp	n_samples	10	2	dssc2_markers	P_rmse	-0.0527819417846234	-0.068139582763169	-0.0378201251425315	False	helps
+camp	n_samples	10	2	dssc2_markers	P_pcc_sample	0.254680187987215	0.161388349235346	0.3657677274353337	True	helps
+camp	n_samples	10	2	nmf_consensus	P_pcc	0.0502741570742161	-0.0731176002368583	0.1410517030556606	True	no clear effect
+camp	n_samples	10	2	nmf_consensus	P_rmse	-0.0060635206224179	-0.0215119581298243	0.0121704619552482	False	no clear effect
+camp	n_samples	10	2	nmf_consensus	P_pcc_sample	0.050594032301567	-0.0747114977915079	0.1530843147714265	True	no clear effect
+camp	n_samples	10	2	nmf_best	P_pcc	0.1875953636283364	0.0960766788122649	0.2867705637091157	True	helps
+camp	n_samples	10	2	nmf_best	P_rmse	-0.0313275808998576	-0.0498537652300165	-0.0143015199837556	False	helps
+camp	n_samples	10	2	nmf_best	P_pcc_sample	0.1882017938334904	0.1063134513951713	0.2782516691183008	True	helps
+camp	n_samples	10	2	nmf_khat	P_pcc	-0.1133728739772643	-0.3443271674248028	0.1376061313921135	True	no clear effect
+camp	n_samples	10	2	nmf_khat	P_rmse	0.0757151948037329	0.0280471655668174	0.1186248042032829	False	hurts
+camp	n_samples	10	2	nmf_khat	P_pcc_sample	-0.170761939403011	-0.3877534618629429	0.0906205676748092	True	no clear effect
+camp	n_samples	10	all	nmf_markers	seed_agreement	-0.0412354634057737			True	hurts (no CI)
+camp	n_samples	10	all	dssc2_markers	seed_agreement	-0.045692928457708			True	hurts (no CI)
+camp	n_samples	10	all	nmf_consensus	seed_agreement	-0.0955505362566625			True	hurts (no CI)
+camp	n_samples	10	all	nmf_best	seed_agreement	0.0977859752489518			True	helps (no CI)
+camp	n_samples	10	all	nmf_khat	seed_agreement	-0.0250373278763815			True	hurts (no CI)
+camp	n_samples	30	0	nmf_markers	P_pcc	0.1453089768910386	0.0157462937531281	0.3152515376867633	True	helps
+camp	n_samples	30	0	nmf_markers	P_rmse	-0.0240950129181557	-0.0502112743367841	-0.0011301438799094	False	helps
+camp	n_samples	30	0	nmf_markers	P_pcc_sample	0.0932163156700653	-0.1003646860706314	0.282953508601318	True	no clear effect
+camp	n_samples	30	0	dssc2_markers	P_pcc	0.1204250223265326	0.001974910537948	0.2710915736180989	True	helps
+camp	n_samples	30	0	dssc2_markers	P_rmse	-0.0180172693701693	-0.0439244578271354	0.004540580472525	False	no clear effect
+camp	n_samples	30	0	dssc2_markers	P_pcc_sample	0.0500822240500886	-0.0856307864628453	0.199192896190337	True	no clear effect
+camp	n_samples	30	0	nmf_consensus	P_pcc	0.1854686490563672	0.0659467794764925	0.3516504738901286	True	helps
+camp	n_samples	30	0	nmf_consensus	P_rmse	-0.0339025627794313	-0.0591589108392154	-0.0116139201581941	False	helps
+camp	n_samples	30	0	nmf_consensus	P_pcc_sample	0.1570955860230991	0.0159561586742131	0.3012765810325662	True	helps
+camp	n_samples	30	0	nmf_best	P_pcc	0.1127647625092734	-0.0169944125093181	0.2810829602134598	True	no clear effect
+camp	n_samples	30	0	nmf_best	P_rmse	-0.0145997248593068	-0.0403433344575144	0.0087886453072319	False	no clear effect
+camp	n_samples	30	0	nmf_best	P_pcc_sample	0.0824727995787328	-0.0783814696709728	0.2467891692934978	True	no clear effect
+camp	n_samples	30	0	nmf_khat	P_pcc	0.1453089768910386	0.0157462937531281	0.3152515376867633	True	helps
+camp	n_samples	30	0	nmf_khat	P_rmse	-0.0240950129181557	-0.0502112743367841	-0.0011301438799094	False	helps
+camp	n_samples	30	0	nmf_khat	P_pcc_sample	0.0932163156700653	-0.1003646860706314	0.282953508601318	True	no clear effect
+camp	n_samples	30	1	nmf_markers	P_pcc	-0.1710378315962739	-0.2474810917408094	-0.1074801389149191	True	hurts
+camp	n_samples	30	1	nmf_markers	P_rmse	0.0413882984213334	0.0287500084779925	0.0543018826267946	False	hurts
+camp	n_samples	30	1	nmf_markers	P_pcc_sample	-0.2295159655510485	-0.3395425376596979	-0.1256097787780115	True	hurts
+camp	n_samples	30	1	dssc2_markers	P_pcc	-0.1226374829311724	-0.2009804978945003	-0.0614184403847104	True	hurts
+camp	n_samples	30	1	dssc2_markers	P_rmse	0.032731066850249	0.0184095512519787	0.0458053802744078	False	hurts
+camp	n_samples	30	1	dssc2_markers	P_pcc_sample	-0.1550894888523351	-0.2593364851194202	-0.0669513391101996	True	hurts
+camp	n_samples	30	1	nmf_consensus	P_pcc	-0.0451452049382599	-0.0900978114693265	-0.005587755860956	True	hurts
+camp	n_samples	30	1	nmf_consensus	P_rmse	0.0120732420172048	0.0012923358837042	0.0240732226093863	False	hurts
+camp	n_samples	30	1	nmf_consensus	P_pcc_sample	-0.0971036605687682	-0.1973082631543833	-0.0108687790169505	True	hurts
+camp	n_samples	30	1	nmf_best	P_pcc	-0.0987199178876886	-0.1797908573766412	-0.0279719205709105	True	hurts
+camp	n_samples	30	1	nmf_best	P_rmse	0.0268057932220754	0.009732539097619	0.0459296089082977	False	hurts
+camp	n_samples	30	1	nmf_best	P_pcc_sample	-0.1659560542065661	-0.2982979743699857	-0.0473042108626894	True	hurts
+camp	n_samples	30	1	nmf_khat	P_pcc	-0.1710378315962739	-0.2474810917408094	-0.1074801389149191	True	hurts
+camp	n_samples	30	1	nmf_khat	P_rmse	0.0413882984213334	0.0287500084779925	0.0543018826267946	False	hurts
+camp	n_samples	30	1	nmf_khat	P_pcc_sample	-0.2295159655510485	-0.3395425376596979	-0.1256097787780115	True	hurts
+camp	n_samples	30	2	nmf_markers	P_pcc	-0.0260468866090618	-0.1436975058607081	0.0960648344648929	True	no clear effect
+camp	n_samples	30	2	nmf_markers	P_rmse	0.0097092746442052	-0.0140622160613405	0.0305418958655763	False	no clear effect
+camp	n_samples	30	2	nmf_markers	P_pcc_sample	-0.0434654054678861	-0.1860741731891669	0.0865162317746776	True	no clear effect
+camp	n_samples	30	2	dssc2_markers	P_pcc	-0.0190701322488224	-0.1303280927464891	0.103061262097549	True	no clear effect
+camp	n_samples	30	2	dssc2_markers	P_rmse	0.007382328881186	-0.0160776871841819	0.0281804570140616	False	no clear effect
+camp	n_samples	30	2	dssc2_markers	P_pcc_sample	-0.0330511887255839	-0.1642930217913135	0.093930395020915	True	no clear effect
+camp	n_samples	30	2	nmf_consensus	P_pcc	0.0194646493224324	-0.0776003492607407	0.1486858790184867	True	no clear effect
+camp	n_samples	30	2	nmf_consensus	P_rmse	-0.0029949039150799	-0.0273850218981229	0.0189091292868882	False	no clear effect
+camp	n_samples	30	2	nmf_consensus	P_pcc_sample	0.0073228717878046	-0.0990256626108438	0.1406782289650026	True	no clear effect
+camp	n_samples	30	2	nmf_best	P_pcc	-0.0325800179236686	-0.1719256627866764	0.1107430154389974	True	no clear effect
+camp	n_samples	30	2	nmf_best	P_rmse	0.0110852572683748	-0.0171253208848028	0.0363357763301668	False	no clear effect
+camp	n_samples	30	2	nmf_best	P_pcc_sample	-0.0697984936130221	-0.227584732794066	0.1051060988494058	True	no clear effect
+camp	n_samples	30	2	nmf_khat	P_pcc	-0.0260468866090618	-0.1436975058607081	0.0960648344648929	True	no clear effect
+camp	n_samples	30	2	nmf_khat	P_rmse	0.0097092746442052	-0.0140622160613405	0.0305418958655763	False	no clear effect
+camp	n_samples	30	2	nmf_khat	P_pcc_sample	-0.0434654054678861	-0.1860741731891669	0.0865162317746776	True	no clear effect
+camp	n_samples	30	all	nmf_markers	seed_agreement	0.1458008089848992			True	helps (no CI)
+camp	n_samples	30	all	dssc2_markers	seed_agreement	0.0713520586110725			True	helps (no CI)
+camp	n_samples	30	all	nmf_consensus	seed_agreement	0.2429443904452424			True	helps (no CI)
+camp	n_samples	30	all	nmf_best	seed_agreement	0.181487162251639			True	helps (no CI)
+camp	n_samples	30	all	nmf_khat	seed_agreement	0.1458008089848992			True	helps (no CI)
+camp	n_samples	100	0	nmf_markers	P_pcc	0.0645057874800333	0.0172042832413601	0.1090258657727089	True	helps
+camp	n_samples	100	0	nmf_markers	P_rmse	-0.007825825158056	-0.0163859110725839	0.003644408777883	False	no clear effect
+camp	n_samples	100	0	nmf_markers	P_pcc_sample	0.0717226157656465	0.0190132403539272	0.1204033648847346	True	helps
+camp	n_samples	100	0	dssc2_markers	P_pcc	0.0547086806974158	0.0090772437400817	0.0944429504760809	True	helps
+camp	n_samples	100	0	dssc2_markers	P_rmse	-0.0077121286340009	-0.0154735728340747	0.0021740942877712	False	no clear effect
+camp	n_samples	100	0	dssc2_markers	P_pcc_sample	0.0522589442833997	0.0014812247914472	0.1000941328257607	True	helps
+camp	n_samples	100	0	nmf_consensus	P_pcc	0.0565995226463605	0.0180042967310443	0.0952915044138844	True	helps
+camp	n_samples	100	0	nmf_consensus	P_rmse	-0.0098888648374372	-0.0175095591192355	-0.001728807042988	False	helps
+camp	n_samples	100	0	nmf_consensus	P_pcc_sample	0.0594249975204351	0.0135190458762118	0.1038608036801818	True	helps
+camp	n_samples	100	0	nmf_best	P_pcc	0.0042847340071369	-0.0518268389560449	0.0497673948717955	True	no clear effect
+camp	n_samples	100	0	nmf_best	P_rmse	0.0040195248605966	-0.0050546409774167	0.0139034425147738	False	no clear effect
+camp	n_samples	100	0	nmf_best	P_pcc_sample	0.0047298755136871	-0.0470892118624791	0.0581603813092628	True	no clear effect
+camp	n_samples	100	0	nmf_khat	P_pcc	0.0645057874800333	0.0172042832413601	0.1090258657727089	True	helps
+camp	n_samples	100	0	nmf_khat	P_rmse	-0.007825825158056	-0.0163859110725839	0.003644408777883	False	no clear effect
+camp	n_samples	100	0	nmf_khat	P_pcc_sample	0.0717226157656465	0.0190132403539272	0.1204033648847346	True	helps
+camp	n_samples	100	1	nmf_markers	P_pcc	-0.2034581928364633	-0.2707246414053338	-0.1411591606253368	True	hurts
+camp	n_samples	100	1	nmf_markers	P_rmse	0.0576910641610998	0.0426735561477867	0.0710846458183363	False	hurts
+camp	n_samples	100	1	nmf_markers	P_pcc_sample	-0.1915412984299914	-0.2425775927149392	-0.1409324037522909	True	hurts
+camp	n_samples	100	1	dssc2_markers	P_pcc	-0.2173391516289091	-0.2798797692337427	-0.1542099746205314	True	hurts
+camp	n_samples	100	1	dssc2_markers	P_rmse	0.0607778728079024	0.0464760840368706	0.0730602985477368	False	hurts
+camp	n_samples	100	1	dssc2_markers	P_pcc_sample	-0.2170514533273615	-0.2729313277256506	-0.1625756621868799	True	hurts
+camp	n_samples	100	1	nmf_consensus	P_pcc	-0.2155967781802006	-0.288551524980319	-0.1590602532277952	True	hurts
+camp	n_samples	100	1	nmf_consensus	P_rmse	0.0601974544552397	0.0470720859114407	0.0726498369775396	False	hurts
+camp	n_samples	100	1	nmf_consensus	P_pcc_sample	-0.2608618705551885	-0.3150635621516582	-0.2057226715852538	True	hurts
+camp	n_samples	100	1	nmf_best	P_pcc	-0.1778244429897434	-0.2430829569279916	-0.1270144781537884	True	hurts
+camp	n_samples	100	1	nmf_best	P_rmse	0.0530722051172244	0.0399576315559254	0.065623596665177	False	hurts
+camp	n_samples	100	1	nmf_best	P_pcc_sample	-0.2203009936683568	-0.2854146233313606	-0.1716398859748225	True	hurts
+camp	n_samples	100	1	nmf_khat	P_pcc	-0.2034581928364633	-0.2707246414053338	-0.1411591606253368	True	hurts
+camp	n_samples	100	1	nmf_khat	P_rmse	0.0576910641610998	0.0426735561477867	0.0710846458183363	False	hurts
+camp	n_samples	100	1	nmf_khat	P_pcc_sample	-0.1915412984299914	-0.2425775927149392	-0.1409324037522909	True	hurts
+camp	n_samples	100	2	nmf_markers	P_pcc	-0.2141736579423989	-0.2947262087625911	-0.1434988725170064	True	hurts
+camp	n_samples	100	2	nmf_markers	P_rmse	0.0528043821456876	0.0379029430947708	0.066823703965106	False	hurts
+camp	n_samples	100	2	nmf_markers	P_pcc_sample	-0.2676751750344939	-0.3317691110281887	-0.2013782376163069	True	hurts
+camp	n_samples	100	2	dssc2_markers	P_pcc	-0.2201340295354086	-0.2940140921724118	-0.1496175540567403	True	hurts
+camp	n_samples	100	2	dssc2_markers	P_rmse	0.0528449407232518	0.0389988650359243	0.0657715752741207	False	hurts
+camp	n_samples	100	2	dssc2_markers	P_pcc_sample	-0.2848197997955961	-0.3473651954240199	-0.2172887029021163	True	hurts
+camp	n_samples	100	2	nmf_consensus	P_pcc	-0.1259654377391006	-0.195682874394971	-0.0693717923211356	True	hurts
+camp	n_samples	100	2	nmf_consensus	P_rmse	0.0323395803701747	0.0185991802010291	0.0460914044228346	False	hurts
+camp	n_samples	100	2	nmf_consensus	P_pcc_sample	-0.175484348897583	-0.242580809471764	-0.1149324623134883	True	hurts
+camp	n_samples	100	2	nmf_best	P_pcc	-0.1534716745604247	-0.2190885235273426	-0.091816048642214	True	hurts
+camp	n_samples	100	2	nmf_best	P_rmse	0.0395780298782181	0.0255092980163586	0.0530014368303615	False	hurts
+camp	n_samples	100	2	nmf_best	P_pcc_sample	-0.1976336956368976	-0.2598761120505373	-0.1392136791802294	True	hurts
+camp	n_samples	100	2	nmf_khat	P_pcc	-0.2141736579423989	-0.2947262087625911	-0.1434988725170064	True	hurts
+camp	n_samples	100	2	nmf_khat	P_rmse	0.0528043821456876	0.0379029430947708	0.066823703965106	False	hurts
+camp	n_samples	100	2	nmf_khat	P_pcc_sample	-0.2676751750344939	-0.3317691110281887	-0.2013782376163069	True	hurts
+camp	n_samples	100	all	nmf_markers	seed_agreement	-0.06912139039143			True	hurts (no CI)
+camp	n_samples	100	all	dssc2_markers	seed_agreement	-0.0787295131636666			True	hurts (no CI)
+camp	n_samples	100	all	nmf_consensus	seed_agreement	0.2511860697034014			True	helps (no CI)
+camp	n_samples	100	all	nmf_best	seed_agreement	0.2146017135023822			True	helps (no CI)
+camp	n_samples	100	all	nmf_khat	seed_agreement	-0.06912139039143			True	hurts (no CI)
+camp	n_samples	300	0	nmf_markers	P_pcc	-0.15688661009253	-0.2149829272602648	-0.113099082285662	True	hurts
+camp	n_samples	300	0	nmf_markers	P_rmse	0.0399310508611781	0.0303771360133801	0.0502014841320219	False	hurts
+camp	n_samples	300	0	nmf_markers	P_pcc_sample	-0.1547345461784164	-0.1918950373391951	-0.1258934412954573	True	hurts
+camp	n_samples	300	0	dssc2_markers	P_pcc	-0.2443845531447152	-0.2965742373042234	-0.1900133125480989	True	hurts
+camp	n_samples	300	0	dssc2_markers	P_rmse	0.055711513556933	0.0444393918906608	0.0657629994191745	False	hurts
+camp	n_samples	300	0	dssc2_markers	P_pcc_sample	-0.2666499066887996	-0.3046271999601487	-0.223857129193379	True	hurts
+camp	n_samples	300	0	nmf_consensus	P_pcc	-0.0639213056943175	-0.0960831644077253	-0.0392048228216302	True	hurts
+camp	n_samples	300	0	nmf_consensus	P_rmse	0.0171305696554423	0.0103670171575175	0.0249465330028012	False	hurts
+camp	n_samples	300	0	nmf_consensus	P_pcc_sample	-0.0588211446832473	-0.0818272200355277	-0.0403551308024048	True	hurts
+camp	n_samples	300	0	nmf_best	P_pcc	0.0408110877925705	0.0329835631315623	0.0495418645457455	True	helps
+camp	n_samples	300	0	nmf_best	P_rmse	-0.0174008063944453	-0.0207919460436532	-0.0139907600389737	False	helps
+camp	n_samples	300	0	nmf_best	P_pcc_sample	0.0273301163221397	0.016817648816058	0.0358787072779577	True	helps
+camp	n_samples	300	0	nmf_khat	P_pcc	-0.15688661009253	-0.2149829272602648	-0.113099082285662	True	hurts
+camp	n_samples	300	0	nmf_khat	P_rmse	0.0399310508611781	0.0303771360133801	0.0502014841320219	False	hurts
+camp	n_samples	300	0	nmf_khat	P_pcc_sample	-0.1547345461784164	-0.1918950373391951	-0.1258934412954573	True	hurts
+camp	n_samples	300	1	nmf_markers	P_pcc	-0.2094667320523795	-0.261957115933875	-0.1662329118492672	True	hurts
+camp	n_samples	300	1	nmf_markers	P_rmse	0.0466031992111396	0.038078586307532	0.0556803044965003	False	hurts
+camp	n_samples	300	1	nmf_markers	P_pcc_sample	-0.2046036121621807	-0.2413291828483305	-0.1692954155842254	True	hurts
+camp	n_samples	300	1	dssc2_markers	P_pcc	-0.0335856047182356	-0.0528810260318886	-0.0175624622892618	True	hurts
+camp	n_samples	300	1	dssc2_markers	P_rmse	0.0092182287726321	0.0051700667577449	0.0139805518925176	False	hurts
+camp	n_samples	300	1	dssc2_markers	P_pcc_sample	-0.0448854154482115	-0.0641146991005485	-0.0231992863292408	True	hurts
+camp	n_samples	300	1	nmf_consensus	P_pcc	-0.1180292227706425	-0.1526645113792639	-0.0923688780004106	True	hurts
+camp	n_samples	300	1	nmf_consensus	P_rmse	0.0282330175652746	0.0227703751077045	0.0345782349130958	False	hurts
+camp	n_samples	300	1	nmf_consensus	P_pcc_sample	-0.1128226937195978	-0.1418463933713401	-0.090288019911385	True	hurts
+camp	n_samples	300	1	nmf_best	P_pcc	-0.0918598737649027	-0.1216879421779832	-0.0700826687978937	True	hurts
+camp	n_samples	300	1	nmf_best	P_rmse	0.0244305832343299	0.019208460794798	0.0304472275902466	False	hurts
+camp	n_samples	300	1	nmf_best	P_pcc_sample	-0.0896715762428215	-0.1126738039920709	-0.0700372278106148	True	hurts
+camp	n_samples	300	1	nmf_khat	P_pcc	-0.2094667320523795	-0.261957115933875	-0.1662329118492672	True	hurts
+camp	n_samples	300	1	nmf_khat	P_rmse	0.0466031992111396	0.038078586307532	0.0556803044965003	False	hurts
+camp	n_samples	300	1	nmf_khat	P_pcc_sample	-0.2046036121621807	-0.2413291828483305	-0.1692954155842254	True	hurts
+camp	n_samples	300	2	nmf_markers	P_pcc	0.0636481978543513	0.0474987564581055	0.0810604933404104	True	helps
+camp	n_samples	300	2	nmf_markers	P_rmse	-0.0072846052262255	-0.0111214890179427	-0.0032217692606686	False	helps
+camp	n_samples	300	2	nmf_markers	P_pcc_sample	0.0626978102479618	0.0390820516690775	0.0838616430100272	True	helps
+camp	n_samples	300	2	dssc2_markers	P_pcc	0.0557492998770918	0.0395476782152297	0.0762443117349959	True	helps
+camp	n_samples	300	2	dssc2_markers	P_rmse	-0.0076972438860535	-0.0113514996106027	-0.0041330205763189	False	helps
+camp	n_samples	300	2	dssc2_markers	P_pcc_sample	0.0560517847443055	0.0344800297447929	0.0813357207977807	True	helps
+camp	n_samples	300	2	nmf_consensus	P_pcc	-0.0137691061602723	-0.0901901447972984	0.0687732527872583	True	no clear effect
+camp	n_samples	300	2	nmf_consensus	P_rmse	0.0054815905055566	-0.0095577243367164	0.0190789878874395	False	no clear effect
+camp	n_samples	300	2	nmf_consensus	P_pcc_sample	-0.0359860528149342	-0.0871220802127564	0.028430697675824	True	no clear effect
+camp	n_samples	300	2	nmf_best	P_pcc	0.0519338770509365	-0.0009817966337744	0.1107845822739225	True	no clear effect
+camp	n_samples	300	2	nmf_best	P_rmse	-0.0053056755773696	-0.0169161457021414	0.0047700487247902	False	no clear effect
+camp	n_samples	300	2	nmf_best	P_pcc_sample	0.0223245162823687	-0.0162890988706636	0.067819139275853	True	no clear effect
+camp	n_samples	300	2	nmf_khat	P_pcc	0.0636481978543513	0.0474987564581055	0.0810604933404104	True	helps
+camp	n_samples	300	2	nmf_khat	P_rmse	-0.0072846052262255	-0.0111214890179427	-0.0032217692606686	False	helps
+camp	n_samples	300	2	nmf_khat	P_pcc_sample	0.0626978102479618	0.0390820516690775	0.0838616430100272	True	helps
+camp	n_samples	300	all	nmf_markers	seed_agreement	-0.0098704184567189			True	hurts (no CI)
+camp	n_samples	300	all	dssc2_markers	seed_agreement	-0.2189378984457614			True	hurts (no CI)
+camp	n_samples	300	all	nmf_consensus	seed_agreement	-0.149394268559591			True	hurts (no CI)
+camp	n_samples	300	all	nmf_best	seed_agreement	-0.0872710546752172			True	hurts (no CI)
+camp	n_samples	300	all	nmf_khat	seed_agreement	-0.0098704184567189			True	hurts (no CI)
+camp	n_samples	1000	0	nmf_markers	P_pcc	-0.1059774549323724	-0.1402519952051856	-0.0668525895926608	True	hurts
+camp	n_samples	1000	0	nmf_markers	P_rmse	0.0248448610036266	0.0169569598729119	0.0313493453867558	False	hurts
+camp	n_samples	1000	0	nmf_markers	P_pcc_sample	-0.1177392448846483	-0.1465154265935512	-0.0911104893550405	True	hurts
+camp	n_samples	1000	0	dssc2_markers	P_pcc	-0.0974974544954487	-0.1327536721491035	-0.0592712344908657	True	hurts
+camp	n_samples	1000	0	dssc2_markers	P_rmse	0.0185355049698335	0.0115688190258694	0.025009332768616	False	hurts
+camp	n_samples	1000	0	dssc2_markers	P_pcc_sample	-0.1098966708187741	-0.1381426839110403	-0.0820366326085399	True	hurts
+camp	n_samples	1000	0	nmf_consensus	P_pcc	0.0547701488741744	0.0409550113255945	0.0697865531113501	True	helps
+camp	n_samples	1000	0	nmf_consensus	P_rmse	-0.0104947730143218	-0.013933809806644	-0.0072111404383007	False	helps
+camp	n_samples	1000	0	nmf_consensus	P_pcc_sample	0.0636197506945872	0.0505746846696894	0.0764846488773616	True	helps
+camp	n_samples	1000	0	nmf_best	P_pcc	0.0880674670247861	0.0726711478781469	0.1035024320611545	True	helps
+camp	n_samples	1000	0	nmf_best	P_rmse	-0.0170856913379248	-0.0205453528746393	-0.0135512435628058	False	helps
+camp	n_samples	1000	0	nmf_best	P_pcc_sample	0.0848052162605894	0.0709065389486473	0.0990469983576218	True	helps
+camp	n_samples	1000	0	nmf_khat	P_pcc	-0.1059774549323724	-0.1402519952051856	-0.0668525895926608	True	hurts
+camp	n_samples	1000	0	nmf_khat	P_rmse	0.0248448610036266	0.0169569598729119	0.0313493453867558	False	hurts
+camp	n_samples	1000	0	nmf_khat	P_pcc_sample	-0.1177392448846483	-0.1465154265935512	-0.0911104893550405	True	hurts
+camp	n_samples	1000	1	nmf_markers	P_pcc	-0.214356050281786	-0.2396074716682605	-0.1911435631655024	True	hurts
+camp	n_samples	1000	1	nmf_markers	P_rmse	0.0587737556750215	0.0536316538097775	0.0639066906779048	False	hurts
+camp	n_samples	1000	1	nmf_markers	P_pcc_sample	-0.2147405732195596	-0.2311317178686759	-0.1960646070291654	True	hurts
+camp	n_samples	1000	1	dssc2_markers	P_pcc	-0.0246430990664395	-0.0275270387195884	-0.0220025284928022	True	hurts
+camp	n_samples	1000	1	dssc2_markers	P_rmse	0.0069988568340004	0.006090847006706	0.0079978664235318	False	hurts
+camp	n_samples	1000	1	dssc2_markers	P_pcc_sample	-0.0372665471498504	-0.0432358288984947	-0.032069029436912	True	hurts
+camp	n_samples	1000	1	nmf_consensus	P_pcc	-0.3117782654703065	-0.3403903548405388	-0.2830653620608107	True	hurts
+camp	n_samples	1000	1	nmf_consensus	P_rmse	0.0784723567905275	0.0730556066829571	0.0836743042530261	False	hurts
+camp	n_samples	1000	1	nmf_consensus	P_pcc_sample	-0.3322931626294659	-0.354487721942433	-0.3110931441470315	True	hurts
+camp	n_samples	1000	1	nmf_best	P_pcc	-0.2221877706681626	-0.2485210620074024	-0.1974553801033709	True	hurts
+camp	n_samples	1000	1	nmf_best	P_rmse	0.0620716644061174	0.0563033732329154	0.0676707122869759	False	hurts
+camp	n_samples	1000	1	nmf_best	P_pcc_sample	-0.2321350828364929	-0.2529948089273781	-0.2118591981142783	True	hurts
+camp	n_samples	1000	1	nmf_khat	P_pcc	-0.214356050281786	-0.2396074716682605	-0.1911435631655024	True	hurts
+camp	n_samples	1000	1	nmf_khat	P_rmse	0.0587737556750215	0.0536316538097775	0.0639066906779048	False	hurts
+camp	n_samples	1000	1	nmf_khat	P_pcc_sample	-0.2147405732195596	-0.2311317178686759	-0.1960646070291654	True	hurts
+camp	n_samples	1000	2	nmf_markers	P_pcc	-0.1566412943388707	-0.175198247342748	-0.1372917775498215	True	hurts
+camp	n_samples	1000	2	nmf_markers	P_rmse	0.0442545686499558	0.0397656155461618	0.048721446999513	False	hurts
+camp	n_samples	1000	2	nmf_markers	P_pcc_sample	-0.1598594158896903	-0.1748547315154307	-0.1459982317332187	True	hurts
+camp	n_samples	1000	2	dssc2_markers	P_pcc	-0.0266489835709826	-0.0328168216265156	-0.0211657418159507	True	hurts
+camp	n_samples	1000	2	dssc2_markers	P_rmse	0.007118260549947	0.0051393299401798	0.0091058938862573	False	hurts
+camp	n_samples	1000	2	dssc2_markers	P_pcc_sample	-0.0432459096763762	-0.0499929747668532	-0.0361230808556546	True	hurts
+camp	n_samples	1000	2	nmf_consensus	P_pcc	-0.276299398273369	-0.3050695002931274	-0.247009236697238	True	hurts
+camp	n_samples	1000	2	nmf_consensus	P_rmse	0.0646238121685599	0.0583090388087843	0.0704582978632935	False	hurts
+camp	n_samples	1000	2	nmf_consensus	P_pcc_sample	-0.2967401424283713	-0.3212075122738403	-0.2741128230509499	True	hurts
+camp	n_samples	1000	2	nmf_best	P_pcc	-0.2903446645783509	-0.3189111161954648	-0.2657412708365139	True	hurts
+camp	n_samples	1000	2	nmf_best	P_rmse	0.0682817522926649	0.0634889191374445	0.0729716462852753	False	hurts
+camp	n_samples	1000	2	nmf_best	P_pcc_sample	-0.3018321919803204	-0.3213676023579405	-0.2827694798113628	True	hurts
+camp	n_samples	1000	2	nmf_khat	P_pcc	-0.1566412943388707	-0.175198247342748	-0.1372917775498215	True	hurts
+camp	n_samples	1000	2	nmf_khat	P_rmse	0.0442545686499558	0.0397656155461618	0.048721446999513	False	hurts
+camp	n_samples	1000	2	nmf_khat	P_pcc_sample	-0.1598594158896903	-0.1748547315154307	-0.1459982317332187	True	hurts
+camp	n_samples	1000	all	nmf_markers	seed_agreement	-0.2753513711693012			True	hurts (no CI)
+camp	n_samples	1000	all	dssc2_markers	seed_agreement	-0.095975424613025			True	hurts (no CI)
+camp	n_samples	1000	all	nmf_consensus	seed_agreement	-0.1766306202152234			True	hurts (no CI)
+camp	n_samples	1000	all	nmf_best	seed_agreement	-0.0803765805610335			True	hurts (no CI)
+camp	n_samples	1000	all	nmf_khat	seed_agreement	-0.2753513711693012			True	hurts (no CI)
+camp	k_offset	-1	0	nmf_markers	P_pcc	0.048960102995687	0.0370231769220545	0.0611963862461946	True	helps
+camp	k_offset	-1	0	nmf_markers	P_rmse	-5.1275473772788294e-05	-0.0012468666599135	0.00120507798279	False	no clear effect
+camp	k_offset	-1	0	nmf_markers	P_pcc_sample	0.0432757144247026	0.0323704277529579	0.0552341973259195	True	helps
+camp	k_offset	-1	0	nmf_consensus	P_pcc	0.0595407718087059	0.0495583333710433	0.0702679355874997	True	helps
+camp	k_offset	-1	0	nmf_consensus	P_rmse	-0.0015214132205225	-0.0026160965478965	-0.000279264229052	False	helps
+camp	k_offset	-1	0	nmf_consensus	P_pcc_sample	0.0558757975373928	0.0467030832026794	0.0665888525235892	True	helps
+camp	k_offset	-1	0	nmf_best	P_pcc	0.0623087955687288	0.0524603815817004	0.0716555647113436	True	helps
+camp	k_offset	-1	0	nmf_best	P_rmse	-0.0022906519402441	-0.0034856427909839	-0.0010606133233807	False	helps
+camp	k_offset	-1	0	nmf_best	P_pcc_sample	0.0608389670097677	0.0532072741592867	0.0702889029820121	True	helps
+camp	k_offset	-1	1	nmf_markers	P_pcc	0.0483973021369293	0.0373615938370851	0.0584546328352035	True	helps
+camp	k_offset	-1	1	nmf_markers	P_rmse	0.0036181403335213	0.0016934808281228	0.0057292900958806	False	hurts
+camp	k_offset	-1	1	nmf_markers	P_pcc_sample	0.0509113656250477	0.0384328882544822	0.0639764366831215	True	helps
+camp	k_offset	-1	1	nmf_consensus	P_pcc	0.0618382128905865	0.0532068201797581	0.0703387715854521	True	helps
+camp	k_offset	-1	1	nmf_consensus	P_rmse	-0.0027601878521419	-0.004186009321232	-0.0011091678746093	False	helps
+camp	k_offset	-1	1	nmf_consensus	P_pcc_sample	0.0612499394869819	0.0509956958875134	0.0730879745592159	True	helps
+camp	k_offset	-1	1	nmf_best	P_pcc	0.0633202473851544	0.0538045019132794	0.0721883917664575	True	helps
+camp	k_offset	-1	1	nmf_best	P_rmse	0.0004405193582776	-0.0012482305734934	0.0025111919473558	False	no clear effect
+camp	k_offset	-1	1	nmf_best	P_pcc_sample	0.0650257891591685	0.0556275237619063	0.0754814809395254	True	helps
+camp	k_offset	-1	2	nmf_markers	P_pcc	0.0498892580819941	0.042157006403212	0.057935915628198	True	helps
+camp	k_offset	-1	2	nmf_markers	P_rmse	-0.001778526870829	-0.0030103779046671	-0.0003332947975378	False	helps
+camp	k_offset	-1	2	nmf_markers	P_pcc_sample	0.0519479341263893	0.0453275350666624	0.0591109852816155	True	helps
+camp	k_offset	-1	2	nmf_consensus	P_pcc	0.0463468341793329	0.0379984479231058	0.054516022612928	True	helps
+camp	k_offset	-1	2	nmf_consensus	P_rmse	-0.0010358228977082	-0.0023772579734138	0.0005215366038439	False	no clear effect
+camp	k_offset	-1	2	nmf_consensus	P_pcc_sample	0.0489406839888697	0.0419805076918829	0.0567257905248115	True	helps
+camp	k_offset	-1	2	nmf_best	P_pcc	0.0396368142893441	0.0298851097504034	0.0485068051397301	True	helps
+camp	k_offset	-1	2	nmf_best	P_rmse	-0.0005377376984037	-0.0019608078284661	0.0011252322934317	False	no clear effect
+camp	k_offset	-1	2	nmf_best	P_pcc_sample	0.0435109699079707	0.0365559190573187	0.051625862987969	True	helps
+camp	k_offset	-1	all	nmf_markers	seed_agreement	0.0280673381861146			True	helps (no CI)
+camp	k_offset	-1	all	nmf_consensus	seed_agreement	0.0723779291400822			True	helps (no CI)
+camp	k_offset	-1	all	nmf_best	seed_agreement	0.0511111271532609			True	helps (no CI)
+camp	k_offset	0	0	nmf_markers	P_pcc	-0.15688661009253	-0.2149829272602648	-0.113099082285662	True	hurts
+camp	k_offset	0	0	nmf_markers	P_rmse	0.0399310508611781	0.0303771360133801	0.0502014841320219	False	hurts
+camp	k_offset	0	0	nmf_markers	P_pcc_sample	-0.1547345461784164	-0.1918950373391951	-0.1258934412954573	True	hurts
+camp	k_offset	0	0	dssc2_markers	P_pcc	-0.2443845531447152	-0.2965742373042234	-0.1900133125480989	True	hurts
+camp	k_offset	0	0	dssc2_markers	P_rmse	0.055711513556933	0.0444393918906608	0.0657629994191745	False	hurts
+camp	k_offset	0	0	dssc2_markers	P_pcc_sample	-0.2666499066887996	-0.3046271999601487	-0.223857129193379	True	hurts
+camp	k_offset	0	0	nmf_consensus	P_pcc	-0.0639213056943175	-0.0960831644077253	-0.0392048228216302	True	hurts
+camp	k_offset	0	0	nmf_consensus	P_rmse	0.0171305696554423	0.0103670171575175	0.0249465330028012	False	hurts
+camp	k_offset	0	0	nmf_consensus	P_pcc_sample	-0.0588211446832473	-0.0818272200355277	-0.0403551308024048	True	hurts
+camp	k_offset	0	0	nmf_best	P_pcc	0.0408110877925705	0.0329835631315623	0.0495418645457455	True	helps
+camp	k_offset	0	0	nmf_best	P_rmse	-0.0174008063944453	-0.0207919460436532	-0.0139907600389737	False	helps
+camp	k_offset	0	0	nmf_best	P_pcc_sample	0.0273301163221397	0.016817648816058	0.0358787072779577	True	helps
+camp	k_offset	0	1	nmf_markers	P_pcc	-0.2094667320523795	-0.261957115933875	-0.1662329118492672	True	hurts
+camp	k_offset	0	1	nmf_markers	P_rmse	0.0466031992111396	0.038078586307532	0.0556803044965003	False	hurts
+camp	k_offset	0	1	nmf_markers	P_pcc_sample	-0.2046036121621807	-0.2413291828483305	-0.1692954155842254	True	hurts
+camp	k_offset	0	1	dssc2_markers	P_pcc	-0.0335856047182356	-0.0528810260318886	-0.0175624622892618	True	hurts
+camp	k_offset	0	1	dssc2_markers	P_rmse	0.0092182287726321	0.0051700667577449	0.0139805518925176	False	hurts
+camp	k_offset	0	1	dssc2_markers	P_pcc_sample	-0.0448854154482115	-0.0641146991005485	-0.0231992863292408	True	hurts
+camp	k_offset	0	1	nmf_consensus	P_pcc	-0.1180292227706425	-0.1526645113792639	-0.0923688780004106	True	hurts
+camp	k_offset	0	1	nmf_consensus	P_rmse	0.0282330175652746	0.0227703751077045	0.0345782349130958	False	hurts
+camp	k_offset	0	1	nmf_consensus	P_pcc_sample	-0.1128226937195978	-0.1418463933713401	-0.090288019911385	True	hurts
+camp	k_offset	0	1	nmf_best	P_pcc	-0.0918598737649027	-0.1216879421779832	-0.0700826687978937	True	hurts
+camp	k_offset	0	1	nmf_best	P_rmse	0.0244305832343299	0.019208460794798	0.0304472275902466	False	hurts
+camp	k_offset	0	1	nmf_best	P_pcc_sample	-0.0896715762428215	-0.1126738039920709	-0.0700372278106148	True	hurts
+camp	k_offset	0	2	nmf_markers	P_pcc	0.0636481978543513	0.0474987564581055	0.0810604933404104	True	helps
+camp	k_offset	0	2	nmf_markers	P_rmse	-0.0072846052262255	-0.0111214890179427	-0.0032217692606686	False	helps
+camp	k_offset	0	2	nmf_markers	P_pcc_sample	0.0626978102479618	0.0390820516690775	0.0838616430100272	True	helps
+camp	k_offset	0	2	dssc2_markers	P_pcc	0.0557492998770918	0.0395476782152297	0.0762443117349959	True	helps
+camp	k_offset	0	2	dssc2_markers	P_rmse	-0.0076972438860535	-0.0113514996106027	-0.0041330205763189	False	helps
+camp	k_offset	0	2	dssc2_markers	P_pcc_sample	0.0560517847443055	0.0344800297447929	0.0813357207977807	True	helps
+camp	k_offset	0	2	nmf_consensus	P_pcc	-0.0137691061602723	-0.0901901447972984	0.0687732527872583	True	no clear effect
+camp	k_offset	0	2	nmf_consensus	P_rmse	0.0054815905055566	-0.0095577243367164	0.0190789878874395	False	no clear effect
+camp	k_offset	0	2	nmf_consensus	P_pcc_sample	-0.0359860528149342	-0.0871220802127564	0.028430697675824	True	no clear effect
+camp	k_offset	0	2	nmf_best	P_pcc	0.0519338770509365	-0.0009817966337744	0.1107845822739225	True	no clear effect
+camp	k_offset	0	2	nmf_best	P_rmse	-0.0053056755773696	-0.0169161457021414	0.0047700487247902	False	no clear effect
+camp	k_offset	0	2	nmf_best	P_pcc_sample	0.0223245162823687	-0.0162890988706636	0.067819139275853	True	no clear effect
+camp	k_offset	0	all	nmf_markers	seed_agreement	-0.0098704184567189			True	hurts (no CI)
+camp	k_offset	0	all	dssc2_markers	seed_agreement	-0.2189378984457614			True	hurts (no CI)
+camp	k_offset	0	all	nmf_consensus	seed_agreement	-0.149394268559591			True	hurts (no CI)
+camp	k_offset	0	all	nmf_best	seed_agreement	-0.0872710546752172			True	hurts (no CI)
+camp	k_offset	1	0	nmf_markers	P_pcc	-0.2020495435170982	-0.247379431653849	-0.1626786286637044	True	hurts
+camp	k_offset	1	0	nmf_markers	P_rmse	0.0530340841477517	0.0442647801684965	0.0625831079045163	False	hurts
+camp	k_offset	1	0	nmf_markers	P_pcc_sample	-0.216594623549419	-0.254557544655477	-0.1835571856304862	True	hurts
+camp	k_offset	1	0	nmf_consensus	P_pcc	-0.1333063288673118	-0.1605231629850246	-0.1011277339691842	True	hurts
+camp	k_offset	1	0	nmf_consensus	P_rmse	0.0351808184138822	0.0273232302614641	0.0422586800201181	False	hurts
+camp	k_offset	1	0	nmf_consensus	P_pcc_sample	-0.1572451489146799	-0.1789913151966821	-0.1283611714109176	True	hurts
+camp	k_offset	1	0	nmf_best	P_pcc	-0.0132096336387348	-0.0246811777722248	-0.0007436028670611	True	hurts
+camp	k_offset	1	0	nmf_best	P_rmse	0.004360357653149	0.0001092659994259	0.0081206620864001	False	hurts
+camp	k_offset	1	0	nmf_best	P_pcc_sample	-0.0230259795813274	-0.0346163142490412	-0.0111443200155852	True	hurts
+camp	k_offset	1	1	nmf_markers	P_pcc	-0.0524439475499423	-0.0607872115157554	-0.0445158933123855	True	hurts
+camp	k_offset	1	1	nmf_markers	P_rmse	0.0197546565422544	0.0168379347108817	0.0225401587591588	False	hurts
+camp	k_offset	1	1	nmf_markers	P_pcc_sample	-0.0587107834559367	-0.0699119801485344	-0.0473404224454363	True	hurts
+camp	k_offset	1	1	nmf_consensus	P_pcc	-0.0524403265916372	-0.0696010898907853	-0.0392085644789204	True	hurts
+camp	k_offset	1	1	nmf_consensus	P_rmse	0.0170620893103963	0.0123155037007795	0.0232173823256213	False	hurts
+camp	k_offset	1	1	nmf_consensus	P_pcc_sample	-0.0551519261485725	-0.0651189245146234	-0.0460865573502375	True	hurts
+camp	k_offset	1	1	nmf_best	P_pcc	-0.038020293064628	-0.05055584664204	-0.0284429487311626	True	hurts
+camp	k_offset	1	1	nmf_best	P_rmse	0.0123502353055569	0.0081792574389166	0.0174553051639036	False	hurts
+camp	k_offset	1	1	nmf_best	P_pcc_sample	-0.0490583316603677	-0.0588853038632748	-0.0402339916303597	True	hurts
+camp	k_offset	1	2	nmf_markers	P_pcc	-0.2200491366844451	-0.2818195078699311	-0.1707531087719027	True	hurts
+camp	k_offset	1	2	nmf_markers	P_rmse	0.0517051278544529	0.041872177724682	0.0642393012186034	False	hurts
+camp	k_offset	1	2	nmf_markers	P_pcc_sample	-0.2248022571364438	-0.2662062512684057	-0.1878522095553494	True	hurts
+camp	k_offset	1	2	nmf_consensus	P_pcc	0.0048633763459904	-0.0235724778527974	0.0265927623851589	True	no clear effect
+camp	k_offset	1	2	nmf_consensus	P_rmse	-0.0019096768192879	-0.0087235540258439	0.0061980811332029	False	no clear effect
+camp	k_offset	1	2	nmf_consensus	P_pcc_sample	0.0239580368852642	0.002420420427663	0.0407925345636299	True	helps
+camp	k_offset	1	2	nmf_best	P_pcc	0.0653611212694674	0.0529570845857001	0.0781090291738922	True	helps
+camp	k_offset	1	2	nmf_best	P_rmse	-0.0239653343786324	-0.0281118495658384	-0.0194534269010095	False	helps
+camp	k_offset	1	2	nmf_best	P_pcc_sample	0.07369867236672	0.0610267708129204	0.0858903151242337	True	helps
+camp	k_offset	1	all	nmf_markers	seed_agreement	-0.1895390566592023			True	hurts (no CI)
+camp	k_offset	1	all	nmf_consensus	seed_agreement	0.0091907362715227			True	helps (no CI)
+camp	k_offset	1	all	nmf_best	seed_agreement	0.1090077783351719			True	helps (no CI)

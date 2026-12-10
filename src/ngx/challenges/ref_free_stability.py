@@ -47,6 +47,9 @@ ARMS = [
     Arm("nmf_khat", "nmf", markers="de", params=NMF_KW, note="k from the SVD-spectrum elbow"),
 ]
 
+# DSSC variants size C from the reference, so the k_offset stressor does not apply to them.
+DSSC_K_FIXED = {"dssc2", "dssc3", "dssc_unknown"}
+
 DEFAULT = {"datasets": ["segerstolpe", "camp"], "ns": [10, 30, 100, 300, 1000], "k_offsets": [-1, 0, 1],
            "k_offset_n": 300, "seeds": [0, 1, 2], "data_seed": 0}
 QUICK = {"datasets": ["segerstolpe"], "ns": [30, 300], "k_offsets": [-1, 1], "seeds": [0, 1]}
@@ -84,6 +87,8 @@ def run(cfg: dict | None = None, quick: bool = False, log=print) -> ChallengeOut
             for arm in ARMS:
                 if stressor == "k_offset" and arm.name == "nmf_khat":
                     continue  # k_hat does not depend on the offset; reported under n_samples
+                if stressor == "k_offset" and off != 0 and arm.method in DSSC_K_FIXED:
+                    continue  # DSSC takes k from the reference; a wrong k cannot be imposed
                 k = khat if arm.name == "nmf_khat" else k_true + off
                 for seed in cfg["seeds"]:
                     unit = {"dataset": ds, "stressor": stressor, "level": level, "seed": seed}
@@ -118,13 +123,16 @@ def run(cfg: dict | None = None, quick: bool = False, log=print) -> ChallengeOut
         id=ID, title=TITLE, question=QUESTION, baseline="nmf_all",
         primary=["P_pcc", "P_rmse", "seed_agreement"],
         results=results, deltas=dl, sanity=sanity,
-        plots={"curves": {m: curve(results[results.stressor == st], m)
-                          for st in ("n_samples", "k_offset") for m in ("P_pcc", "seed_agreement")},
+        # curve() already splits by dataset | stressor, so one entry per metric keeps both sweeps
+        plots={"curves": {m: curve(results, m) for m in ("P_pcc", "seed_agreement")},
                "k_hat": kh.to_dict(orient="records")},
         arms=as_dicts(ARMS),
         notes=[f"{len(errors)} arm runs failed: {errors[:3]}" if errors else "all arm runs succeeded",
                "The reference is used only to label components after fitting.",
-               "Consensus arms use seed blocks {10s .. 10s+4} for repeat s."],
+               "Consensus arms use seed blocks {10s .. 10s+4} for repeat s.",
+               "seed_agreement is one number per condition (agreement across all seeds), so it "
+               "has no per-unit interval and never earns a verdict; read its mean Δ.",
+               "dssc2_markers is not run at k_offset != 0: DSSC takes k from the reference."],
         seconds=time.time() - t_start)
 
 

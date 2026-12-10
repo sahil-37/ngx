@@ -1,0 +1,513 @@
+{
+  "id": "c4_subtypes",
+  "title": "Closely related subtypes",
+  "question": "Do stringent markers, fine-then-aggregate and penalised/robust regression reduce confusion between closely related cell types?",
+  "baseline": "ols_all",
+  "primary": [
+    "P_rmse",
+    "pair_rmse",
+    "pair_err_corr",
+    "pair_pcc"
+  ],
+  "sanity": {
+    "pair_rmse_ols_by_beta": {
+      "0.0": 0.0334,
+      "0.5": 0.0462,
+      "0.75": 0.0709,
+      "0.9": 0.1323,
+      "0.95": 0.1848
+    },
+    "degrades": true,
+    "condition_numbers": {
+      "wholeblood|lm22": {
+        "fine": 10.914453626845768,
+        "coarse": 3.714412326189791
+      },
+      "pancreas|seed0|beta~alpha": {
+        "0.0": {
+          "all_genes": 1.5020856784600474,
+          "markers": 1.238831260315776
+        },
+        "0.5": {
+          "all_genes": 2.0832427707529377,
+          "markers": 1.609677601026973
+        },
+        "0.75": {
+          "all_genes": 4.364128540122106,
+          "markers": 2.010898080848566
+        },
+        "0.9": {
+          "all_genes": 12.028868925112345,
+          "markers": 1.6163776201323123
+        },
+        "0.95": {
+          "all_genes": 25.051010579268553,
+          "markers": 1.6848466988464992
+        }
+      },
+      "pancreas|seed1|alpha~beta": {
+        "0.0": {
+          "all_genes": 1.6102452075063298,
+          "markers": 1.53736156562228
+        },
+        "0.5": {
+          "all_genes": 4.062194419353594,
+          "markers": 1.713922884299165
+        },
+        "0.75": {
+          "all_genes": 11.050131465225496,
+          "markers": 1.7459475646753821
+        },
+        "0.9": {
+          "all_genes": 32.550238263143434,
+          "markers": 2.1398308396401204
+        },
+        "0.95": {
+          "all_genes": 68.49246895778649,
+          "markers": 2.175665823045975
+        }
+      },
+      "pancreas|seed2|alpha~beta": {
+        "0.0": {
+          "all_genes": 1.4726280787387038,
+          "markers": 1.2811499945290898
+        },
+        "0.5": {
+          "all_genes": 3.2827721268156296,
+          "markers": 1.2550621165793263
+        },
+        "0.75": {
+          "all_genes": 8.620323753384922,
+          "markers": 1.7635034877990874
+        },
+        "0.9": {
+          "all_genes": 25.224966230942833,
+          "markers": 1.732221331084127
+        },
+        "0.95": {
+          "all_genes": 53.02547426819506,
+          "markers": 1.775742574999415
+        }
+      }
+    },
+    "pairs": [
+      "beta~alpha",
+      "alpha~beta",
+      "alpha~beta"
+    ]
+  },
+  "arms": [
+    {
+      "name": "elasticnet_all",
+      "role": "see module doc"
+    },
+    {
+      "name": "elasticnet_markers",
+      "role": "see module doc"
+    },
+    {
+      "name": "nnls_all",
+      "role": "see module doc"
+    },
+    {
+      "name": "nnls_coarse",
+      "role": "see module doc"
+    },
+    {
+      "name": "nnls_markers",
+      "role": "see module doc"
+    },
+    {
+      "name": "nusvr_all",
+      "role": "see module doc"
+    },
+    {
+      "name": "nusvr_coarse",
+      "role": "see module doc"
+    },
+    {
+      "name": "nusvr_markers",
+      "role": "see module doc"
+    },
+    {
+      "name": "ols_all",
+      "role": "see module doc"
+    },
+    {
+      "name": "ridge_all",
+      "role": "see module doc"
+    },
+    {
+      "name": "ridge_markers",
+      "role": "see module doc"
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "WholeBlood has 12 donors: CIs are wide.",
+    "Synthetic pair (seed 0): beta ~ alpha (highest log-profile correlation)."
+  ],
+  "seconds": 988.2453289031982,
+  "verdicts": [
+    {
+      "arm": "elasticnet_all",
+      "metric": "P_rmse",
+      "mean_delta": 0.01660500827687103,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "elasticnet_all",
+      "metric": "pair_err_corr",
+      "mean_delta": -0.32067640489173244,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "elasticnet_all",
+      "metric": "pair_pcc",
+      "mean_delta": -0.008183164471364357,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "elasticnet_all",
+      "metric": "pair_rmse",
+      "mean_delta": -0.048171946406547,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "elasticnet_markers",
+      "metric": "P_rmse",
+      "mean_delta": 0.02997187346245208,
+      "n_units": 16,
+      "helps": 1,
+      "hurts": 13,
+      "overall": "hurts"
+    },
+    {
+      "arm": "elasticnet_markers",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.36174195296390715,
+      "n_units": 16,
+      "helps": 13,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "elasticnet_markers",
+      "metric": "pair_pcc",
+      "mean_delta": 0.027409958114097095,
+      "n_units": 16,
+      "helps": 2,
+      "hurts": 7,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "elasticnet_markers",
+      "metric": "pair_rmse",
+      "mean_delta": 0.04033532111115927,
+      "n_units": 16,
+      "helps": 3,
+      "hurts": 12,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_all",
+      "metric": "P_rmse",
+      "mean_delta": -0.004304728058341665,
+      "n_units": 17,
+      "helps": 9,
+      "hurts": 7,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_all",
+      "metric": "pair_err_corr",
+      "mean_delta": -0.03164950016158672,
+      "n_units": 17,
+      "helps": 2,
+      "hurts": 9,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_all",
+      "metric": "pair_pcc",
+      "mean_delta": 0.010277832393304109,
+      "n_units": 17,
+      "helps": 8,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_all",
+      "metric": "pair_rmse",
+      "mean_delta": -0.011774566204159087,
+      "n_units": 17,
+      "helps": 11,
+      "hurts": 2,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_coarse",
+      "metric": "P_rmse",
+      "mean_delta": 0.04043468472014994,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_coarse",
+      "metric": "pair_err_corr",
+      "mean_delta": -0.146417613319188,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_coarse",
+      "metric": "pair_pcc",
+      "mean_delta": 0.048289493007269924,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_coarse",
+      "metric": "pair_rmse",
+      "mean_delta": 0.05647039702431991,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_markers",
+      "metric": "P_rmse",
+      "mean_delta": -3.0564409654562294e-05,
+      "n_units": 16,
+      "helps": 2,
+      "hurts": 11,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_markers",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.18977077720137855,
+      "n_units": 16,
+      "helps": 11,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_markers",
+      "metric": "pair_pcc",
+      "mean_delta": -0.026639100350425684,
+      "n_units": 16,
+      "helps": 1,
+      "hurts": 12,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_markers",
+      "metric": "pair_rmse",
+      "mean_delta": 0.003830875576110824,
+      "n_units": 16,
+      "helps": 2,
+      "hurts": 9,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nusvr_all",
+      "metric": "P_rmse",
+      "mean_delta": -0.07032717765462691,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr_all",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.07266309591978454,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nusvr_all",
+      "metric": "pair_pcc",
+      "mean_delta": 0.18350295590323928,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr_all",
+      "metric": "pair_rmse",
+      "mean_delta": -0.047610255950253505,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr_coarse",
+      "metric": "P_rmse",
+      "mean_delta": 0.049208182330582384,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 1,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nusvr_coarse",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.0048870693039625435,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nusvr_coarse",
+      "metric": "pair_pcc",
+      "mean_delta": 0.2056148846992396,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr_coarse",
+      "metric": "pair_rmse",
+      "mean_delta": 0.021741724313762645,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nusvr_markers",
+      "metric": "P_rmse",
+      "mean_delta": 0.002382364349039468,
+      "n_units": 16,
+      "helps": 4,
+      "hurts": 9,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nusvr_markers",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.21391435734358197,
+      "n_units": 16,
+      "helps": 12,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "nusvr_markers",
+      "metric": "pair_pcc",
+      "mean_delta": -0.007716016944797257,
+      "n_units": 16,
+      "helps": 1,
+      "hurts": 12,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nusvr_markers",
+      "metric": "pair_rmse",
+      "mean_delta": 0.006987527085635296,
+      "n_units": 16,
+      "helps": 5,
+      "hurts": 9,
+      "overall": "hurts"
+    },
+    {
+      "arm": "ridge_all",
+      "metric": "P_rmse",
+      "mean_delta": 0.01643673527139311,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "ridge_all",
+      "metric": "pair_err_corr",
+      "mean_delta": -0.3058317478072312,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "ridge_all",
+      "metric": "pair_pcc",
+      "mean_delta": -0.019841016304501746,
+      "n_units": 1,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "ridge_all",
+      "metric": "pair_rmse",
+      "mean_delta": -0.04911193893920643,
+      "n_units": 1,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "ridge_markers",
+      "metric": "P_rmse",
+      "mean_delta": 0.025696775423684298,
+      "n_units": 16,
+      "helps": 2,
+      "hurts": 13,
+      "overall": "hurts"
+    },
+    {
+      "arm": "ridge_markers",
+      "metric": "pair_err_corr",
+      "mean_delta": 0.356153773461271,
+      "n_units": 16,
+      "helps": 13,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "ridge_markers",
+      "metric": "pair_pcc",
+      "mean_delta": -0.13074585447341083,
+      "n_units": 16,
+      "helps": 1,
+      "hurts": 14,
+      "overall": "hurts"
+    },
+    {
+      "arm": "ridge_markers",
+      "metric": "pair_rmse",
+      "mean_delta": 0.03936098511828038,
+      "n_units": 16,
+      "helps": 2,
+      "hurts": 13,
+      "overall": "hurts"
+    }
+  ]
+}

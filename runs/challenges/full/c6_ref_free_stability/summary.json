@@ -1,0 +1,260 @@
+{
+  "id": "c6_ref_free_stability",
+  "title": "Reference-free instability",
+  "question": "Do an SVD estimate of k, similarity-regularised factorisation with marker prefiltering, and multi-seed consensus make reference-free deconvolution stable?",
+  "baseline": "nmf_all",
+  "primary": [
+    "P_pcc",
+    "P_rmse",
+    "seed_agreement"
+  ],
+  "sanity": {
+    "camp|baseline_seed_agreement_by_n": {
+      "10": 0.7721,
+      "30": 0.7246,
+      "100": 0.734,
+      "300": 0.8007,
+      "1000": 0.8441
+    },
+    "segerstolpe|baseline_seed_agreement_by_n": {
+      "10": 0.7641,
+      "30": 0.7912,
+      "100": 0.7633,
+      "300": 0.7435,
+      "1000": 0.8901
+    },
+    "k_hat_hit_rate": {
+      "elbow": 0.9,
+      "gavish_donoho": 0.2,
+      "cumvar": 0.2
+    }
+  },
+  "arms": [
+    {
+      "name": "nmf_all",
+      "method": "nmf",
+      "role": "baseline",
+      "markers": "top2000",
+      "scaling": "common",
+      "params": {
+        "max_iter": 1000,
+        "tol": 1e-06
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nmf_markers",
+      "method": "nmf",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "max_iter": 1000,
+        "tol": 1e-06
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc2_markers",
+      "method": "dssc2",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "l1": 0.1,
+        "l2": 0.001,
+        "max_iter": 1500
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nmf_consensus",
+      "method": "nmf",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "max_iter": 1000,
+        "tol": 1e-06,
+        "combine": "mean"
+      },
+      "consensus_seeds": 5,
+      "note": ""
+    },
+    {
+      "name": "nmf_best",
+      "method": "nmf",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "max_iter": 1000,
+        "tol": 1e-06,
+        "combine": "best"
+      },
+      "consensus_seeds": 5,
+      "note": ""
+    },
+    {
+      "name": "nmf_khat",
+      "method": "nmf",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "max_iter": 1000,
+        "tol": 1e-06
+      },
+      "consensus_seeds": null,
+      "note": "k from the SVD-spectrum elbow"
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "The reference is used only to label components after fitting.",
+    "Consensus arms use seed blocks {10s .. 10s+4} for repeat s.",
+    "seed_agreement is one number per condition (agreement across all seeds), so it has no per-unit interval and never earns a verdict; read its mean \u0394.",
+    "dssc2_markers is not run at k_offset != 0: DSSC takes k from the reference."
+  ],
+  "seconds": 3133.117028951645,
+  "verdicts": [
+    {
+      "arm": "dssc2_markers",
+      "metric": "P_pcc",
+      "mean_delta": -0.039545272651914126,
+      "n_units": 36,
+      "helps": 11,
+      "hurts": 18,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc2_markers",
+      "metric": "P_rmse",
+      "mean_delta": 0.017382512267405503,
+      "n_units": 36,
+      "helps": 5,
+      "hurts": 25,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc2_markers",
+      "metric": "seed_agreement",
+      "mean_delta": 0.0032968880235919686,
+      "n_units": 12,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nmf_best",
+      "metric": "P_pcc",
+      "mean_delta": 0.0012798778347638583,
+      "n_units": 48,
+      "helps": 17,
+      "hurts": 15,
+      "overall": "helps"
+    },
+    {
+      "arm": "nmf_best",
+      "metric": "P_rmse",
+      "mean_delta": 0.002195779463229667,
+      "n_units": 48,
+      "helps": 15,
+      "hurts": 14,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nmf_best",
+      "metric": "seed_agreement",
+      "mean_delta": 0.06059346082677396,
+      "n_units": 16,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nmf_consensus",
+      "metric": "P_pcc",
+      "mean_delta": -0.025488977377479845,
+      "n_units": 48,
+      "helps": 13,
+      "hurts": 19,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_consensus",
+      "metric": "P_rmse",
+      "mean_delta": 0.006267034438334182,
+      "n_units": 48,
+      "helps": 14,
+      "hurts": 16,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_consensus",
+      "metric": "seed_agreement",
+      "mean_delta": 0.07732888853030803,
+      "n_units": 16,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nmf_khat",
+      "metric": "P_pcc",
+      "mean_delta": -0.08422495685581348,
+      "n_units": 30,
+      "helps": 5,
+      "hurts": 17,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_khat",
+      "metric": "P_rmse",
+      "mean_delta": 0.025490368979123063,
+      "n_units": 30,
+      "helps": 5,
+      "hurts": 18,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_khat",
+      "metric": "seed_agreement",
+      "mean_delta": 0.008049428538479803,
+      "n_units": 10,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nmf_markers",
+      "metric": "P_pcc",
+      "mean_delta": -0.06674041729940698,
+      "n_units": 48,
+      "helps": 11,
+      "hurts": 27,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_markers",
+      "metric": "P_rmse",
+      "mean_delta": 0.01694839725098984,
+      "n_units": 48,
+      "helps": 9,
+      "hurts": 29,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nmf_markers",
+      "metric": "seed_agreement",
+      "mean_delta": 0.013854786048513926,
+      "n_units": 16,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    }
+  ]
+}

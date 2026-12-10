@@ -1,0 +1,343 @@
+{
+  "id": "c5_rare_types",
+  "title": "Rare cell populations",
+  "question": "Do gene weighting, cohort-wide sample similarity and zero-background markers lower the detection limit for a rare type under a >= 95% dominant type?",
+  "baseline": "nnls_de",
+  "primary": [
+    "rare_abs_err",
+    "rare_rel_err",
+    "rare_false_zero",
+    "rare_pcc"
+  ],
+  "sanity": {
+    "segerstolpe:delta|n=2": {
+      "baseline_rel_err_lowest": 0.11591053919339407,
+      "baseline_rel_err_highest": 0.03913692024066301,
+      "degrades": true
+    },
+    "segerstolpe:delta|n=10": {
+      "baseline_rel_err_lowest": 0.11655518353641363,
+      "baseline_rel_err_highest": 0.004237105113876066,
+      "degrades": true
+    },
+    "segerstolpe:delta|n=40": {
+      "baseline_rel_err_lowest": 0.1482343059771539,
+      "baseline_rel_err_highest": 0.024312181870382726,
+      "degrades": true
+    },
+    "baron:gamma|n=2": {
+      "baseline_rel_err_lowest": 0.17746349819163265,
+      "baseline_rel_err_highest": 0.016824979684391533,
+      "degrades": true
+    },
+    "baron:gamma|n=10": {
+      "baseline_rel_err_lowest": 0.05775575278160923,
+      "baseline_rel_err_highest": 0.008578711028529723,
+      "degrades": true
+    },
+    "baron:gamma|n=40": {
+      "baseline_rel_err_lowest": 0.029722717395321355,
+      "baseline_rel_err_highest": 0.018565271135639605,
+      "degrades": true
+    }
+  },
+  "arms": [
+    {
+      "name": "nnls_de",
+      "method": "nnls",
+      "role": "baseline",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "wnnls_de",
+      "method": "wnnls",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "music_lite_de",
+      "method": "music_lite",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_l1_0",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "l1": 0.0
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_cohort_ss",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "l1": 1.0
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nnls_digital",
+      "method": "nnls",
+      "role": "mitigation",
+      "markers": "digital",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "wnnls_digital",
+      "method": "wnnls",
+      "role": "mitigation",
+      "markers": "digital",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "Detection curves: mean estimated rare fraction per planted level (x) per arm."
+  ],
+  "seconds": 351.7024676799774,
+  "verdicts": [
+    {
+      "arm": "dssc3_cohort_ss",
+      "metric": "rare_abs_err",
+      "mean_delta": -4.0686810976806545e-05,
+      "n_units": 18,
+      "helps": 7,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "dssc3_cohort_ss",
+      "metric": "rare_false_zero",
+      "mean_delta": -0.0005555555555555556,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_cohort_ss",
+      "metric": "rare_pcc",
+      "mean_delta": -1.6357065077249937e-05,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_cohort_ss",
+      "metric": "rare_rel_err",
+      "mean_delta": -0.00840044338800252,
+      "n_units": 18,
+      "helps": 5,
+      "hurts": 2,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_l1_0",
+      "metric": "rare_abs_err",
+      "mean_delta": -4.067153860265688e-05,
+      "n_units": 18,
+      "helps": 7,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "dssc3_l1_0",
+      "metric": "rare_false_zero",
+      "mean_delta": -0.0005555555555555556,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_l1_0",
+      "metric": "rare_pcc",
+      "mean_delta": -1.6399173728599682e-05,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_l1_0",
+      "metric": "rare_rel_err",
+      "mean_delta": -0.008407935435582556,
+      "n_units": 18,
+      "helps": 5,
+      "hurts": 2,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "music_lite_de",
+      "metric": "rare_abs_err",
+      "mean_delta": 9.405056324723081e-05,
+      "n_units": 18,
+      "helps": 5,
+      "hurts": 4,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "music_lite_de",
+      "metric": "rare_false_zero",
+      "mean_delta": 0.0,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "music_lite_de",
+      "metric": "rare_pcc",
+      "mean_delta": 0.0006126302626177452,
+      "n_units": 18,
+      "helps": 6,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "music_lite_de",
+      "metric": "rare_rel_err",
+      "mean_delta": 0.0017963529623780518,
+      "n_units": 18,
+      "helps": 4,
+      "hurts": 4,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_digital",
+      "metric": "rare_abs_err",
+      "mean_delta": 0.010517474438182043,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 16,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_digital",
+      "metric": "rare_false_zero",
+      "mean_delta": 0.19194444444444445,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 7,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_digital",
+      "metric": "rare_pcc",
+      "mean_delta": -0.32045636430742763,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 16,
+      "overall": "hurts"
+    },
+    {
+      "arm": "nnls_digital",
+      "metric": "rare_rel_err",
+      "mean_delta": 1.2786737557324026,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 17,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_de",
+      "metric": "rare_abs_err",
+      "mean_delta": 7.682916964183323e-05,
+      "n_units": 18,
+      "helps": 4,
+      "hurts": 6,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_de",
+      "metric": "rare_false_zero",
+      "mean_delta": 0.0,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "wnnls_de",
+      "metric": "rare_pcc",
+      "mean_delta": 0.0001710953835741886,
+      "n_units": 18,
+      "helps": 1,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "wnnls_de",
+      "metric": "rare_rel_err",
+      "mean_delta": 0.007599322851497818,
+      "n_units": 18,
+      "helps": 4,
+      "hurts": 6,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_digital",
+      "metric": "rare_abs_err",
+      "mean_delta": 0.00839462782222773,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 17,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_digital",
+      "metric": "rare_false_zero",
+      "mean_delta": 0.20277777777777778,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 9,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_digital",
+      "metric": "rare_pcc",
+      "mean_delta": -0.30416785528030477,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 17,
+      "overall": "hurts"
+    },
+    {
+      "arm": "wnnls_digital",
+      "metric": "rare_rel_err",
+      "mean_delta": 0.9499158214173072,
+      "n_units": 18,
+      "helps": 0,
+      "hurts": 17,
+      "overall": "hurts"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "c3_missing_types",
+  "title": "Missing or unmatched cell types",
+  "question": "When a cell type in the bulk is absent from the reference, do an unknown column, an open compartment or an adaptive C limit the damage to the other estimates?",
+  "baseline": "nnls",
+  "primary": [
+    "known_rmse_abs",
+    "known_pcc_renorm",
+    "missing_abs_err"
+  ],
+  "sanity": {
+    "known_rmse_abs_nnls_vs_oracle": {
+      "mixture:CellLines": {
+        "nnls": 0.1274,
+        "nnls_oracle": 0.068
+      },
+      "mixture:LiverBrainLung": {
+        "nnls": 0.2085,
+        "nnls_oracle": 0.0522
+      },
+      "mixture:RatBrain": {
+        "nnls": 0.1488,
+        "nnls_oracle": 0.041
+      },
+      "pancreas": {
+        "nnls": 0.0758,
+        "nnls_oracle": 0.046
+      },
+      "wholeblood:3pbmcs": {
+        "nnls": 0.1539,
+        "nnls_oracle": NaN
+      },
+      "wholeblood:5pbmcs": {
+        "nnls": 0.1492,
+        "nnls_oracle": NaN
+      }
+    },
+    "degrades": true
+  },
+  "arms": [
+    {
+      "name": "nnls",
+      "method": "nnls",
+      "role": "baseline",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_adaptive",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "lc": 10.0,
+        "min_iter": 1000
+      },
+      "consensus_seeds": null,
+      "note": "moderate lc and >= 1000 iterations so C actually adapts to the bulk"
+    },
+    {
+      "name": "dssc_unknown",
+      "method": "dssc_unknown",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "epic_open",
+      "method": "epic_open",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "nnls_oracle",
+      "method": "nnls",
+      "role": "reference",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "Fractions are absolute; closed methods necessarily report missing = 0.",
+    "WholeBlood: unmapped PBMC reference types (NK T, DC, megakaryocytes) count toward 'missing'."
+  ],
+  "seconds": 120.77245116233826,
+  "verdicts": [
+    {
+      "arm": "dssc3_adaptive",
+      "metric": "known_pcc_renorm",
+      "mean_delta": -0.027307614688825598,
+      "n_units": 25,
+      "helps": 8,
+      "hurts": 11,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc3_adaptive",
+      "metric": "known_rmse_abs",
+      "mean_delta": 0.016425897446244418,
+      "n_units": 25,
+      "helps": 6,
+      "hurts": 13,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc3_adaptive",
+      "metric": "missing_abs_err",
+      "mean_delta": 0.007890775922440148,
+      "n_units": 25,
+      "helps": 0,
+      "hurts": 1,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc_unknown",
+      "metric": "known_pcc_renorm",
+      "mean_delta": -0.036405565582936304,
+      "n_units": 25,
+      "helps": 8,
+      "hurts": 14,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc_unknown",
+      "metric": "known_rmse_abs",
+      "mean_delta": -0.006145419636538068,
+      "n_units": 25,
+      "helps": 13,
+      "hurts": 8,
+      "overall": "helps"
+    },
+    {
+      "arm": "dssc_unknown",
+      "metric": "missing_abs_err",
+      "mean_delta": -0.06917753333919661,
+      "n_units": 25,
+      "helps": 21,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "epic_open",
+      "metric": "known_pcc_renorm",
+      "mean_delta": -6.661338147750939e-17,
+      "n_units": 25,
+      "helps": 0,
+      "hurts": 0,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "epic_open",
+      "metric": "known_rmse_abs",
+      "mean_delta": -0.04362175982398247,
+      "n_units": 25,
+      "helps": 23,
+      "hurts": 1,
+      "overall": "helps"
+    },
+    {
+      "arm": "epic_open",
+      "metric": "missing_abs_err",
+      "mean_delta": -0.12182424634616995,
+      "n_units": 25,
+      "helps": 22,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_oracle",
+      "metric": "known_pcc_renorm",
+      "mean_delta": -0.00013726771431576967,
+      "n_units": 23,
+      "helps": 11,
+      "hurts": 6,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "nnls_oracle",
+      "metric": "known_rmse_abs",
+      "mean_delta": -0.06502659231157447,
+      "n_units": 23,
+      "helps": 23,
+      "hurts": 0,
+      "overall": "helps"
+    },
+    {
+      "arm": "nnls_oracle",
+      "metric": "missing_abs_err",
+      "mean_delta": -0.18033578940764236,
+      "n_units": 23,
+      "helps": 22,
+      "hurts": 0,
+      "overall": "helps"
+    }
+  ]
+}

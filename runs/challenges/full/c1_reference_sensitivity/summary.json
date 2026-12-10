@@ -1,0 +1,162 @@
+{
+  "id": "c1_reference_sensitivity",
+  "title": "Reference sensitivity",
+  "question": "Do ensembles over references and CV-tuned reference trust (\u03bbc) reduce the dependence of estimates on the chosen reference?",
+  "baseline": "nnls",
+  "primary": [
+    "P_pcc",
+    "P_rmse"
+  ],
+  "sanity": {
+    "pancreas|reference_noise": {
+      "baseline_by_level": {
+        "0.0": 0.957,
+        "0.5": 0.877,
+        "1.0": 0.678,
+        "1.5": 0.5916
+      },
+      "range": 0.36540416971061185,
+      "degrades": true
+    },
+    "pancreas|which_reference": {
+      "baseline_by_level": {
+        "baron": 0.5944,
+        "muraro": 0.8057,
+        "segerstolpe": 0.957
+      },
+      "range": 0.3626102988961796
+    },
+    "wholeblood|which_reference": {
+      "baseline_by_level": {
+        "3pbmcs": 0.6737,
+        "5pbmcs": 0.68,
+        "lm22": 0.4493
+      },
+      "range": 0.230656745990863
+    }
+  },
+  "arms": [
+    {
+      "name": "nnls",
+      "method": "nnls",
+      "role": "baseline",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_trust",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {
+        "lc": 10000.0,
+        "l1": 0.0
+      },
+      "consensus_seeds": null,
+      "note": ""
+    },
+    {
+      "name": "dssc3_cv",
+      "method": "dssc3",
+      "role": "mitigation",
+      "markers": "de",
+      "scaling": "common",
+      "params": {},
+      "consensus_seeds": null,
+      "note": "l1, lc from 3-fold masked-entry CV per unit"
+    },
+    {
+      "name": "ensemble_mean",
+      "method": "nnls x refs",
+      "role": "mitigation"
+    },
+    {
+      "name": "ensemble_weighted",
+      "method": "nnls x refs",
+      "role": "mitigation"
+    }
+  ],
+  "notes": [
+    "all arm runs succeeded",
+    "WholeBlood truth is renormalised over the 5 flow-measured PBMC types."
+  ],
+  "seconds": 809.3936867713928,
+  "verdicts": [
+    {
+      "arm": "dssc3_cv",
+      "metric": "P_pcc",
+      "mean_delta": -0.012901496450949757,
+      "n_units": 24,
+      "helps": 14,
+      "hurts": 7,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_cv",
+      "metric": "P_rmse",
+      "mean_delta": 0.010455209887644423,
+      "n_units": 24,
+      "helps": 17,
+      "hurts": 6,
+      "overall": "mixed / no clear effect"
+    },
+    {
+      "arm": "dssc3_trust",
+      "metric": "P_pcc",
+      "mean_delta": -0.0024702487165849524,
+      "n_units": 24,
+      "helps": 3,
+      "hurts": 15,
+      "overall": "hurts"
+    },
+    {
+      "arm": "dssc3_trust",
+      "metric": "P_rmse",
+      "mean_delta": 0.0005649963741477983,
+      "n_units": 24,
+      "helps": 10,
+      "hurts": 12,
+      "overall": "hurts"
+    },
+    {
+      "arm": "ensemble_mean",
+      "metric": "P_pcc",
+      "mean_delta": 0.14145196379319913,
+      "n_units": 12,
+      "helps": 9,
+      "hurts": 3,
+      "overall": "helps"
+    },
+    {
+      "arm": "ensemble_mean",
+      "metric": "P_rmse",
+      "mean_delta": -0.04664858363235367,
+      "n_units": 12,
+      "helps": 9,
+      "hurts": 3,
+      "overall": "helps"
+    },
+    {
+      "arm": "ensemble_weighted",
+      "metric": "P_pcc",
+      "mean_delta": 0.17210596404795778,
+      "n_units": 12,
+      "helps": 10,
+      "hurts": 2,
+      "overall": "helps"
+    },
+    {
+      "arm": "ensemble_weighted",
+      "metric": "P_rmse",
+      "mean_delta": -0.061147249765869736,
+      "n_units": 12,
+      "helps": 10,
+      "hurts": 2,
+      "overall": "helps"
+    }
+  ]
+}
